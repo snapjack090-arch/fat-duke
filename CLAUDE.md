@@ -5,7 +5,8 @@
 - Onderwerp: alleen nicheonderwerpen, zowel voor de hoofdvideo als voor elke short. Het vakgebied mag wisselen.
 - Taal van de video's: Engels. Dat geldt voor gesproken tekst, tekst in beeld, ondertiteling, titels, beschrijvingen en thumbnails.
 - Taal van verslagen aan de eigenaar: Nederlands
-- Lengte van de hoofdvideo: 3 tot 5 minuten (voorlopige keuze, nog niet bevestigd door de eigenaar)
+- Hoofddoel: lange video's (liggend). Shorts zijn een aanvulling.
+- Lengte van de hoofdvideo: ongeveer 5 minuten, verdeeld in 5 tot 7 hoofdstukken (voorlopige keuze; de eigenaar wil later mogelijk langer)
 - Stem: Kokoro `am_fenrir`, snelheid 1.08, zoals in de testshort (gratis, Apache 2.0)
 - Lettertype: Anton, in `assets/lettertype/`
 - Stijl: goedgekeurd door de eigenaar op 30 december 2026. De testshort `producties/2026-12-30/short-1.mp4` is het voorbeeld voor tekenstijl, kleuren, titels en ondertiteling. Wijk daar alleen van af als de eigenaar dat vraagt.

@@ -22,6 +22,8 @@ export function zon(x, y, r, kleur, straal, draai = 0) {
 }
 
 export const lucht = (id) => rect(-300, -400, 1680, 3300, `url(#${id})`);
+// Voor liggend beeld van 1920x1080, met ruimte voor camerabeweging
+export const luchtBreed = (id) => rect(-400, -200, 2720, 1480, `url(#${id})`);
 
 export function schuur(x, y, s, a, b, dak) {
   return g(

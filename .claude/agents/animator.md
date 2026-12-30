@@ -33,8 +33,20 @@ Begin niet opnieuw, maar bouw hierop voort:
 - `assets/personages.mjs` en `assets/decors.mjs`: personages en decors.
 - `assets/geluid.mjs`: effecten, muziek en het dempen van geluid onder de stem.
 - `studio/stem.mjs`: Engelse computerstem.
-- `studio/render.mjs`: losse beelden. `studio/maak.mjs`: de complete video.
+- `studio/render.mjs`: losse beelden. `studio/maak.mjs`: een complete short of een hoofdstuk.
+- `studio/plak.mjs`: plakt hoofdstukken aan elkaar tot de lange video.
 - `producties/2026-12-30/bron/`: voorbeeld van een complete short.
+
+## Lange video in hoofdstukken
+- Neem eerst alle stemregels in één keer op met `studio/stem.mjs`. Leg daarna het beeld op de echte lengtes in `kort/duren.json`.
+- Maak per hoofdstuk `bron/h1.mjs` en `bron/geluid-h1.mjs`, enzovoort. De tijd begint in elk hoofdstuk op 0. Gedeelde personages en decors horen in `assets/`, niet in een hoofdstuk.
+- `h1.mjs` exporteert `FORMAAT = [1920, 1080]`, `DUUR` in seconden (een veelvoud van 1/24), `STEM` met de starttijd per stemregel, en `frame(t)`. Gebruik `kader(inhoud, DEFS, FORMAAT)` uit `teken.mjs` en `luchtBreed()` uit `decors.mjs`. De oude decors zijn 1080 breed: verbreed ze echt en rek ze niet uit.
+- `geluid-h1.mjs` roept als laatste vóór `schrijf()` aan: `m.stem(map, STEM, { eerste: n })`, waarbij n het nummer is van de eerste stemregel in dit hoofdstuk. Die functie dempt de rest en meldt regels die te zacht zijn of elkaar raken.
+- Zet hoofdstukken in de map `delen/` (die gaat niet mee naar GitHub) en plak ze met `node studio/plak.mjs <map>/video.mp4 <map>/delen/h1.mp4 <map>/delen/h2.mp4 ...`.
+- Ondertiteling onderin, rond y = 960 tot 1010, grootte 56 tot 68, hooguit twee regels. Houd gezichten en handelingen daarboven.
+- Benut de breedte: personages op een derde van het beeld, voorgrond en achtergrond, afwisselend totaal, halftotaal en close-up. Laat een beeld niet langer dan ongeveer 5 seconden staan zonder nieuwe pose, camerabeweging of snede.
+- Geef elk hoofdstuk een eigen kleurstemming en eigen muziek, met één herkenbaar thema dat terugkomt. Laat ook stiltes vallen.
+- De video moet onder 95 MB blijven. Is hij groter, render dan opnieuw met `CRF=24`.
 
 ## Controle voor oplevering
 - Controleer dat de stem in elke regel minstens 10 dB boven effecten en muziek ligt.

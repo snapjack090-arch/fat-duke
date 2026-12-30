@@ -32,6 +32,10 @@ export const rect = (x, y, w, h, fill, op = 1) =>
 export const g = (inner, { x = 0, y = 0, s = 1, sx = 1, sy = 1, r = 0, op = 1 } = {}) =>
   `<g transform="translate(${n(x)} ${n(y)}) rotate(${n(r)}) scale(${(s * sx).toFixed(4)} ${(s * sy).toFixed(4)})"${op < 1 ? ` opacity="${op.toFixed(3)}"` : ''}>${inner}</g>`;
 
+// Het hele beeld. formaat is [breedte, hoogte], bijvoorbeeld [1920, 1080] voor liggend
+export const kader = (inner, defs = '', [b, h] = [1080, 1920]) =>
+  `<svg xmlns="http://www.w3.org/2000/svg" width="${b}" height="${h}" viewBox="0 0 ${b} ${h}"><defs>${defs}</defs>${inner}</svg>`;
+
 // Maakt van een tekening een egaal silhouet
 export const silhouet = (svg, color) =>
   svg.replace(/(fill|stroke)="#[0-9a-fA-F]+"/g, `$1="${color}"`);

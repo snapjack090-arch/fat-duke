@@ -101,6 +101,23 @@ export class Mix {
     if (rate !== SR || !data) throw new Error(`${file}: verwacht 48 kHz 16-bit mono`);
     this.add(t0, data.length / 2 / SR, gain, (_, i) => (i * 2 + 1 < data.length ? data.readInt16LE(i * 2) / 32768 : 0));
   }
+  // Mengt alle stemregels en dempt de rest eronder. Roep dit als laatste aan, vlak voor schrijf().
+  // map: de map kort/ van stem.mjs; starts: starttijd per regel. Meldt regels die te weinig boven de rest uitkomen.
+  stem(map, starts, { gain = 1.25, niveau = 0.2, eerste = 1 } = {}) {
+    const duur = JSON.parse(fs.readFileSync(`${map}/duren.json`, 'utf8'));
+    const regel = (k) => k + eerste - 1;
+    starts.forEach((t, k) => this.demp(t, t + duur[regel(k)], niveau));
+    const rest = this.b.slice();
+    starts.forEach((t, k) => {
+      if (k && t < starts[k - 1] + duur[regel(k - 1)]) console.log(`LET OP: stemregel ${regel(k) + 1} begint voordat regel ${regel(k)} klaar is`);
+      if ((t + duur[regel(k)]) * SR > this.b.length) console.log(`LET OP: stemregel ${regel(k) + 1} loopt door na het einde`);
+      this.wav(`${map}/r${regel(k) + 1}.wav`, t, gain);
+    });
+    const rms = (haal, t, d) => { let s = 0; const a = Math.round(t * SR), n = Math.round(d * SR); for (let i = a; i < a + n; i++) s += haal(i) ** 2; return Math.sqrt(s / n) + 1e-9; };
+    const marge = starts.map((t, k) => 20 * Math.log10(rms((i) => (this.b[i] ?? 0) - (rest[i] ?? 0), t, duur[regel(k)]) / rms((i) => rest[i] ?? 0, t, duur[regel(k)])));
+    marge.forEach((m, k) => { if (m < 10) console.log(`LET OP: stemregel ${regel(k) + 1} ligt maar ${m.toFixed(1)} dB boven de rest (minimaal 10)`); });
+    console.log(`stem: ${starts.length} regels, kleinste marge ${Math.min(...marge).toFixed(1)} dB`);
+  }
   // Zet alles wat al gemengd is zachter tussen t0 en t1, zodat de stem verstaanbaar blijft
   demp(t0, t1, niveau, vloei = 0.09) {
     for (let i = Math.max(0, Math.round((t0 - vloei) * SR)); i < Math.min(this.b.length, (t1 + vloei) * SR); i++) {
