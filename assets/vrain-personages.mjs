@@ -357,8 +357,8 @@ const caesarionLijf = (d) => {
 };
 const tuniek = (S, P, y) => { const z = P.houding === 'zit'; return benen(S, P, y) + (z ? p([[-68, y - 8], [68, y - 8], [86 + (P.draai ?? 0) * 40, y + 40], [-86 + (P.draai ?? 0) * 40, y + 40]], '#f0e6cf', 6) : p([[-66, y - 4], [66, y - 4], [86, y + 96], [-86, y + 96]], '#f0e6cf', 6) + f([[24, y - 2], [64, y - 2], [82, y + 93], [30, y + 93]], '#a99a86') + f([[-82, y + 76], [83, y + 76], [84, y + 93], [-84, y + 93]], '#b03038') + f([[-60, y - 8], [22, y - 8], [22, y + 4], [-60, y + 4]], '#f0e6cf') + f([[22, y - 8], [60, y - 8], [60, y + 4], [22, y + 4]], '#a99a86')); };
 const CAES = { H: 200, T: 162, SW: 74, aw: 21, l1: 76, l2: 58, pw: 14, hs: 0.72, hx: 26, bw: 20, nek: 8, ks: 0.96, sz: 2, broek: ['#d9a273', '#935a3c'], schoen: ['#8a5530', '#4a2a16'], mouw: ['#f0e6cf', '#a99a86'], onderarm: ['#d9a273', '#935a3c'], huid: ['#d9a273', '#935a3c'], lijf: caesarionLijf, benen: tuniek, kop: caesarionHoofd };
-const schooltasRiem = () => p([[-62, -352], [-42, -362], [66, -200], [54, -184]], '#7a4a28', 5);
-const schooltas = () => p([[34, -214], [118, -206], [112, -120], [30, -128]], '#a0623a', 6) + f([[84, -208], [115, -204], [110, -123], [78, -126]], '#623619') + p([[30, -216], [122, -208], [114, -166], [38, -174]], '#7a4a28', 5) + p([[66, -180], [86, -178], [84, -156], [64, -158]], GOUD, 4);
+export const schooltasRiem = () => p([[-62, -352], [-42, -362], [66, -200], [54, -184]], '#7a4a28', 5);
+export const schooltas = () => p([[34, -214], [118, -206], [112, -120], [30, -128]], '#a0623a', 6) + f([[84, -208], [115, -204], [110, -123], [78, -126]], '#623619') + p([[30, -216], [122, -208], [114, -166], [38, -174]], '#7a4a28', 5) + p([[66, -180], [86, -178], [84, -156], [64, -158]], GOUD, 4);
 // Hoogte ongeveer 580. tas en koffer: true zet schooltas om en koffer "MARSEILLE" in de rechterhand
 export const caesarion = ({ tas = false, koffer: kf = false, ...P } = {}) => mens(CAES, { ...P, tussen: tas ? g(schooltasRiem() + schooltas(), { sx: -1 }) : '', ...(kf ? { handR: 'greep', r: P.r ?? [150, -190], vastR: koffer() } : {}) });
 
