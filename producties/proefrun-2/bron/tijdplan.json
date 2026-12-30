@@ -1,0 +1,786 @@
+{
+ "totaal": 307.667,
+ "hoofdstukken": [
+  {
+   "hoofdstuk": 1,
+   "titel": "CLEOPATRA'S FRENCH",
+   "eersteRegel": 1,
+   "DUUR": 44.666666666666664,
+   "globaleStart": 0.0,
+   "STEM": [
+    1.2,
+    5.847,
+    8.035,
+    12.111,
+    15.385,
+    20.397,
+    23.055,
+    25.167,
+    29.64,
+    33.527,
+    37.099,
+    39.432
+   ],
+   "regels": [
+    {
+     "nr": 1,
+     "start": 1.2,
+     "duur": 4.167,
+     "eind": 5.367,
+     "tekst": "One of France's finest mathematicians once bought a letter from Cleopatra."
+    },
+    {
+     "nr": 2,
+     "start": 5.847,
+     "duur": 0.988,
+     "eind": 6.835,
+     "tekst": "It was written in French."
+    },
+    {
+     "nr": 3,
+     "start": 8.035,
+     "duur": 2.796,
+     "eind": 10.831,
+     "tekst": "Which is impressive, because French hadn't been invented yet."
+    },
+    {
+     "nr": 4,
+     "start": 12.111,
+     "duur": 2.874,
+     "eind": 14.985,
+     "tekst": "She was telling Julius Caesar that their son was doing well."
+    },
+    {
+     "nr": 5,
+     "start": 15.385,
+     "duur": 3.412,
+     "eind": 18.797,
+     "tekst": "And that he'd soon be ready to travel to Marseille, for his education."
+    },
+    {
+     "nr": 6,
+     "start": 20.397,
+     "duur": 2.338,
+     "eind": 22.735,
+     "tekst": "He also bought letters from Alexander the Great."
+    },
+    {
+     "nr": 7,
+     "start": 23.055,
+     "duur": 1.312,
+     "eind": 24.367,
+     "tekst": "To Aristotle. In French."
+    },
+    {
+     "nr": 8,
+     "start": 25.167,
+     "duur": 3.833,
+     "eind": 29.0,
+     "tekst": "Mary Magdalene had written to Lazarus, after he came back from the dead."
+    },
+    {
+     "nr": 9,
+     "start": 29.64,
+     "duur": 2.687,
+     "eind": 32.327,
+     "tekst": "And Lazarus had found time to write letters of his own."
+    },
+    {
+     "nr": 10,
+     "start": 33.527,
+     "duur": 2.852,
+     "eind": 36.379,
+     "tekst": "He owned about twenty-seven thousand of these documents."
+    },
+    {
+     "nr": 11,
+     "start": 37.099,
+     "duur": 1.373,
+     "eind": 38.472,
+     "tekst": "They all came from the same man."
+    },
+    {
+     "nr": 12,
+     "start": 39.432,
+     "duur": 3.966,
+     "eind": 43.398,
+     "tekst": "So how do you sell Cleopatra's French to one of the cleverest people in Paris?"
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 2,
+   "titel": "NINE A DAY",
+   "eersteRegel": 13,
+   "DUUR": 40.708333333333336,
+   "globaleStart": 44.667,
+   "STEM": [
+    1.0,
+    2.839,
+    7.239,
+    13.54,
+    16.498,
+    20.841,
+    23.849,
+    25.587,
+    28.142,
+    31.57,
+    34.025,
+    36.657
+   ],
+   "regels": [
+    {
+     "nr": 13,
+     "start": 1.0,
+     "duur": 1.199,
+     "eind": 2.199,
+     "tekst": "Meet Denis Vrain-Lucas."
+    },
+    {
+     "nr": 14,
+     "start": 2.839,
+     "duur": 4,
+     "eind": 6.839,
+     "tekst": "He was a farm labourer's son from near Ch\u00e2teaudun, and he worked as a clerk."
+    },
+    {
+     "nr": 15,
+     "start": 7.239,
+     "duur": 5.341,
+     "eind": 12.58,
+     "tekst": "In eighteen sixty-one, he started selling old letters to a mathematician called Michel Chasles."
+    },
+    {
+     "nr": 16,
+     "start": 13.54,
+     "duur": 2.318,
+     "eind": 15.858,
+     "tekst": "Let's do the sums, since the mathematician didn't."
+    },
+    {
+     "nr": 17,
+     "start": 16.498,
+     "duur": 3.703,
+     "eind": 20.201,
+     "tekst": "Twenty-seven thousand documents in eight years is about nine a day."
+    },
+    {
+     "nr": 18,
+     "start": 20.841,
+     "duur": 1.568,
+     "eind": 22.409,
+     "tekst": "Every day. Including Christmas."
+    },
+    {
+     "nr": 19,
+     "start": 23.849,
+     "duur": 1.258,
+     "eind": 25.107,
+     "tekst": "Before lunch, he's Galileo."
+    },
+    {
+     "nr": 20,
+     "start": 25.587,
+     "duur": 1.355,
+     "eind": 26.942,
+     "tekst": "After lunch, he's Cleopatra."
+    },
+    {
+     "nr": 21,
+     "start": 28.142,
+     "duur": 3.028,
+     "eind": 31.17,
+     "tekst": "The bill came to around a hundred and forty thousand francs."
+    },
+    {
+     "nr": 22,
+     "start": 31.57,
+     "duur": 1.975,
+     "eind": 33.545,
+     "tekst": "That works out at roughly five francs each."
+    },
+    {
+     "nr": 23,
+     "start": 34.025,
+     "duur": 1.592,
+     "eind": 35.617,
+     "tekst": "For Cleopatra, that's a bargain."
+    },
+    {
+     "nr": 24,
+     "start": 36.657,
+     "duur": 2.85,
+     "eind": 39.507,
+     "tekst": "And it should have worried someone who was very good with numbers."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 3,
+   "titel": "THE MAN WITH THE MEDAL",
+   "eersteRegel": 25,
+   "DUUR": 44.25,
+   "globaleStart": 85.375,
+   "STEM": [
+    2.0,
+    3.911,
+    8.131,
+    11.663,
+    16.732,
+    20.47,
+    25.27,
+    28.72,
+    30.573,
+    36.079,
+    40.523
+   ],
+   "regels": [
+    {
+     "nr": 25,
+     "start": 2.0,
+     "duur": 1.271,
+     "eind": 3.271,
+     "tekst": "Michel Chasles was no fool."
+    },
+    {
+     "nr": 26,
+     "start": 3.911,
+     "duur": 3.74,
+     "eind": 7.651,
+     "tekst": "He was a leading expert in geometry, with theorems named after him."
+    },
+    {
+     "nr": 27,
+     "start": 8.131,
+     "duur": 2.732,
+     "eind": 10.863,
+     "tekst": "He was a full member of the French Academy of Sciences."
+    },
+    {
+     "nr": 28,
+     "start": 11.663,
+     "duur": 4.269,
+     "eind": 15.932,
+     "tekst": "In eighteen sixty-five, Britain's Royal Society gave him its Copley Medal."
+    },
+    {
+     "nr": 29,
+     "start": 16.732,
+     "duur": 3.178,
+     "eind": 19.91,
+     "tekst": "By then, he had been buying from Vrain-Lucas for four years."
+    },
+    {
+     "nr": 30,
+     "start": 20.47,
+     "duur": 3.04,
+     "eind": 23.51,
+     "tekst": "I like to think the medal sat on the same desk as Lazarus."
+    },
+    {
+     "nr": 31,
+     "start": 25.27,
+     "duur": 2.97,
+     "eind": 28.24,
+     "tekst": "As a young man, he'd tried his luck with a Paris stockbroker."
+    },
+    {
+     "nr": 32,
+     "start": 28.72,
+     "duur": 0.733,
+     "eind": 29.453,
+     "tekst": "That went nowhere."
+    },
+    {
+     "nr": 33,
+     "start": 30.573,
+     "duur": 4.066,
+     "eind": 34.639,
+     "tekst": "Now he was investing again, and the portfolio was entirely dead people."
+    },
+    {
+     "nr": 34,
+     "start": 36.079,
+     "duur": 3.484,
+     "eind": 39.563,
+     "tekst": "Then, among all those dead celebrities, one set of letters stood out."
+    },
+    {
+     "nr": 35,
+     "start": 40.523,
+     "duur": 1.818,
+     "eind": 42.341,
+     "tekst": "It said that France had discovered gravity."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 4,
+   "titel": "FRANCE VS. NEWTON",
+   "eersteRegel": 36,
+   "DUUR": 47.291666666666664,
+   "globaleStart": 129.625,
+   "STEM": [
+    1.0,
+    5.513,
+    7.511,
+    12.086,
+    14.651,
+    16.758,
+    21.938,
+    27.317,
+    30.6,
+    32.747,
+    36.203,
+    41.246,
+    44.282
+   ],
+   "regels": [
+    {
+     "nr": 36,
+     "start": 1.0,
+     "duur": 4.193,
+     "eind": 5.193,
+     "tekst": "Everybody knows the story: Isaac Newton, an apple, universal gravity."
+    },
+    {
+     "nr": 37,
+     "start": 5.513,
+     "duur": 1.358,
+     "eind": 6.871,
+     "tekst": "These letters told a different one."
+    },
+    {
+     "nr": 38,
+     "start": 7.511,
+     "duur": 4.255,
+     "eind": 11.766,
+     "tekst": "They were between Newton, the chemist Robert Boyle, and the French thinker Blaise Pascal."
+    },
+    {
+     "nr": 39,
+     "start": 12.086,
+     "duur": 2.245,
+     "eind": 14.331,
+     "tekst": "And they showed Pascal getting to gravity first."
+    },
+    {
+     "nr": 40,
+     "start": 14.651,
+     "duur": 0.667,
+     "eind": 15.318,
+     "tekst": "A Frenchman."
+    },
+    {
+     "nr": 41,
+     "start": 16.758,
+     "duur": 4.7,
+     "eind": 21.458,
+     "tekst": "In eighteen sixty-seven, Chasles took them to the Academy and laid them before the members."
+    },
+    {
+     "nr": 42,
+     "start": 21.938,
+     "duur": 3.939,
+     "eind": 25.877,
+     "tekst": "One of the great discoveries in science was about to change nationality."
+    },
+    {
+     "nr": 43,
+     "start": 27.317,
+     "duur": 2.003,
+     "eind": 29.32,
+     "tekst": "But the handwriting didn't look like Pascal's."
+    },
+    {
+     "nr": 44,
+     "start": 30.6,
+     "duur": 1.507,
+     "eind": 32.107,
+     "tekst": "And somebody checked Newton's age."
+    },
+    {
+     "nr": 45,
+     "start": 32.747,
+     "duur": 2.816,
+     "eind": 35.563,
+     "tekst": "When the letters were supposedly written, he was about eleven."
+    },
+    {
+     "nr": 46,
+     "start": 36.203,
+     "duur": 3.443,
+     "eind": 39.646,
+     "tekst": "So Pascal had been discussing the laws of the universe with a child."
+    },
+    {
+     "nr": 47,
+     "start": 41.246,
+     "duur": 1.756,
+     "eind": 43.002,
+     "tekst": "For most forgers, that would be the end."
+    },
+    {
+     "nr": 48,
+     "start": 44.282,
+     "duur": 1.41,
+     "eind": 45.692,
+     "tekst": "Vrain-Lucas picked up his pen."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 5,
+   "titel": "OBJECTION!",
+   "eersteRegel": 49,
+   "DUUR": 43.291666666666664,
+   "globaleStart": 176.917,
+   "STEM": [
+    0.8,
+    2.457,
+    6.153,
+    8.206,
+    11.124,
+    14.47,
+    16.74,
+    18.725,
+    20.907,
+    24.343,
+    30.075,
+    32.105,
+    36.071,
+    40.046
+   ],
+   "regels": [
+    {
+     "nr": 49,
+     "start": 0.8,
+     "duur": 1.337,
+     "eind": 2.137,
+     "tekst": "Somebody raised an objection."
+    },
+    {
+     "nr": 50,
+     "start": 2.457,
+     "duur": 3.216,
+     "eind": 5.673,
+     "tekst": "Then a new letter turned up, and the new letter fixed the objection."
+    },
+    {
+     "nr": 51,
+     "start": 6.153,
+     "duur": 1.653,
+     "eind": 7.806,
+     "tekst": "Another objection. Another letter."
+    },
+    {
+     "nr": 52,
+     "start": 8.206,
+     "duur": 1.958,
+     "eind": 10.164,
+     "tekst": "It was the best customer service in Paris."
+    },
+    {
+     "nr": 53,
+     "start": 11.124,
+     "duur": 3.026,
+     "eind": 14.15,
+     "tekst": "A Pascal expert, Prosper Faug\u00e8re, disputed the letters."
+    },
+    {
+     "nr": 54,
+     "start": 14.47,
+     "duur": 1.15,
+     "eind": 15.62,
+     "tekst": "Chasles answered him in print."
+    },
+    {
+     "nr": 55,
+     "start": 16.74,
+     "duur": 1.665,
+     "eind": 18.405,
+     "tekst": "My favourite example is Galileo."
+    },
+    {
+     "nr": 56,
+     "start": 18.725,
+     "duur": 1.862,
+     "eind": 20.587,
+     "tekst": "The critics had spotted a small problem."
+    },
+    {
+     "nr": 57,
+     "start": 20.907,
+     "duur": 2.876,
+     "eind": 23.783,
+     "tekst": "By then, he was blind, so he couldn't have written those letters."
+    },
+    {
+     "nr": 58,
+     "start": 24.343,
+     "duur": 3.812,
+     "eind": 28.155,
+     "tekst": "And along came a letter revealing that Galileo had only been pretending."
+    },
+    {
+     "nr": 59,
+     "start": 30.075,
+     "duur": 1.63,
+     "eind": 31.705,
+     "tekst": "Every attack made the collection bigger."
+    },
+    {
+     "nr": 60,
+     "start": 32.105,
+     "duur": 3.326,
+     "eind": 35.431,
+     "tekst": "And every answer came from the one man Chasles should have been questioning."
+    },
+    {
+     "nr": 61,
+     "start": 36.071,
+     "duur": 2.055,
+     "eind": 38.126,
+     "tekst": "There was one question no letter could fix."
+    },
+    {
+     "nr": 62,
+     "start": 40.046,
+     "duur": 1.016,
+     "eind": 41.062,
+     "tekst": "Where are you getting these?"
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 6,
+   "titel": "THE WITNESS",
+   "eersteRegel": 63,
+   "DUUR": 44.208333333333336,
+   "globaleStart": 220.208,
+   "STEM": [
+    1.6,
+    3.835,
+    7.215,
+    11.04,
+    13.906,
+    15.021,
+    16.211,
+    17.351,
+    22.303,
+    23.781,
+    26.556,
+    31.31,
+    34.609,
+    37.798
+   ],
+   "regels": [
+    {
+     "nr": 63,
+     "start": 1.6,
+     "duur": 1.915,
+     "eind": 3.515,
+     "tekst": "In the end, Chasles had to name his supplier."
+    },
+    {
+     "nr": 64,
+     "start": 3.835,
+     "duur": 2.66,
+     "eind": 6.495,
+     "tekst": "In eighteen sixty-nine, Vrain-Lucas was arrested."
+    },
+    {
+     "nr": 65,
+     "start": 7.215,
+     "duur": 3.345,
+     "eind": 10.56,
+     "tekst": "In February eighteen seventy, the case went to court in Paris."
+    },
+    {
+     "nr": 66,
+     "start": 11.04,
+     "duur": 1.426,
+     "eind": 12.466,
+     "tekst": "And Chasles was called as a witness."
+    },
+    {
+     "nr": 67,
+     "start": 13.906,
+     "duur": 0.635,
+     "eind": 14.541,
+     "tekst": "Imagine it."
+    },
+    {
+     "nr": 68,
+     "start": 15.021,
+     "duur": 0.79,
+     "eind": 15.811,
+     "tekst": "You have theorems."
+    },
+    {
+     "nr": 69,
+     "start": 16.211,
+     "duur": 0.66,
+     "eind": 16.871,
+     "tekst": "You have a medal."
+    },
+    {
+     "nr": 70,
+     "start": 17.351,
+     "duur": 4.312,
+     "eind": 21.663,
+     "tekst": "And you have to stand up and confirm, out loud, that you bought letters from Galileo."
+    },
+    {
+     "nr": 71,
+     "start": 22.303,
+     "duur": 0.838,
+     "eind": 23.141,
+     "tekst": "From Cleopatra."
+    },
+    {
+     "nr": 72,
+     "start": 23.781,
+     "duur": 0.855,
+     "eind": 24.636,
+     "tekst": "And from Lazarus."
+    },
+    {
+     "nr": 73,
+     "start": 26.556,
+     "duur": 4.034,
+     "eind": 30.59,
+     "tekst": "Vrain-Lucas got two years in prison and a fine of five hundred francs."
+    },
+    {
+     "nr": 74,
+     "start": 31.31,
+     "duur": 2.819,
+     "eind": 34.129,
+     "tekst": "At his average price, that's about a hundred forgeries."
+    },
+    {
+     "nr": 75,
+     "start": 34.609,
+     "duur": 2.469,
+     "eind": 37.078,
+     "tekst": "Or, at his usual speed, eleven days of work."
+    },
+    {
+     "nr": 76,
+     "start": 37.798,
+     "duur": 4.315,
+     "eind": 42.113,
+     "tekst": "Which leaves one problem: what do you do with twenty-seven thousand fake documents?"
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 7,
+   "titel": "OLD BOOKS",
+   "eersteRegel": 77,
+   "DUUR": 43.25,
+   "globaleStart": 264.417,
+   "STEM": [
+    1.2,
+    3.034,
+    6.136,
+    8.948,
+    10.488,
+    13.524,
+    16.688,
+    19.657,
+    25.616,
+    30.961,
+    33.941,
+    37.197
+   ],
+   "regels": [
+    {
+     "nr": 77,
+     "start": 1.2,
+     "duur": 1.354,
+     "eind": 2.554,
+     "tekst": "Nearly all of them were destroyed."
+    },
+    {
+     "nr": 78,
+     "start": 3.034,
+     "duur": 2.542,
+     "eind": 5.576,
+     "tekst": "Alexander, Mary Magdalene, Cleopatra. Gone."
+    },
+    {
+     "nr": 79,
+     "start": 6.136,
+     "duur": 1.052,
+     "eind": 7.188,
+     "tekst": "Newton kept gravity."
+    },
+    {
+     "nr": 80,
+     "start": 8.948,
+     "duur": 1.06,
+     "eind": 10.008,
+     "tekst": "Chasles kept something too."
+    },
+    {
+     "nr": 81,
+     "start": 10.488,
+     "duur": 2.636,
+     "eind": 13.124,
+     "tekst": "His name is on the Eiffel Tower, one of seventy-two."
+    },
+    {
+     "nr": 82,
+     "start": 13.524,
+     "duur": 1.404,
+     "eind": 14.928,
+     "tekst": "As far as I know, it's genuine."
+    },
+    {
+     "nr": 83,
+     "start": 16.688,
+     "duur": 1.849,
+     "eind": 18.537,
+     "tekst": "And Vrain-Lucas? He got out of prison."
+    },
+    {
+     "nr": 84,
+     "start": 19.657,
+     "duur": 4.839,
+     "eind": 24.496,
+     "tekst": "Then he was convicted twice more. This time it was rare books, stolen from libraries."
+    },
+    {
+     "nr": 85,
+     "start": 25.616,
+     "duur": 4.225,
+     "eind": 29.841,
+     "tekst": "In the end, he settled near his old home, in Ch\u00e2teaudun, and sold old books."
+    },
+    {
+     "nr": 86,
+     "start": 30.961,
+     "duur": 1.22,
+     "eind": 32.181,
+     "tekst": "I'd have just one question."
+    },
+    {
+     "nr": 87,
+     "start": 33.941,
+     "duur": 1.016,
+     "eind": 34.957,
+     "tekst": "Where are you getting these?"
+    },
+    {
+     "nr": 88,
+     "start": 37.197,
+     "duur": 3.154,
+     "eind": 40.351,
+     "tekst": "If you ever find one with Cleopatra in it, check the language."
+    }
+   ]
+  }
+ ]
+}
