@@ -3,7 +3,7 @@ import { f, p, g, rect, line, ell, text, lerp, clamp, prog, smooth, easeOut, eas
 import { GOUD, GOUD_S } from './vrain-voorwerpen.mjs';
 
 // ---------- Ondertitels ----------
-const ZWAK = new Set(['a', 'an', 'the', 'of', 'to', 'in', 'and', 'or', 'for', 'with', 'by', 'from', 'at', 'on', "he'd", 'he', 'his', 'she', 'was', 'were', 'that', 'is', 'as', 'my', 'about', 'no', "it's", 'had', 'one', 'two', 'this', 'their', "i'd", 'because', 'after', 'but', 'denis', 'michel', 'blaise', 'prosper', 'robert', 'isaac', 'mary', 'julius', 'old', 'royal', 'twenty-seven', 'eighteen', 'hundred', 'you', 'supposedly', "cleopatra's", 'customer', 'very']);
+const ZWAK = new Set(['a', 'an', 'the', 'of', 'to', 'in', 'and', 'or', 'for', 'with', 'by', 'from', 'at', 'on', "he'd", 'he', 'his', 'she', 'was', 'were', 'that', 'is', 'as', 'my', 'about', 'no', "it's", 'had', 'one', 'two', 'this', 'their', "i'd", 'because', 'after', 'but', 'denis', 'michel', 'blaise', 'prosper', 'robert', 'isaac', 'mary', 'julius', 'old', 'royal', 'twenty-seven', 'eighteen', 'hundred', 'you', 'supposedly', "cleopatra's", 'customer', 'very', "labourer's"]);
 // Knipt een regel in korte stukken: altijd na een zin, liefst na een komma, nooit na een lidwoord
 export function knip(tekst, max = 36) {
   return tekst.split(/(?<=[.?!])\s+/).flatMap((zin) => {

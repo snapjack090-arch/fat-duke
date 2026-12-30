@@ -497,3 +497,20 @@ export function academielid(i = 0, { buig = 0, kantel = 0, ogen: og = false, loo
 export function academierij({ n = 7, stap = 260, x0 = 120, y = 0, s = 1, buig = 0, zaad = 0, ...rest } = {}) {
   return Array.from({ length: n }, (_, i) => g(academielid((i * 3 + zaad) % 4, { ...rest, buig: typeof buig === 'function' ? buig(i) : buig }), { x: x0 + i * stap + (((i + zaad) * 53) % 31) - 15, y, s: s * (0.94 + (((i + zaad) * 37) % 13) / 100) })).join('');
 }
+
+// ---------- Toegevoegd voor hoofdstuk 2 ----------
+// Vrain-Lucas als jongen op het land, ongeveer 640 hoog. veer: ganzenveer achter het oor
+const jongLijf = (d) => {
+  const q = d * 10, t = [[-30, -186], [30, -186], [72, -164], [78, -126], [68, 16], [-68, 16], [-78, -126], [-72, -164]];
+  return f(t, '#c9b894') + f([[22 + q, -186], [30, -186], [72, -164], [78, -126], [68, 16], [24 + q, 16]], '#857450') + o(t) + p([[-16, -206], [16, -206], [22, -180], [0, -158], [-22, -180]], VL.huid[1], 5) +
+    [-1, 1].map((s) => p([[s * 50, -174], [s * 34, -180], [s * 24 + q, -60], [s * 40 + q, -56]], '#6b4a2c', 4)).join('') + p([[-44 + q, -78], [44 + q, -78], [66, 16], [-66, 16]], '#4f6b4a', 5) + f([[14 + q, -76], [42 + q, -76], [63, 14], [18 + q, 14]], '#273a2a') + g(p([[-13, -13], [12, -11], [11, 13], [-12, 12]], '#a3814a', 4), { x: -34, y: -14, r: 8 });
+};
+const JONG = { H: 214, T: 184, SW: 76, aw: 22, l1: 86, l2: 62, pw: 14, hs: 0.74, hx: 28, bw: 22, nek: 8, sz: 3, broek: ['#4f6b4a', '#273a2a'], schoen: ['#a5713f', '#6b421f'], mouw: ['#c9b894', '#857450'], mouwR: ['#a8976f', '#6d5e3e'], huid: VL.huid, lijf: jongLijf };
+export const jongeVrain = ({ veer = false, ...P } = {}) => mens({ ...JONG, kop: (k) => g(vrainHoofd({ ...k, veer }), { sx: 1.02, sy: 0.88 }) }, P);
+
+// Losse arm van Vrain-Lucas voor close-ups. Oorsprong: de greep van de hand. zij: 1 = komt van links, -1 = van rechts.
+// hoek: graden waarmee de arm naar het lichaam toe daalt; lang: lengte van de mouw (laat die buiten beeld eindigen)
+export function vrainArm({ zij = -1, hoek = 25, lang = 1100, hand: soort = 'greep', vast = '', hr = 0 } = {}) {
+  const S = { ...vrainSpec({}), aw: 36, l1: lang, l2: 170 }, D = lang + 170 + GREEP * S.hs - 1, a = (hoek * Math.PI) / 180;
+  return arm(S, -zij, [-zij * Math.cos(a) * D, Math.sin(a) * D], [0, 0], { hand: soort, vast, hr });
+}
