@@ -118,3 +118,16 @@ Er zijn ruim 15 bruikbare feiten met twee bronnen, met begin, conflict, wending 
 2. **De kikkerslag van Windham (1754)**: een dorp wapent zich tegen wat brulkikkers blijken te zijn. Meerdere Engelstalige video's gevonden (minstens vier over dit verhaal) en het verhaal is dun en deels folklore. ([New England Historical Society](https://www.newenglandhistoricalsociety.com/the-great-windham-frog-fight-1754/), [Mill Museum](https://millmuseum.org/windham-frog-fight/))
 3. **De zeeslang van Gloucester (1817)**: geleerden verklaren een misvormde zwarte slang tot jong van een zeemonster. Al veel video's. ([Library of Congress](https://blogs.loc.gov/folklife/2016/08/great-american-sea-serpent/), [Mental Floss](https://www.mentalfloss.com/history/mystery/great-new-england-sea-serpent-mystery-1817-gloucester-massachusetts))
 4. **De leugenstenen van Beringer (1725)**: collega's foppen een professor met zelfgemaakte fossielen. Bekender, met meerdere video's, en wie de dader was is omstreden. ([Geological Society](https://www.geolsoc.org.uk/Library-and-Information-Services/Collection-Highlights/Lithographiae-Wirceburgensis), [Museum of Hoaxes](https://hoaxes.org/archive/permalink/the_lying_stones_of_dr._beringer))
+
+## Controle op geopende bronpagina's (31 december 2026)
+
+De waarschuwing bovenaan geldt niet meer voor de feiten in het script. Geopend zijn: MacTutor (twee pagina's), Wikipedia (Vrain-Lucas in het Engels en Frans, Chasles), Broadley hoofdstuk III (Gutenberg), Linda Hall Library, Museum of Hoaxes, Bibliophilie, Amusing Planet, La Brújula Verde en antiquariaat Lynge.
+
+- **Bevestigd bij minstens twee bronnen:** feit 1, 2, 3, 8, 9 (tellingen van 27.000 tot 30.000), 10, 11, 12, 13, 14, 15, 16, 18, 24, 26 en 27. Feit 4 staat alleen bij MacTutor.
+- **Feit 5:** zoon van een landarbeider en een dienstbode; "bescheiden afkomst" bij twee bronnen.
+- **Feit 17:** MacTutor zegt ongeveer tien, Amusing Planet en Bibliophilie elf, Broadley drie jaar.
+- **Feit 19 (Galileo deed alsof hij blind was):** nu ook bij Amusing Planet, dus twee bronnen.
+- **Feit 20:** La Brújula Verde noemt Faugère als Pascalkenner die een ander oordeel had; Chasles' gedrukte antwoord uit 1867 staat bij Lynge. Wat Faugère precies schreef, is niet gezien. Het script zegt daarom "disputed".
+- **Brief van Cleopatra:** Broadley drukt de tekst af. Ze meldt Caesar dat hun zoon Caesarion het goed maakt en binnenkort naar Marseille kan reizen voor zijn onderwijs.
+- **Feit 29:** bijna alles vernietigd; een klein deel ligt in de Bibliothèque nationale (NAF 709).
+- **Feit 30 en 31:** na zijn vrijlating in 1872 is hij nog twee keer veroordeeld, in 1873 (drie jaar) en 1876 (vier jaar), onder meer voor diefstal van zeldzame boeken. Daarna verkocht hij oude boeken in Châteaudun, waar hij in 1881 overleed. (Franse Wikipedia, Bibliophilie, La Brújula Verde)
