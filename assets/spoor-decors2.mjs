@@ -304,9 +304,9 @@ export function decorHboven({ moment = 'schemer' } = {}) {
   s += rij(56, (i) => { const x = 900 + rnd(i * 3) * 1250, y = -180 + rnd(i * 7) * 1300, d = Math.min(...BOCHT.map(([a, b]) => Math.hypot(a - x, b - y))); if (d < 350) return ''; const r = 34 + rnd(i) * 30; return f(veelhoek(x + 14, y + 16, r, 8, rnd(i)), INK, 0.35) + p(veelhoek(x, y, r, 8, rnd(i)), k.boom, 5) + f(veelhoek(x - r * 0.2, y - r * 0.2, r * 0.5, 7, rnd(i)), k.hS); });
   s += line(BOCHT, 124, k.bed); for (let i = 0; i < 62; i++) { const [x, y, a] = bochtXY(i / 61); s += g(p([[-9, -50], [9, -50], [9, 50], [-9, 50]], '#5e3a26', 4), { x, y, r: a }); }
   s += [-30, 30].map((d) => line(B(d), 14) + line(B(d), 7, '#b4bcc8')).join('');
-  // tunnel links
-  s += p([[-500, 60], [120, 90], [200, 190], [180, 330], [210, 480], [110, 600], [-500, 640]], k.h, 8) + rij(8, (i) => p(veelhoek(-140 + rnd(i * 3) * 230, 150 + i * 56, 34, 8, i), k.boom, 5)) + p([[176, 200], [236, 200], [236, 480], [176, 480]], k.steen, 7) + f([[206, 203], [233, 203], [233, 477], [206, 477]], k.steenS);
-  return { achter: s, voor: '' };
+  // tunnel links: aparte laag over de trein
+  const mond = p([[-500, 60], [120, 90], [200, 190], [180, 330], [210, 480], [110, 600], [-500, 640]], k.h, 8) + rij(8, (i) => p(veelhoek(-140 + rnd(i * 3) * 230, 150 + i * 56, 34, 8, i), k.boom, 5)) + p([[176, 200], [236, 200], [236, 480], [176, 480]], k.steen, 7) + f([[206, 203], [233, 203], [233, 477], [206, 477]], k.steenS);
+  return { achter: s, mond, voor: '' };
 }
 // Lege lijn in perspectief tot de horizon (scène 54, 68). Lagen: achter, voor
 export function decorHeinde({ moment = 'grauw', t = 0, palen = true } = {}) {
