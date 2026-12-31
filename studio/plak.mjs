@@ -21,9 +21,11 @@ if (new Set(info.map((x) => x.maat)).size > 1) throw new Error(`Verschillende fo
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'fatduke-'));
 try {
   const list = path.join(tmp, 'lijst.txt');
-  fs.writeFileSync(list, delen.map((f) => `file '${path.resolve(f).replace(/\\/g, '/').replace(/'/g, "'\\''")}'`).join('\n'));
-  // Geluid per deel op exact de lengte van het beeld, zodat het nooit gaat verschuiven
-  const audio = info.map((x, i) => `[${i + 1}:a]apad,atrim=0:${x.duur.toFixed(6)},asetpts=PTS-STARTPTS[a${i}]`).join(';');
+  // duration per deel: anders schuift het beeld bij elke las een paar beelden op, omdat het geluidsspoor net iets langer is
+  fs.writeFileSync(list, delen.map((f, i) => `file '${path.resolve(f).replace(/\\/g, '/').replace(/'/g, "'\\''")}'\nduration ${info[i].duur.toFixed(6)}`).join('\n'));
+  // Geluid per deel op exact de lengte van het beeld, zodat het nooit gaat verschuiven.
+  // Tijdstempels eerst opnieuw uit de samples: loudnorm laat aan het eind van elk deel sprongen achter.
+  const audio = info.map((x, i) => `[${i + 1}:a]asetpts=N/SR/TB,apad,atrim=0:${x.duur.toFixed(6)},asetpts=PTS-STARTPTS[a${i}]`).join(';');
   execFileSync(ffmpeg, ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', list, ...delen.flatMap((f) => ['-i', f]),
     '-filter_complex', `${audio};${info.map((_, i) => `[a${i}]`).join('')}concat=n=${delen.length}:v=0:a=1[a]`,
     '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', out], { stdio: 'inherit' });
