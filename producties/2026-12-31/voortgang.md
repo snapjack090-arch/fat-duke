@@ -10,8 +10,28 @@ Branch: `claude/spoorwegoorlog`. Lees dit eerst en werk het bij na elke stap.
 - [x] Hoofdstuk 1 (`bron/h1.mjs`, `bron/geluid-h1.mjs`)
 - [x] Hoofdstuk 2 (`bron/h2.mjs`, `bron/geluid-h2.mjs`)
 - [x] Proefstuk `proef-h1-h2.mp4` en `verslag.md` (maken: `node studio/lang.mjs producties/2026-12-31 4 --alleen 1,2 --proef proef-h1-h2.mp4`)
-- [ ] **STOP: de eigenaar bekijkt eerst hoofdstuk 1 en 2.** Begin niet aan hoofdstuk 3 zonder zijn akkoord.
-- [ ] Hoofdstuk 3 tot en met 22
+- [x] Groen licht van de eigenaar om door te gaan met de rest (31 december 2026)
+- [ ] Ontwerp voor hoofdstuk 3 tot en met 22 (run A, zie `bron/opdracht-h3-h22.md`)
+- [ ] Hoofdstuk 3
+- [ ] Hoofdstuk 4
+- [ ] Hoofdstuk 5
+- [ ] Hoofdstuk 6
+- [ ] Hoofdstuk 7
+- [ ] Hoofdstuk 8
+- [ ] Hoofdstuk 9
+- [ ] Hoofdstuk 10
+- [ ] Hoofdstuk 11
+- [ ] Hoofdstuk 12
+- [ ] Hoofdstuk 13
+- [ ] Hoofdstuk 14
+- [ ] Hoofdstuk 15
+- [ ] Hoofdstuk 16
+- [ ] Hoofdstuk 17
+- [ ] Hoofdstuk 18
+- [ ] Hoofdstuk 19
+- [ ] Hoofdstuk 20
+- [ ] Hoofdstuk 21
+- [ ] Hoofdstuk 22
 - [ ] Hele video plakken en controleren
 
 ## Afspraken
