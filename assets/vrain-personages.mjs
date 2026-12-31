@@ -514,3 +514,13 @@ export function vrainArm({ zij = -1, hoek = 25, lang = 1100, hand: soort = 'gree
   const S = { ...vrainSpec({}), aw: 36, l1: lang, l2: 170 }, D = lang + 170 + GREEP * S.hs - 1, a = (hoek * Math.PI) / 180;
   return arm(S, -zij, [-zij * Math.cos(a) * D, Math.sin(a) * D], [0, 0], { hand: soort, vast, hr });
 }
+
+// ---------- Toegevoegd voor hoofdstuk 3 ----------
+// Chasles als jonge man: zelfde kop en jas, maar met bruin haar en bruine bakkebaarden, zonder medaille
+const jongHaar = (q) => p([[-80, -146], [-92, -196], [-70, -240], [-24, -262], [34, -256], [78, -232], [92, -190], [80, -146], [66 - q * 0.4, -178], [34 + q, -204], [-10 + q, -190], [-44 + q, -200], [-64, -176]], '#7a4a2a', 6) + f([[34, -253], [76, -230], [89, -190], [79, -152], [66, -181], [36 + q, -206], [50, -226]], '#45261a') + line([[-62, -222], [-30, -240], [8, -242]], 4, '#a5713f');
+export const jongeChasles = (P = {}) => mens({ ...CHASLES, kop: ({ draai = 0, ...k }) => chaslesHoofd({ draai, zonderlijn: true, ...k }).replace(/#e4dfd3/g, '#7a4a2a').replace(/#97918c/g, '#45261a').replace(/#625c5c/g, '#2a1510') + jongHaar(draai * 16) }, { medaille: false, ...P });
+// Losse mouw in een andere kleur, van dezelfde bouw als vrainArm. jas, huid: [kleur, schaduw]
+export function andereArm({ jas = [CH.jas, CH.jasS], huid = CH.huid, zij = -1, hoek = 25, lang = 1100, hand: soort = 'greep', vast = '', hr = 0 } = {}) {
+  const S = { ...vrainSpec({}), aw: 36, l1: lang, l2: 170, mouw: jas, mouwR: jas, huid, lap: null, vlek: false }, D = lang + 170 + GREEP * S.hs - 1, a = (hoek * Math.PI) / 180;
+  return arm(S, -zij, [-zij * Math.cos(a) * D, Math.sin(a) * D], [0, 0], { hand: soort, vast, hr });
+}

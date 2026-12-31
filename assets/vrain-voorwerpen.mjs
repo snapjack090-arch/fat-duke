@@ -169,3 +169,15 @@ export function grafiek({ titel = '', punten = [[0, 0.95], [0.2, 0.8], [0.35, 0.
   return p([[-b / 2 - 18, -h / 2 - 18], [b / 2 + 18, -h / 2 - 18], [b / 2 + 18, h / 2 + 18], [-b / 2 - 18, h / 2 + 18]], GOUD, 6) + f([[b / 2, -h / 2 - 15], [b / 2 + 15, -h / 2 - 15], [b / 2 + 15, h / 2 + 15], [-b / 2 - 15, h / 2 + 15], [-b / 2, h / 2], [b / 2, h / 2]], GOUD_S) + p([[-b / 2, -h / 2], [b / 2, -h / 2], [b / 2, h / 2], [-b / 2, h / 2]], PAPIER, 5) +
     [0.25, 0.5, 0.75].map((y) => line([[X(0), Y(y)], [X(1), Y(y)]], 2, '#c2a974')).join('') + line([[X(0), Y(1.05)], [X(0), Y(0)], [X(1), Y(0)]], 6) + (l.length > 1 ? line(l, 17) + line(l, 10, kleur) : '') + (titel ? text(titel, 0, -h / 2 + 50, 46, { sw: 8, ls: 1 }) : '');
 }
+
+// ---------- Toegevoegd voor hoofdstuk 3 ----------
+// Liggend bundeltje brieven met een blauw-wit-rood lint, 180 x 74. Oorsprong: midden onder. gloed: verlicht papier
+export function bundel({ gloed = false, strik = true } = {}) {
+  let s = '';
+  for (let i = 0; i < 4; i++) { const d = [0, 7, -5, 3][i], y = -i * 17; s += p([[d - 88, y], [d - 86, y - 17], [d + 86, y - 17], [d + 88, y]], gloed ? '#fff3c4' : PAPIER, 4) + f([[d + 34, y - 2], [d + 38, y - 15], [d + 84, y - 15], [d + 85, y - 2]], gloed ? '#f0cf7a' : '#a98e5c'); }
+  if (!strik) return s;
+  return s + [[-13, BLAUW], [-4, WIT], [5, ROOD]].map(([x, c]) => rect(x, -68, 9, 68, c)).join('') + o([[-13, 0], [-13, -69], [14, -69], [14, 0]], 4) +
+    p([[0, -70], [-46, -102], [-54, -70]], BLAUW, 4) + p([[0, -70], [46, -102], [54, -70]], ROOD, 4) + p([[-11, -84], [11, -84], [11, -62], [-11, -62]], WIT, 4);
+}
+// Passer, oorsprong in het scharnier; de punten zitten op y = 150
+export const passer = (open = 14) => [-1, 1].map((k) => g(p([[-8, 0], [8, 0], [4, 120], [0, 150], [-4, 120]], k < 0 ? GOUD : GOUD_S, 4), { r: -k * open })).join('') + p([[-7, -34], [7, -34], [9, -10], [-9, -10]], GOUD, 4) + ell(0, 0, 14, 14, GOUD, 4) + ell(0, 0, 5, 5, INK);
