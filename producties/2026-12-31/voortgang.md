@@ -5,7 +5,7 @@ Branch: `claude/spoorwegoorlog`. Lees dit eerst en werk het bij na elke stap.
 ## Stand
 - [x] Onderzoek, script en feitencontrole
 - [x] Stem: 297 regels in `bron/stem/kort/` (flac; de wav's worden vanzelf gemaakt), lengtes in `duren.json`
-- [ ] Tijdplan voor alle 22 hoofdstukken
+- [x] Tijdplan voor alle 22 hoofdstukken (`bron/tijdplan.json`, 18,5 min; maken met `bron/tijdplan.py`)
 - [ ] Ontwerp voor hoofdstuk 1 en 2
 - [ ] Hoofdstuk 1
 - [ ] Hoofdstuk 2

@@ -1,0 +1,2920 @@
+{
+ "totaal": 1110.125,
+ "hoofdstukken": [
+  {
+   "hoofdstuk": 1,
+   "titel": "THE BASKET",
+   "eersteRegel": 1,
+   "DUUR": 53.75,
+   "globaleStart": 0.0,
+   "STEM": [
+    1.4,
+    6.19,
+    9.349,
+    14.102,
+    16.965,
+    21.914,
+    26.932,
+    29.331,
+    34.698,
+    37.306,
+    42.172,
+    47.693
+   ],
+   "regels": [
+    {
+     "nr": 1,
+     "scene": 1,
+     "start": 1.4,
+     "duur": 4.09,
+     "eind": 5.49,
+     "tekst": "It's the night of September sixth, eighteen sixty-nine, in Albany, New York."
+    },
+    {
+     "nr": 2,
+     "scene": 1,
+     "start": 6.19,
+     "duur": 1.859,
+     "eind": 8.049,
+     "tekst": "Across the river, something is on fire."
+    },
+    {
+     "nr": 3,
+     "scene": 1,
+     "start": 9.349,
+     "duur": 2.853,
+     "eind": 12.202,
+     "tekst": "A crowd has gathered outside a railroad office to watch."
+    },
+    {
+     "nr": 4,
+     "scene": 2,
+     "start": 14.102,
+     "duur": 1.863,
+     "eind": 15.965,
+     "tekst": "Nobody is looking at the back of the building."
+    },
+    {
+     "nr": 5,
+     "scene": 2,
+     "start": 16.965,
+     "duur": 3.049,
+     "eind": 20.014,
+     "tekst": "There, a man in a second-floor window is pulling up a basket."
+    },
+    {
+     "nr": 6,
+     "scene": 2,
+     "start": 21.914,
+     "duur": 2.418,
+     "eind": 24.332,
+     "tekst": "In the basket are the railroad's own account books."
+    },
+    {
+     "nr": 7,
+     "scene": 3,
+     "start": 26.932,
+     "duur": 1.299,
+     "eind": 28.231,
+     "tekst": "They've been missing for a month."
+    },
+    {
+     "nr": 8,
+     "scene": 3,
+     "start": 29.331,
+     "duur": 1.767,
+     "eind": 31.098,
+     "tekst": "For part of that time, they were in a tomb."
+    },
+    {
+     "nr": 9,
+     "scene": 4,
+     "start": 34.698,
+     "duur": 1.008,
+     "eind": 35.706,
+     "tekst": "It's a small railroad."
+    },
+    {
+     "nr": 10,
+     "scene": 4,
+     "start": 37.306,
+     "duur": 3.466,
+     "eind": 40.772,
+     "tekst": "But since August it's had two rival bosses, and a battle at a tunnel."
+    },
+    {
+     "nr": 11,
+     "scene": 4,
+     "start": 42.172,
+     "duur": 3.921,
+     "eind": 46.093,
+     "tekst": "Tomorrow at noon it holds an election, and both sides are going to win."
+    },
+    {
+     "nr": 12,
+     "scene": 4,
+     "start": 47.693,
+     "duur": 2.651,
+     "eind": 50.344,
+     "tekst": "So when this is over, who actually gets the railroad?"
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 2,
+   "titel": "SIX VETOES",
+   "eersteRegel": 13,
+   "DUUR": 63.25,
+   "globaleStart": 53.75,
+   "STEM": [
+    1.4,
+    4.565,
+    6.871,
+    12.791,
+    17.119,
+    22.544,
+    28.982,
+    31.613,
+    39.251,
+    43.161,
+    50.408,
+    54.854,
+    57.672
+   ],
+   "regels": [
+    {
+     "nr": 13,
+     "scene": 5,
+     "start": 1.4,
+     "duur": 2.265,
+     "eind": 3.665,
+     "tekst": "In January of that year, the answer was easy."
+    },
+    {
+     "nr": 14,
+     "scene": 5,
+     "start": 4.565,
+     "duur": 0.906,
+     "eind": 5.471,
+     "tekst": "Joseph Ramsey."
+    },
+    {
+     "nr": 15,
+     "scene": 5,
+     "start": 6.871,
+     "duur": 3.52,
+     "eind": 10.391,
+     "tekst": "He'd spent about seventeen years building the Albany and Susquehanna."
+    },
+    {
+     "nr": 16,
+     "scene": 6,
+     "start": 12.791,
+     "duur": 3.328,
+     "eind": 16.119,
+     "tekst": "Pennsylvania had coal, and Albany and New England wanted it."
+    },
+    {
+     "nr": 17,
+     "scene": 6,
+     "start": 17.119,
+     "duur": 4.325,
+     "eind": 21.444,
+     "tekst": "So his line would run from Albany to Binghamton, near the Pennsylvania border."
+    },
+    {
+     "nr": 18,
+     "scene": 6,
+     "start": 22.544,
+     "duur": 1.838,
+     "eind": 24.382,
+     "tekst": "Drawing that on a map takes four seconds."
+    },
+    {
+     "nr": 19,
+     "scene": 7,
+     "start": 28.982,
+     "duur": 1.631,
+     "eind": 30.613,
+     "tekst": "Then Ramsey asked the state for help."
+    },
+    {
+     "nr": 20,
+     "scene": 7,
+     "start": 31.613,
+     "duur": 2.838,
+     "eind": 34.451,
+     "tekst": "Lawmakers passed eight bills for him, and six were vetoed."
+    },
+    {
+     "nr": 21,
+     "scene": 7,
+     "start": 39.251,
+     "duur": 2.91,
+     "eind": 42.161,
+     "tekst": "He was the president, the fundraiser and the legal adviser."
+    },
+    {
+     "nr": 22,
+     "scene": 7,
+     "start": 43.161,
+     "duur": 2.847,
+     "eind": 46.008,
+     "tekst": "When the president needed a lawyer, he didn't have far to walk."
+    },
+    {
+     "nr": 23,
+     "scene": 8,
+     "start": 50.408,
+     "duur": 3.346,
+     "eind": 53.754,
+     "tekst": "Local people bought shares along the way, and so did their towns."
+    },
+    {
+     "nr": 24,
+     "scene": 8,
+     "start": 54.854,
+     "duur": 1.218,
+     "eind": 56.072,
+     "tekst": "Now the whole line was open."
+    },
+    {
+     "nr": 25,
+     "scene": 8,
+     "start": 57.672,
+     "duur": 1.968,
+     "eind": 59.64,
+     "tekst": "He would have it in peace for about five months."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 3,
+   "titel": "THE OPERA HOUSE",
+   "eersteRegel": 26,
+   "DUUR": 47.875,
+   "globaleStart": 117.0,
+   "STEM": [
+    1.4,
+    5.167,
+    8.851,
+    10.362,
+    14.131,
+    15.87,
+    18.134,
+    20.589,
+    22.862,
+    25.677,
+    27.737,
+    31.229,
+    36.701,
+    43.181
+   ],
+   "regels": [
+    {
+     "nr": 26,
+     "scene": 9,
+     "start": 1.4,
+     "duur": 3.393,
+     "eind": 4.793,
+     "tekst": "At Binghamton, Ramsey's tracks met a much bigger railroad, the Erie."
+    },
+    {
+     "nr": 27,
+     "scene": 9,
+     "start": 5.167,
+     "duur": 3.31,
+     "eind": 8.477,
+     "tekst": "The rails were the same width, so a train could roll straight across."
+    },
+    {
+     "nr": 28,
+     "scene": 9,
+     "start": 8.851,
+     "duur": 1.137,
+     "eind": 9.988,
+     "tekst": "That was handy for Ramsey."
+    },
+    {
+     "nr": 29,
+     "scene": 9,
+     "start": 10.362,
+     "duur": 2.41,
+     "eind": 12.772,
+     "tekst": "It was also handy for the two men who ran the Erie."
+    },
+    {
+     "nr": 30,
+     "scene": 10,
+     "start": 14.131,
+     "duur": 1.365,
+     "eind": 15.496,
+     "tekst": "Jay Gould was the quiet one."
+    },
+    {
+     "nr": 31,
+     "scene": 10,
+     "start": 15.87,
+     "duur": 1.89,
+     "eind": 17.76,
+     "tekst": "He looked at Ramsey's line and saw coal."
+    },
+    {
+     "nr": 32,
+     "scene": 10,
+     "start": 18.134,
+     "duur": 1.231,
+     "eind": 19.365,
+     "tekst": "Jim Fisk was the other one."
+    },
+    {
+     "nr": 33,
+     "scene": 11,
+     "start": 20.589,
+     "duur": 1.899,
+     "eind": 22.488,
+     "tekst": "At fifteen, he'd run away with a circus."
+    },
+    {
+     "nr": 34,
+     "scene": 11,
+     "start": 22.862,
+     "duur": 2.441,
+     "eind": 25.303,
+     "tekst": "Now he helped run a railroad from an opera house."
+    },
+    {
+     "nr": 35,
+     "scene": 11,
+     "start": 25.677,
+     "duur": 0.837,
+     "eind": 26.514,
+     "tekst": "I mean that literally."
+    },
+    {
+     "nr": 36,
+     "scene": 11,
+     "start": 27.737,
+     "duur": 3.118,
+     "eind": 30.855,
+     "tekst": "The Erie had its offices in the Grand Opera House in New York."
+    },
+    {
+     "nr": 37,
+     "scene": 11,
+     "start": 31.229,
+     "duur": 3.704,
+     "eind": 34.933,
+     "tekst": "Fisk also had some steamboats, so he liked to dress as an admiral."
+    },
+    {
+     "nr": 38,
+     "scene": 12,
+     "start": 36.701,
+     "duur": 4.984,
+     "eind": 41.685,
+     "tekst": "But a year earlier, he and Gould had fought one of America's richest men for the Erie, and won."
+    },
+    {
+     "nr": 39,
+     "scene": 12,
+     "start": 43.181,
+     "duur": 2.882,
+     "eind": 46.063,
+     "tekst": "In June, they started buying shares in Ramsey's railroad."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 4,
+   "titel": "VOTES FOR SALE",
+   "eersteRegel": 40,
+   "DUUR": 46.041666666666664,
+   "globaleStart": 164.875,
+   "STEM": [
+    1.4,
+    3.375,
+    7.216,
+    10.884,
+    14.843,
+    16.965,
+    20.98,
+    23.55,
+    26.179,
+    28.558,
+    32.898,
+    35.847,
+    39.311,
+    40.995
+   ],
+   "regels": [
+    {
+     "nr": 40,
+     "scene": 13,
+     "start": 1.4,
+     "duur": 1.601,
+     "eind": 3.001,
+     "tekst": "Shares matter here because they're votes."
+    },
+    {
+     "nr": 41,
+     "scene": 13,
+     "start": 3.375,
+     "duur": 3.467,
+     "eind": 6.842,
+     "tekst": "On September seventh, the shareholders would choose who ran the line."
+    },
+    {
+     "nr": 42,
+     "scene": 13,
+     "start": 7.216,
+     "duur": 2.648,
+     "eind": 9.864,
+     "tekst": "With enough shares, the Erie could simply vote Ramsey out."
+    },
+    {
+     "nr": 43,
+     "scene": 14,
+     "start": 10.884,
+     "duur": 3.586,
+     "eind": 14.47,
+     "tekst": "So both sides went shopping, and that summer the price roughly tripled."
+    },
+    {
+     "nr": 44,
+     "scene": 14,
+     "start": 14.843,
+     "duur": 1.748,
+     "eind": 16.591,
+     "tekst": "The towns along the line had shares too."
+    },
+    {
+     "nr": 45,
+     "scene": 14,
+     "start": 16.965,
+     "duur": 2.995,
+     "eind": 19.96,
+     "tekst": "But they were only allowed to sell for the full price, in cash."
+    },
+    {
+     "nr": 46,
+     "scene": 15,
+     "start": 20.98,
+     "duur": 2.196,
+     "eind": 23.176,
+     "tekst": "Gould and Fisk had a problem with the cash part."
+    },
+    {
+     "nr": 47,
+     "scene": 15,
+     "start": 23.55,
+     "duur": 2.255,
+     "eind": 25.805,
+     "tekst": "So they signed a promise to pay after the election."
+    },
+    {
+     "nr": 48,
+     "scene": 15,
+     "start": 26.179,
+     "duur": 2.005,
+     "eind": 28.184,
+     "tekst": "Provided the towns had voted the right way."
+    },
+    {
+     "nr": 49,
+     "scene": 15,
+     "start": 28.558,
+     "duur": 3.966,
+     "eind": 32.524,
+     "tekst": "That took care of about four hundred and fifty thousand dollars' worth of shares."
+    },
+    {
+     "nr": 50,
+     "scene": 15,
+     "start": 32.898,
+     "duur": 1.182,
+     "eind": 34.08,
+     "tekst": "The cost that day was the ink."
+    },
+    {
+     "nr": 51,
+     "scene": 16,
+     "start": 35.847,
+     "duur": 3.09,
+     "eind": 38.937,
+     "tekst": "Our main source here is an author who couldn't stand the Erie crowd."
+    },
+    {
+     "nr": 52,
+     "scene": 16,
+     "start": 39.311,
+     "duur": 1.31,
+     "eind": 40.621,
+     "tekst": "He liked Ramsey much better."
+    },
+    {
+     "nr": 53,
+     "scene": 16,
+     "start": 40.995,
+     "duur": 2.64,
+     "eind": 43.635,
+     "tekst": "And even he struggled to defend what Ramsey did next."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 5,
+   "titel": "THE TOMB",
+   "eersteRegel": 54,
+   "DUUR": 50.416666666666664,
+   "globaleStart": 210.917,
+   "STEM": [
+    1.4,
+    5.869,
+    8.345,
+    9.872,
+    15.222,
+    21.069,
+    25.265,
+    27.232,
+    29.943,
+    34.229,
+    38.684,
+    41.739,
+    44.922,
+    46.599
+   ],
+   "regels": [
+    {
+     "nr": 54,
+     "scene": 17,
+     "start": 1.4,
+     "duur": 4.095,
+     "eind": 5.495,
+     "tekst": "On August fifth, the railroad issued nine thousand five hundred new shares."
+    },
+    {
+     "nr": 55,
+     "scene": 17,
+     "start": 5.869,
+     "duur": 2.102,
+     "eind": 7.971,
+     "tekst": "Ramsey and his friends signed up for all of them."
+    },
+    {
+     "nr": 56,
+     "scene": 17,
+     "start": 8.345,
+     "duur": 1.153,
+     "eind": 9.498,
+     "tekst": "They put down ten percent."
+    },
+    {
+     "nr": 57,
+     "scene": 17,
+     "start": 9.872,
+     "duur": 3.855,
+     "eind": 13.727,
+     "tekst": "It's a bit like losing at cards, and going next door to print some aces."
+    },
+    {
+     "nr": 58,
+     "scene": 17,
+     "start": 15.222,
+     "duur": 4.827,
+     "eind": 20.049,
+     "tekst": "They apparently never voted with them, but our author still calls it an error of judgment."
+    },
+    {
+     "nr": 59,
+     "scene": 18,
+     "start": 21.069,
+     "duur": 3.822,
+     "eind": 24.891,
+     "tekst": "Now, anyone who wanted to look into those shares would need the company's books."
+    },
+    {
+     "nr": 60,
+     "scene": 18,
+     "start": 25.265,
+     "duur": 1.593,
+     "eind": 26.858,
+     "tekst": "And Ramsey had taken the books away."
+    },
+    {
+     "nr": 61,
+     "scene": 18,
+     "start": 27.232,
+     "duur": 1.691,
+     "eind": 28.923,
+     "tekst": "The Erie sent people to look for them."
+    },
+    {
+     "nr": 62,
+     "scene": 19,
+     "start": 29.943,
+     "duur": 3.912,
+     "eind": 33.855,
+     "tekst": "Over the next month, the books stayed with friends of his in three different towns."
+    },
+    {
+     "nr": 63,
+     "scene": 19,
+     "start": 34.229,
+     "duur": 3.504,
+     "eind": 37.733,
+     "tekst": "And for part of the time, they lay in a tomb in the Albany graveyard."
+    },
+    {
+     "nr": 64,
+     "scene": 19,
+     "start": 38.684,
+     "duur": 1.695,
+     "eind": 40.379,
+     "tekst": "I haven't been able to find out whose."
+    },
+    {
+     "nr": 65,
+     "scene": 19,
+     "start": 41.739,
+     "duur": 1.415,
+     "eind": 43.154,
+     "tekst": "At least the neighbors were discreet."
+    },
+    {
+     "nr": 66,
+     "scene": 20,
+     "start": 44.922,
+     "duur": 1.303,
+     "eind": 46.225,
+     "tekst": "The Erie couldn't find the books."
+    },
+    {
+     "nr": 67,
+     "scene": 20,
+     "start": 46.599,
+     "duur": 1.398,
+     "eind": 47.997,
+     "tekst": "But it knew where to find a judge."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 6,
+   "titel": "SEVEN AGAINST SEVEN",
+   "eersteRegel": 68,
+   "DUUR": 48.333333333333336,
+   "globaleStart": 261.333,
+   "STEM": [
+    1.4,
+    5.419,
+    8.538,
+    13.539,
+    15.306,
+    19.313,
+    22.691,
+    26.555,
+    29.83,
+    31.913,
+    34.654,
+    37.776,
+    41.692,
+    43.634
+   ],
+   "regels": [
+    {
+     "nr": 68,
+     "scene": 21,
+     "start": 1.4,
+     "duur": 3.645,
+     "eind": 5.045,
+     "tekst": "The railroad's board had fourteen men, and they were split seven to seven."
+    },
+    {
+     "nr": 69,
+     "scene": 21,
+     "start": 5.419,
+     "duur": 2.031,
+     "eind": 7.45,
+     "tekst": "Take Ramsey away, and it's seven to six."
+    },
+    {
+     "nr": 70,
+     "scene": 21,
+     "start": 8.538,
+     "duur": 3.982,
+     "eind": 12.52,
+     "tekst": "So the Erie's lawyers went to see George Barnard, a judge in New York City."
+    },
+    {
+     "nr": 71,
+     "scene": 22,
+     "start": 13.539,
+     "duur": 1.393,
+     "eind": 14.932,
+     "tekst": "Barnard signed an injunction."
+    },
+    {
+     "nr": 72,
+     "scene": 22,
+     "start": 15.306,
+     "duur": 3.633,
+     "eind": 18.939,
+     "tekst": "That's a judge ordering you to stop, and you can be arrested if you don't."
+    },
+    {
+     "nr": 73,
+     "scene": 22,
+     "start": 19.313,
+     "duur": 2.358,
+     "eind": 21.671,
+     "tekst": "This one ordered Ramsey to stop being president."
+    },
+    {
+     "nr": 74,
+     "scene": 23,
+     "start": 22.691,
+     "duur": 3.49,
+     "eind": 26.181,
+     "tekst": "Then a judge in Albany ordered some of the other side to stop, too."
+    },
+    {
+     "nr": 75,
+     "scene": 23,
+     "start": 26.555,
+     "duur": 2.901,
+     "eind": 29.456,
+     "tekst": "That order needed an answer, and the answer needed an answer."
+    },
+    {
+     "nr": 76,
+     "scene": 23,
+     "start": 29.83,
+     "duur": 1.709,
+     "eind": 31.539,
+     "tekst": "Barnard's orders went by telegraph."
+    },
+    {
+     "nr": 77,
+     "scene": 23,
+     "start": 31.913,
+     "duur": 2.367,
+     "eind": 34.28,
+     "tekst": "One batch of replies took the train, for hours."
+    },
+    {
+     "nr": 78,
+     "scene": 23,
+     "start": 34.654,
+     "duur": 1.355,
+     "eind": 36.009,
+     "tekst": "The telegram got there first."
+    },
+    {
+     "nr": 79,
+     "scene": 24,
+     "start": 37.776,
+     "duur": 3.542,
+     "eind": 41.318,
+     "tekst": "In the end there were about twenty injunctions, and twenty-two lawsuits."
+    },
+    {
+     "nr": 80,
+     "scene": 24,
+     "start": 41.692,
+     "duur": 1.568,
+     "eind": 43.26,
+     "tekst": "But an injunction only says stop."
+    },
+    {
+     "nr": 81,
+     "scene": 24,
+     "start": 43.634,
+     "duur": 2.292,
+     "eind": 45.926,
+     "tekst": "The Erie wanted a piece of paper that said go."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 7,
+   "titel": "TWO CARETAKERS",
+   "eersteRegel": 82,
+   "DUUR": 54.708333333333336,
+   "globaleStart": 309.667,
+   "STEM": [
+    1.4,
+    3.599,
+    7.94,
+    9.403,
+    15.624,
+    19.46,
+    24.044,
+    30.29,
+    34.321,
+    36.12,
+    40.555,
+    44.643,
+    48.351
+   ],
+   "regels": [
+    {
+     "nr": 82,
+     "scene": 25,
+     "start": 1.4,
+     "duur": 1.825,
+     "eind": 3.225,
+     "tekst": "There is one, and it appoints a receiver."
+    },
+    {
+     "nr": 83,
+     "scene": 25,
+     "start": 3.599,
+     "duur": 3.967,
+     "eind": 7.566,
+     "tekst": "A receiver is a caretaker, put in charge by a court while the owners fight."
+    },
+    {
+     "nr": 84,
+     "scene": 25,
+     "start": 7.94,
+     "duur": 1.089,
+     "eind": 9.029,
+     "tekst": "You'd want someone neutral."
+    },
+    {
+     "nr": 85,
+     "scene": 25,
+     "start": 9.403,
+     "duur": 4.726,
+     "eind": 14.129,
+     "tekst": "On August sixth, the Erie's lawyers wrote an order appointing Jim Fisk, and a colleague."
+    },
+    {
+     "nr": 86,
+     "scene": 26,
+     "start": 15.624,
+     "duur": 3.462,
+     "eind": 19.086,
+     "tekst": "At twenty past ten that night, it only needed Barnard's signature."
+    },
+    {
+     "nr": 87,
+     "scene": 26,
+     "start": 19.46,
+     "duur": 4.21,
+     "eind": 23.67,
+     "tekst": "That morning, Barnard had been seventy-five miles away, with his dying mother."
+    },
+    {
+     "nr": 88,
+     "scene": 26,
+     "start": 24.044,
+     "duur": 2.847,
+     "eind": 26.891,
+     "tekst": "A junior lawyer took the order and walked out into the city."
+    },
+    {
+     "nr": 89,
+     "scene": 26,
+     "start": 30.29,
+     "duur": 2.263,
+     "eind": 32.553,
+     "tekst": "Fifteen minutes later he was back, and it was signed."
+    },
+    {
+     "nr": 90,
+     "scene": 27,
+     "start": 34.321,
+     "duur": 1.425,
+     "eind": 35.746,
+     "tekst": "The judge lived half a mile away."
+    },
+    {
+     "nr": 91,
+     "scene": 27,
+     "start": 36.12,
+     "duur": 2.804,
+     "eind": 38.924,
+     "tekst": "The explanation was that they'd happened to meet in the street."
+    },
+    {
+     "nr": 92,
+     "scene": 28,
+     "start": 40.555,
+     "duur": 3.714,
+     "eind": 44.269,
+     "tekst": "But in Albany, a judge named Rufus Peckham had signed an order too."
+    },
+    {
+     "nr": 93,
+     "scene": 28,
+     "start": 44.643,
+     "duur": 3.334,
+     "eind": 47.977,
+     "tekst": "He'd done it about an hour earlier, and it named a different receiver."
+    },
+    {
+     "nr": 94,
+     "scene": 28,
+     "start": 48.351,
+     "duur": 4.345,
+     "eind": 52.696,
+     "tekst": "At eight the next morning, Fisk came to Albany to explain that he was the real one."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 8,
+   "titel": "RAID NUMBER TWENTY-SIX",
+   "eersteRegel": 95,
+   "DUUR": 47.458333333333336,
+   "globaleStart": 364.375,
+   "STEM": [
+    1.4,
+    5.1,
+    7.489,
+    10.618,
+    17.096,
+    19.752,
+    22.659,
+    26.515,
+    31.06,
+    34.148,
+    37.399,
+    39.902,
+    43.09
+   ],
+   "regels": [
+    {
+     "nr": 95,
+     "scene": 29,
+     "start": 1.4,
+     "duur": 3.326,
+     "eind": 4.726,
+     "tekst": "The man in the office is Van Valkenburg, who runs the trains."
+    },
+    {
+     "nr": 96,
+     "scene": 29,
+     "start": 5.1,
+     "duur": 2.015,
+     "eind": 7.115,
+     "tekst": "He's holding the building for the other receiver."
+    },
+    {
+     "nr": 97,
+     "scene": 29,
+     "start": 7.489,
+     "duur": 2.755,
+     "eind": 10.244,
+     "tekst": "In comes Fisk, with some men, and sits down on the table."
+    },
+    {
+     "nr": 98,
+     "scene": 29,
+     "start": 10.618,
+     "duur": 5.255,
+     "eind": 15.873,
+     "tekst": "He's here to take possession, if necessary with \"millions of money and an unlimited number of men.\""
+    },
+    {
+     "nr": 99,
+     "scene": 30,
+     "start": 17.096,
+     "duur": 2.282,
+     "eind": 19.378,
+     "tekst": "Van Valkenburg tells him the place is taken."
+    },
+    {
+     "nr": 100,
+     "scene": 30,
+     "start": 19.752,
+     "duur": 2.533,
+     "eind": 22.285,
+     "tekst": "Fisk says this is his twenty-sixth raid of this kind."
+    },
+    {
+     "nr": 101,
+     "scene": 30,
+     "start": 22.659,
+     "duur": 2.632,
+     "eind": 25.291,
+     "tekst": "Van Valkenburg \"hoped he would have a good time doing it.\""
+    },
+    {
+     "nr": 102,
+     "scene": 30,
+     "start": 26.515,
+     "duur": 1.146,
+     "eind": 27.661,
+     "tekst": "That was the negotiation."
+    },
+    {
+     "nr": 103,
+     "scene": 31,
+     "start": 31.06,
+     "duur": 2.714,
+     "eind": 33.774,
+     "tekst": "Fisk ordered his men to throw the railroad people out."
+    },
+    {
+     "nr": 104,
+     "scene": 31,
+     "start": 34.148,
+     "duur": 2.877,
+     "eind": 37.025,
+     "tekst": "Moments later, somebody did leave, down the stairs, at speed."
+    },
+    {
+     "nr": 105,
+     "scene": 31,
+     "start": 37.399,
+     "duur": 0.871,
+     "eind": 38.27,
+     "tekst": "It was Jim Fisk."
+    },
+    {
+     "nr": 106,
+     "scene": 31,
+     "start": 39.902,
+     "duur": 2.815,
+     "eind": 42.717,
+     "tekst": "So raid number twenty-six was at the bottom of the stairs."
+    },
+    {
+     "nr": 107,
+     "scene": 31,
+     "start": 43.09,
+     "duur": 1.766,
+     "eind": 44.856,
+     "tekst": "And someone was coming over to arrest it."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 9,
+   "titel": "A DAY OFF",
+   "eersteRegel": 108,
+   "DUUR": 47.375,
+   "globaleStart": 411.833,
+   "STEM": [
+    1.4,
+    5.753,
+    8.414,
+    10.845,
+    13.171,
+    14.906,
+    18.634,
+    22.295,
+    25.114,
+    28.306,
+    30.811,
+    33.916,
+    37.142,
+    42.302
+   ],
+   "regels": [
+    {
+     "nr": 108,
+     "scene": 32,
+     "start": 1.4,
+     "duur": 3.979,
+     "eind": 5.379,
+     "tekst": "He was a small man, and very noisy, and he said he was a police officer."
+    },
+    {
+     "nr": 109,
+     "scene": 32,
+     "start": 5.753,
+     "duur": 2.287,
+     "eind": 8.04,
+     "tekst": "He took Fisk through Albany to the police station."
+    },
+    {
+     "nr": 110,
+     "scene": 32,
+     "start": 8.414,
+     "duur": 2.057,
+     "eind": 10.471,
+     "tekst": "There, it turned out that he worked for the railroad."
+    },
+    {
+     "nr": 111,
+     "scene": 32,
+     "start": 10.845,
+     "duur": 0.967,
+     "eind": 11.812,
+     "tekst": "Fisk was free to go."
+    },
+    {
+     "nr": 112,
+     "scene": 33,
+     "start": 13.171,
+     "duur": 1.361,
+     "eind": 14.532,
+     "tekst": "You'd expect him to be furious."
+    },
+    {
+     "nr": 113,
+     "scene": 33,
+     "start": 14.906,
+     "duur": 3.354,
+     "eind": 18.26,
+     "tekst": "That same day, he complimented Van Valkenburg on his energy."
+    },
+    {
+     "nr": 114,
+     "scene": 33,
+     "start": 18.634,
+     "duur": 3.287,
+     "eind": 21.921,
+     "tekst": "At one point he offered to settle everything with a game of cards."
+    },
+    {
+     "nr": 115,
+     "scene": 33,
+     "start": 22.295,
+     "duur": 2.445,
+     "eind": 24.74,
+     "tekst": "Seventeen years of work, on one hand of seven-up."
+    },
+    {
+     "nr": 116,
+     "scene": 33,
+     "start": 25.114,
+     "duur": 0.745,
+     "eind": 25.859,
+     "tekst": "Nobody dealt."
+    },
+    {
+     "nr": 117,
+     "scene": 34,
+     "start": 28.306,
+     "duur": 2.131,
+     "eind": 30.437,
+     "tekst": "What the two sides did agree on was a day off."
+    },
+    {
+     "nr": 118,
+     "scene": 34,
+     "start": 30.811,
+     "duur": 2.731,
+     "eind": 33.542,
+     "tekst": "No hostilities until Monday morning, nine o'clock."
+    },
+    {
+     "nr": 119,
+     "scene": 34,
+     "start": 33.916,
+     "duur": 2.852,
+     "eind": 36.768,
+     "tekst": "Until then, each side could leave one man in the office."
+    },
+    {
+     "nr": 120,
+     "scene": 34,
+     "start": 37.142,
+     "duur": 3.392,
+     "eind": 40.534,
+     "tekst": "So for one whole Sunday, a railroad war was two men in a room."
+    },
+    {
+     "nr": 121,
+     "scene": 35,
+     "start": 42.302,
+     "duur": 3.254,
+     "eind": 45.556,
+     "tekst": "But at the other end of the line, in Binghamton, the Erie had a sheriff."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 10,
+   "titel": "THE THIRD LOCOMOTIVE",
+   "eersteRegel": 122,
+   "DUUR": 48.0,
+   "globaleStart": 459.208,
+   "STEM": [
+    1.4,
+    3.945,
+    8.974,
+    10.547,
+    13.965,
+    18.996,
+    22.366,
+    24.932,
+    30.919,
+    35.407,
+    39.568,
+    42.906
+   ],
+   "regels": [
+    {
+     "nr": 122,
+     "scene": 36,
+     "start": 1.4,
+     "duur": 2.171,
+     "eind": 3.571,
+     "tekst": "On Monday, the sheriff in Binghamton went to work."
+    },
+    {
+     "nr": 123,
+     "scene": 36,
+     "start": 3.945,
+     "duur": 3.669,
+     "eind": 7.614,
+     "tekst": "He seized the railroad's property there, and two of its three locomotives."
+    },
+    {
+     "nr": 124,
+     "scene": 37,
+     "start": 8.974,
+     "duur": 1.2,
+     "eind": 10.174,
+     "tekst": "The third was already moving."
+    },
+    {
+     "nr": 125,
+     "scene": 37,
+     "start": 10.547,
+     "duur": 3.044,
+     "eind": 13.591,
+     "tekst": "It had no steam up, so its crew let it roll away down the hill."
+    },
+    {
+     "nr": 126,
+     "scene": 37,
+     "start": 13.965,
+     "duur": 3.399,
+     "eind": 17.364,
+     "tekst": "At the bottom they got the fire going, and kept on going themselves."
+    },
+    {
+     "nr": 127,
+     "scene": 38,
+     "start": 18.996,
+     "duur": 2.996,
+     "eind": 21.992,
+     "tekst": "The sheriff climbed onto another locomotive and went after it."
+    },
+    {
+     "nr": 128,
+     "scene": 38,
+     "start": 22.366,
+     "duur": 2.192,
+     "eind": 24.558,
+     "tekst": "Then a railroad man got to the switch, and threw it."
+    },
+    {
+     "nr": 129,
+     "scene": 38,
+     "start": 24.932,
+     "duur": 3.54,
+     "eind": 28.472,
+     "tekst": "The sheriff's track curved off to one side, and then it stopped being a track."
+    },
+    {
+     "nr": 130,
+     "scene": 39,
+     "start": 30.919,
+     "duur": 4.114,
+     "eind": 35.033,
+     "tekst": "In Albany, Van Valkenburg stopped every train on the line, by telegraph."
+    },
+    {
+     "nr": 131,
+     "scene": 39,
+     "start": 35.407,
+     "duur": 3.787,
+     "eind": 39.194,
+     "tekst": "Then he put about a hundred and fifty men on a special train, and sent it out."
+    },
+    {
+     "nr": 132,
+     "scene": 39,
+     "start": 39.568,
+     "duur": 2.964,
+     "eind": 42.532,
+     "tekst": "The Erie had one end of the railroad, and Ramsey had the other."
+    },
+    {
+     "nr": 133,
+     "scene": 39,
+     "start": 42.906,
+     "duur": 2.314,
+     "eind": 45.22,
+     "tekst": "And each side now had a train, heading for the middle."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 11,
+   "titel": "THE PATENT FROG",
+   "eersteRegel": 134,
+   "DUUR": 51.083333333333336,
+   "globaleStart": 507.208,
+   "STEM": [
+    1.4,
+    4.261,
+    8.381,
+    11.335,
+    14.39,
+    17.357,
+    20.472,
+    23.885,
+    27.642,
+    31.852,
+    37.331,
+    43.02,
+    45.682
+   ],
+   "regels": [
+    {
+     "nr": 134,
+     "scene": 40,
+     "start": 1.4,
+     "duur": 2.487,
+     "eind": 3.887,
+     "tekst": "The Erie's train carried a sheriff and about twenty men."
+    },
+    {
+     "nr": 135,
+     "scene": 40,
+     "start": 4.261,
+     "duur": 3.1,
+     "eind": 7.361,
+     "tekst": "At every station, they handed out Judge Barnard's orders."
+    },
+    {
+     "nr": 136,
+     "scene": 41,
+     "start": 8.381,
+     "duur": 2.58,
+     "eind": 10.961,
+     "tekst": "After dark, they came to a village called Bainbridge."
+    },
+    {
+     "nr": 137,
+     "scene": 41,
+     "start": 11.335,
+     "duur": 2.682,
+     "eind": 14.017,
+     "tekst": "Ramsey's men were already there, waiting on a side track."
+    },
+    {
+     "nr": 138,
+     "scene": 41,
+     "start": 14.39,
+     "duur": 2.593,
+     "eind": 16.983,
+     "tekst": "On the main line, they'd left something called a patent frog."
+    },
+    {
+     "nr": 139,
+     "scene": 41,
+     "start": 17.357,
+     "duur": 2.741,
+     "eind": 20.098,
+     "tekst": "It's a wedge that sits on the rail and tips a train off it."
+    },
+    {
+     "nr": 140,
+     "scene": 41,
+     "start": 20.472,
+     "duur": 1.645,
+     "eind": 22.117,
+     "tekst": "The name is the friendliest thing about it."
+    },
+    {
+     "nr": 141,
+     "scene": 42,
+     "start": 23.885,
+     "duur": 3.383,
+     "eind": 27.268,
+     "tekst": "The Erie's locomotive rolled up, met the frog, and left the rails."
+    },
+    {
+     "nr": 142,
+     "scene": 42,
+     "start": 27.642,
+     "duur": 3.836,
+     "eind": 31.478,
+     "tekst": "Then Ramsey's train pulled out, went past, and closed the line behind them."
+    },
+    {
+     "nr": 143,
+     "scene": 42,
+     "start": 31.852,
+     "duur": 3.712,
+     "eind": 35.564,
+     "tekst": "The Erie men had set out to capture a railroad, and it had captured them."
+    },
+    {
+     "nr": 144,
+     "scene": 43,
+     "start": 37.331,
+     "duur": 5.315,
+     "eind": 42.646,
+     "tekst": "By ten on Tuesday morning, Ramsey's men had won back everything but the last fifteen miles."
+    },
+    {
+     "nr": 145,
+     "scene": 43,
+     "start": 43.02,
+     "duur": 2.288,
+     "eind": 45.308,
+     "tekst": "In front of them was a hill, with a tunnel through it."
+    },
+    {
+     "nr": 146,
+     "scene": 43,
+     "start": 45.682,
+     "duur": 2.406,
+     "eind": 48.088,
+     "tekst": "And the Erie was collecting people on the other side."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 12,
+   "titel": "BOTH SIDES OF A HILL",
+   "eersteRegel": 147,
+   "DUUR": 45.416666666666664,
+   "globaleStart": 558.292,
+   "STEM": [
+    1.4,
+    5.458,
+    7.58,
+    10.599,
+    12.61,
+    15.126,
+    18.12,
+    21.471,
+    23.55,
+    28.237,
+    32.027,
+    35.991,
+    39.783
+   ],
+   "regels": [
+    {
+     "nr": 147,
+     "scene": 44,
+     "start": 1.4,
+     "duur": 3.684,
+     "eind": 5.084,
+     "tekst": "The tunnel runs under Belden Hill, for about twenty-two hundred feet."
+    },
+    {
+     "nr": 148,
+     "scene": 44,
+     "start": 5.458,
+     "duur": 1.748,
+     "eind": 7.206,
+     "tekst": "All day, both sides brought in more men."
+    },
+    {
+     "nr": 149,
+     "scene": 44,
+     "start": 7.58,
+     "duur": 2.645,
+     "eind": 10.225,
+     "tekst": "By evening, our author counts eight hundred for the Erie."
+    },
+    {
+     "nr": 150,
+     "scene": 44,
+     "start": 10.599,
+     "duur": 1.637,
+     "eind": 12.236,
+     "tekst": "Ramsey had four hundred and fifty."
+    },
+    {
+     "nr": 151,
+     "scene": 44,
+     "start": 12.61,
+     "duur": 2.142,
+     "eind": 14.752,
+     "tekst": "Another writer says about five hundred each."
+    },
+    {
+     "nr": 152,
+     "scene": 44,
+     "start": 15.126,
+     "duur": 1.363,
+     "eind": 16.489,
+     "tekst": "Nobody was taking attendance."
+    },
+    {
+     "nr": 153,
+     "scene": 45,
+     "start": 18.12,
+     "duur": 2.977,
+     "eind": 21.097,
+     "tekst": "Many of the Erie's men had come straight out of the repair shops."
+    },
+    {
+     "nr": 154,
+     "scene": 45,
+     "start": 21.471,
+     "duur": 1.705,
+     "eind": 23.176,
+     "tekst": "The best equipped had cut themselves a stick."
+    },
+    {
+     "nr": 155,
+     "scene": 45,
+     "start": 23.55,
+     "duur": 3.191,
+     "eind": 26.741,
+     "tekst": "About their mission, our author says, they were \"ignorant as children.\""
+    },
+    {
+     "nr": 156,
+     "scene": 46,
+     "start": 28.237,
+     "duur": 3.416,
+     "eind": 31.653,
+     "tekst": "Ramsey's men were railroad workers too, but they knew him personally."
+    },
+    {
+     "nr": 157,
+     "scene": 46,
+     "start": 32.027,
+     "duur": 3.591,
+     "eind": 35.618,
+     "tekst": "So on one side of the hill, several hundred men were ready for a fight."
+    },
+    {
+     "nr": 158,
+     "scene": 46,
+     "start": 35.991,
+     "duur": 3.418,
+     "eind": 39.409,
+     "tekst": "On the other, several hundred more were hoping somebody would explain it."
+    },
+    {
+     "nr": 159,
+     "scene": 46,
+     "start": 39.783,
+     "duur": 2.613,
+     "eind": 42.396,
+     "tekst": "Just before nightfall, the Erie's train started to move."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 13,
+   "titel": "THE THUD",
+   "eersteRegel": 160,
+   "DUUR": 53.458333333333336,
+   "globaleStart": 603.708,
+   "STEM": [
+    1.4,
+    2.641,
+    6.039,
+    10.918,
+    13.571,
+    17.43,
+    20.663,
+    25.939,
+    30.903,
+    34.254,
+    36.877,
+    41.513,
+    43.751,
+    48.136
+   ],
+   "regels": [
+    {
+     "nr": 160,
+     "scene": 47,
+     "start": 1.4,
+     "duur": 0.867,
+     "eind": 2.267,
+     "tekst": "It didn't move fast."
+    },
+    {
+     "nr": 161,
+     "scene": 47,
+     "start": 2.641,
+     "duur": 2.31,
+     "eind": 4.951,
+     "tekst": "It went through the tunnel, and came out the other side."
+    },
+    {
+     "nr": 162,
+     "scene": 47,
+     "start": 6.039,
+     "duur": 3.52,
+     "eind": 9.559,
+     "tekst": "There, the men got out and replaced a rail, just before a sharp bend."
+    },
+    {
+     "nr": 163,
+     "scene": 48,
+     "start": 10.918,
+     "duur": 2.279,
+     "eind": 13.197,
+     "tekst": "And around the bend came Ramsey's locomotive."
+    },
+    {
+     "nr": 164,
+     "scene": 48,
+     "start": 13.571,
+     "duur": 3.485,
+     "eind": 17.056,
+     "tekst": "The Erie's conductor jumped down and waved his arms like a madman."
+    },
+    {
+     "nr": 165,
+     "scene": 48,
+     "start": 17.43,
+     "duur": 2.859,
+     "eind": 20.289,
+     "tekst": "His engineer tried to back up, but the slope was too steep."
+    },
+    {
+     "nr": 166,
+     "scene": 48,
+     "start": 20.663,
+     "duur": 3.644,
+     "eind": 24.307,
+     "tekst": "On both trains, hundreds of men looked at what was coming, and got off."
+    },
+    {
+     "nr": 167,
+     "scene": 49,
+     "start": 25.939,
+     "duur": 2.925,
+     "eind": 28.864,
+     "tekst": "So when the two trains finally met, they were mostly empty."
+    },
+    {
+     "nr": 168,
+     "scene": 49,
+     "start": 30.903,
+     "duur": 0.631,
+     "eind": 31.534,
+     "tekst": "There was a thud."
+    },
+    {
+     "nr": 169,
+     "scene": 49,
+     "start": 34.254,
+     "duur": 2.25,
+     "eind": 36.504,
+     "tekst": "The headlamps broke, and so did the cowcatchers."
+    },
+    {
+     "nr": 170,
+     "scene": 49,
+     "start": 36.877,
+     "duur": 2.596,
+     "eind": 39.473,
+     "tekst": "Ramsey's locomotive slipped off the rails, and stopped."
+    },
+    {
+     "nr": 171,
+     "scene": 50,
+     "start": 41.513,
+     "duur": 0.878,
+     "eind": 42.391,
+     "tekst": "That was the collision."
+    },
+    {
+     "nr": 172,
+     "scene": 50,
+     "start": 43.751,
+     "duur": 4.011,
+     "eind": 47.762,
+     "tekst": "Two judges, two receivers, and the damage so far was mostly lamps."
+    },
+    {
+     "nr": 173,
+     "scene": 50,
+     "start": 48.136,
+     "duur": 2.314,
+     "eind": 50.45,
+     "tekst": "Then the men with the sticks met the men with the grudge."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 14,
+   "titel": "THE SECOND PHASE",
+   "eersteRegel": 174,
+   "DUUR": 52.083333333333336,
+   "globaleStart": 657.167,
+   "STEM": [
+    1.4,
+    3.98,
+    6.944,
+    10.707,
+    12.678,
+    16.398,
+    19.45,
+    22.107,
+    27.788,
+    30.846,
+    35.959,
+    40.629,
+    43.197,
+    45.067
+   ],
+   "regels": [
+    {
+     "nr": 174,
+     "scene": 51,
+     "start": 1.4,
+     "duur": 2.206,
+     "eind": 3.606,
+     "tekst": "There were sticks, and stones, and a few revolvers."
+    },
+    {
+     "nr": 175,
+     "scene": 51,
+     "start": 3.98,
+     "duur": 2.59,
+     "eind": 6.57,
+     "tekst": "One bullet went straight through the cab of a locomotive."
+    },
+    {
+     "nr": 176,
+     "scene": 51,
+     "start": 6.944,
+     "duur": 3.389,
+     "eind": 10.333,
+     "tekst": "And most of the Erie's army ran, some of them right over the mountain."
+    },
+    {
+     "nr": 177,
+     "scene": 51,
+     "start": 10.707,
+     "duur": 0.748,
+     "eind": 11.455,
+     "tekst": "I don't blame them."
+    },
+    {
+     "nr": 178,
+     "scene": 51,
+     "start": 12.678,
+     "duur": 2.36,
+     "eind": 15.038,
+     "tekst": "Many had come to work that day to fix engines."
+    },
+    {
+     "nr": 179,
+     "scene": 52,
+     "start": 16.398,
+     "duur": 2.678,
+     "eind": 19.076,
+     "tekst": "Then it got dark, and the battle entered its second phase."
+    },
+    {
+     "nr": 180,
+     "scene": 52,
+     "start": 19.45,
+     "duur": 2.283,
+     "eind": 21.733,
+     "tekst": "The two sides stood there and shouted at each other."
+    },
+    {
+     "nr": 181,
+     "scene": 52,
+     "start": 22.107,
+     "duur": 3.913,
+     "eind": 26.02,
+     "tekst": "Every so often, somebody fired a shot, and then they went back to swearing."
+    },
+    {
+     "nr": 182,
+     "scene": 53,
+     "start": 27.788,
+     "duur": 2.685,
+     "eind": 30.473,
+     "tekst": "It went on until they heard the drums of the state militia."
+    },
+    {
+     "nr": 183,
+     "scene": 53,
+     "start": 30.846,
+     "duur": 4.093,
+     "eind": 34.939,
+     "tekst": "Ramsey's men blocked the tunnel with a freight car, and took down a bridge or two."
+    },
+    {
+     "nr": 184,
+     "scene": 54,
+     "start": 35.959,
+     "duur": 4.296,
+     "eind": 40.255,
+     "tekst": "One writer reports a few light injuries, and another says a great many were hurt."
+    },
+    {
+     "nr": 185,
+     "scene": 54,
+     "start": 40.629,
+     "duur": 1.616,
+     "eind": 42.245,
+     "tekst": "I haven't found any account of a death."
+    },
+    {
+     "nr": 186,
+     "scene": 54,
+     "start": 43.197,
+     "duur": 1.496,
+     "eind": 44.693,
+     "tekst": "So Ramsey's side had won the battle."
+    },
+    {
+     "nr": 187,
+     "scene": 54,
+     "start": 45.067,
+     "duur": 3.423,
+     "eind": 48.49,
+     "tekst": "What they'd won was a railroad with a plugged tunnel and no trains."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 15,
+   "titel": "THE GOVERNOR",
+   "eersteRegel": 188,
+   "DUUR": 50.416666666666664,
+   "globaleStart": 709.25,
+   "STEM": [
+    1.4,
+    3.395,
+    5.967,
+    9.241,
+    13.883,
+    17.497,
+    19.595,
+    24.068,
+    27.906,
+    31.122,
+    34.013,
+    37.313,
+    40.655,
+    43.02,
+    44.345
+   ],
+   "regels": [
+    {
+     "nr": 188,
+     "scene": 55,
+     "start": 1.4,
+     "duur": 1.621,
+     "eind": 3.021,
+     "tekst": "And where was Jim Fisk during the battle?"
+    },
+    {
+     "nr": 189,
+     "scene": 55,
+     "start": 3.395,
+     "duur": 2.198,
+     "eind": 5.593,
+     "tekst": "In Albany, having another go at the office."
+    },
+    {
+     "nr": 190,
+     "scene": 55,
+     "start": 5.967,
+     "duur": 2.9,
+     "eind": 8.867,
+     "tekst": "On Saturday he'd tried threats, so now he tried bribes."
+    },
+    {
+     "nr": 191,
+     "scene": 55,
+     "start": 9.241,
+     "duur": 3.623,
+     "eind": 12.864,
+     "tekst": "A county judge had him arrested, and this time the arrest was real."
+    },
+    {
+     "nr": 192,
+     "scene": 56,
+     "start": 13.883,
+     "duur": 3.24,
+     "eind": 17.123,
+     "tekst": "That same morning, the papers had printed a long letter from him."
+    },
+    {
+     "nr": 193,
+     "scene": 56,
+     "start": 17.497,
+     "duur": 1.724,
+     "eind": 19.221,
+     "tekst": "In it, he apologized for his style."
+    },
+    {
+     "nr": 194,
+     "scene": 56,
+     "start": 19.595,
+     "duur": 2.841,
+     "eind": 22.436,
+     "tekst": "He called it \"quick, sharp work on a stamping ground new to me.\""
+    },
+    {
+     "nr": 195,
+     "scene": 57,
+     "start": 24.068,
+     "duur": 3.464,
+     "eind": 27.532,
+     "tekst": "By then, Governor Hoffman had been called back from his summer retreat."
+    },
+    {
+     "nr": 196,
+     "scene": 57,
+     "start": 27.906,
+     "duur": 2.842,
+     "eind": 30.748,
+     "tekst": "He told both sides that he had no interest in their quarrel."
+    },
+    {
+     "nr": 197,
+     "scene": 57,
+     "start": 31.122,
+     "duur": 2.517,
+     "eind": 33.639,
+     "tekst": "But if it went on, he'd declare a state of insurrection."
+    },
+    {
+     "nr": 198,
+     "scene": 57,
+     "start": 34.013,
+     "duur": 1.669,
+     "eind": 35.682,
+     "tekst": "The trains would be run by soldiers."
+    },
+    {
+     "nr": 199,
+     "scene": 58,
+     "start": 37.313,
+     "duur": 2.968,
+     "eind": 40.281,
+     "tekst": "So all the receivers, from both sides, agreed on something."
+    },
+    {
+     "nr": 200,
+     "scene": 58,
+     "start": 40.655,
+     "duur": 1.991,
+     "eind": 42.646,
+     "tekst": "It was the second thing they'd ever agreed on."
+    },
+    {
+     "nr": 201,
+     "scene": 58,
+     "start": 43.02,
+     "duur": 0.951,
+     "eind": 43.971,
+     "tekst": "The first was Sunday."
+    },
+    {
+     "nr": 202,
+     "scene": 58,
+     "start": 44.345,
+     "duur": 3.066,
+     "eind": 47.411,
+     "tekst": "They asked the governor to please take the railroad away from them."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 16,
+   "titel": "FORTY YEARS",
+   "eersteRegel": 203,
+   "DUUR": 48.791666666666664,
+   "globaleStart": 759.667,
+   "STEM": [
+    1.4,
+    2.757,
+    6.546,
+    11.403,
+    14.022,
+    16.499,
+    20.019,
+    22.899,
+    25.985,
+    28.479,
+    31.594,
+    35.834,
+    41.27,
+    43.557
+   ],
+   "regels": [
+    {
+     "nr": 203,
+     "scene": 59,
+     "start": 1.4,
+     "duur": 0.983,
+     "eind": 2.383,
+     "tekst": "So the state took over."
+    },
+    {
+     "nr": 204,
+     "scene": 59,
+     "start": 2.757,
+     "duur": 2.769,
+     "eind": 5.526,
+     "tekst": "The railroad that had two bosses now had neither of them."
+    },
+    {
+     "nr": 205,
+     "scene": 60,
+     "start": 6.546,
+     "duur": 4.483,
+     "eind": 11.029,
+     "tekst": "Barnard had Ramsey and Van Valkenburg arrested, in the governor's own office."
+    },
+    {
+     "nr": 206,
+     "scene": 60,
+     "start": 11.403,
+     "duur": 2.246,
+     "eind": 13.649,
+     "tekst": "The county judge let them go the next morning."
+    },
+    {
+     "nr": 207,
+     "scene": 60,
+     "start": 14.022,
+     "duur": 2.103,
+     "eind": 16.125,
+     "tekst": "And the president of the railroad fled the state."
+    },
+    {
+     "nr": 208,
+     "scene": 60,
+     "start": 16.499,
+     "duur": 2.16,
+     "eind": 18.659,
+     "tekst": "He only came back after talks with Barnard."
+    },
+    {
+     "nr": 209,
+     "scene": 61,
+     "start": 20.019,
+     "duur": 2.506,
+     "eind": 22.525,
+     "tekst": "The Erie's lawyer, Thomas Shearman, was ready to wait."
+    },
+    {
+     "nr": 210,
+     "scene": 61,
+     "start": 22.899,
+     "duur": 2.712,
+     "eind": 25.611,
+     "tekst": "He told Barnard he might have forty years left to live."
+    },
+    {
+     "nr": 211,
+     "scene": 61,
+     "start": 25.985,
+     "duur": 2.12,
+     "eind": 28.105,
+     "tekst": "He'd like to spend all of them chasing these men."
+    },
+    {
+     "nr": 212,
+     "scene": 61,
+     "start": 28.479,
+     "duur": 2.741,
+     "eind": 31.22,
+     "tekst": "Barnard replied that he had a few years left himself."
+    },
+    {
+     "nr": 213,
+     "scene": 61,
+     "start": 31.594,
+     "duur": 2.201,
+     "eind": 33.795,
+     "tekst": "I should remind you that Barnard was the judge."
+    },
+    {
+     "nr": 214,
+     "scene": 62,
+     "start": 35.834,
+     "duur": 5.062,
+     "eind": 40.896,
+     "tekst": "Even Scientific American complained that judges were handing out receivers too easily."
+    },
+    {
+     "nr": 215,
+     "scene": 62,
+     "start": 41.27,
+     "duur": 1.913,
+     "eind": 43.183,
+     "tekst": "Fisk, meanwhile, had gone home by steamboat."
+    },
+    {
+     "nr": 216,
+     "scene": 62,
+     "start": 43.557,
+     "duur": 2.638,
+     "eind": 46.195,
+     "tekst": "He'd be back for the election, and he wouldn't be coming alone."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 17,
+   "titel": "FIFTEEN SECONDS PAST NOON",
+   "eersteRegel": 217,
+   "DUUR": 44.083333333333336,
+   "globaleStart": 808.458,
+   "STEM": [
+    1.4,
+    4.841,
+    7.657,
+    10.916,
+    14.797,
+    17.214,
+    21.411,
+    25.759,
+    29.872,
+    32.477,
+    34.027,
+    37.534,
+    39.028
+   ],
+   "regels": [
+    {
+     "nr": 217,
+     "scene": 63,
+     "start": 1.4,
+     "duur": 3.067,
+     "eind": 4.467,
+     "tekst": "The election was set for noon on Tuesday, September seventh."
+    },
+    {
+     "nr": 218,
+     "scene": 63,
+     "start": 4.841,
+     "duur": 2.442,
+     "eind": 7.283,
+     "tekst": "Whoever won it would have the best claim to the railroad."
+    },
+    {
+     "nr": 219,
+     "scene": 63,
+     "start": 7.657,
+     "duur": 2.885,
+     "eind": 10.542,
+     "tekst": "So Shearman wrote the whole meeting out in advance, like a play."
+    },
+    {
+     "nr": 220,
+     "scene": 63,
+     "start": 10.916,
+     "duur": 2.862,
+     "eind": 13.778,
+     "tekst": "Every proposal was numbered, and every step had its minute."
+    },
+    {
+     "nr": 221,
+     "scene": 64,
+     "start": 14.797,
+     "duur": 2.043,
+     "eind": 16.84,
+     "tekst": "But for that, you need to know what time it is."
+    },
+    {
+     "nr": 222,
+     "scene": 64,
+     "start": 17.214,
+     "duur": 3.823,
+     "eind": 21.037,
+     "tekst": "So a messenger went to the Dudley Observatory, to ask the astronomers."
+    },
+    {
+     "nr": 223,
+     "scene": 64,
+     "start": 21.411,
+     "duur": 3.26,
+     "eind": 24.671,
+     "tekst": "The Erie would start no later than fifteen seconds after twelve."
+    },
+    {
+     "nr": 224,
+     "scene": 64,
+     "start": 25.759,
+     "duur": 3.093,
+     "eind": 28.852,
+     "tekst": "Before Ramsey's people had cleared their throats, it would be voting."
+    },
+    {
+     "nr": 225,
+     "scene": 65,
+     "start": 29.872,
+     "duur": 2.231,
+     "eind": 32.103,
+     "tekst": "Shearman had his script, and now he needed a cast."
+    },
+    {
+     "nr": 226,
+     "scene": 65,
+     "start": 32.477,
+     "duur": 1.176,
+     "eind": 33.653,
+     "tekst": "For that, there's the proxy."
+    },
+    {
+     "nr": 227,
+     "scene": 65,
+     "start": 34.027,
+     "duur": 3.133,
+     "eind": 37.16,
+     "tekst": "It's a slip of paper that lets you vote with someone else's shares."
+    },
+    {
+     "nr": 228,
+     "scene": 65,
+     "start": 37.534,
+     "duur": 1.121,
+     "eind": 38.655,
+     "tekst": "Anybody can carry one."
+    },
+    {
+     "nr": 229,
+     "scene": 65,
+     "start": 39.028,
+     "duur": 2.042,
+     "eind": 41.07,
+     "tekst": "The Erie had decided that anybody would do."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 18,
+   "titel": "THE LIFEBOAT",
+   "eersteRegel": 230,
+   "DUUR": 45.291666666666664,
+   "globaleStart": 852.542,
+   "STEM": [
+    1.4,
+    5.071,
+    11.19,
+    14.107,
+    18.33,
+    21.324,
+    24.322,
+    28.95,
+    30.922,
+    34.298,
+    36.203,
+    38.943,
+    40.702
+   ],
+   "regels": [
+    {
+     "nr": 230,
+     "scene": 66,
+     "start": 1.4,
+     "duur": 3.297,
+     "eind": 4.697,
+     "tekst": "On the night before the election, Ramsey's side mislaid a lawyer."
+    },
+    {
+     "nr": 231,
+     "scene": 66,
+     "start": 5.071,
+     "duur": 5.745,
+     "eind": 10.816,
+     "tekst": "This comes from one admiring biography of J. P. Morgan, a young banker on Ramsey's side."
+    },
+    {
+     "nr": 232,
+     "scene": 66,
+     "start": 11.19,
+     "duur": 2.543,
+     "eind": 13.733,
+     "tekst": "Morgan's lawyer walked a friend to the boat for New York."
+    },
+    {
+     "nr": 233,
+     "scene": 66,
+     "start": 14.107,
+     "duur": 3.136,
+     "eind": 17.243,
+     "tekst": "He went on board to say goodbye, and Albany began to move."
+    },
+    {
+     "nr": 234,
+     "scene": 67,
+     "start": 18.33,
+     "duur": 2.62,
+     "eind": 20.95,
+     "tekst": "The vote was at noon, and he was sailing down the Hudson."
+    },
+    {
+     "nr": 235,
+     "scene": 67,
+     "start": 21.324,
+     "duur": 2.624,
+     "eind": 23.948,
+     "tekst": "So, according to the biography, he bought a lifeboat."
+    },
+    {
+     "nr": 236,
+     "scene": 67,
+     "start": 24.322,
+     "duur": 2.86,
+     "eind": 27.182,
+     "tekst": "He rowed himself ashore, and caught a train back to Albany."
+    },
+    {
+     "nr": 237,
+     "scene": 68,
+     "start": 28.95,
+     "duur": 1.598,
+     "eind": 30.548,
+     "tekst": "It was the train with Jim Fisk on it."
+    },
+    {
+     "nr": 238,
+     "scene": 68,
+     "start": 30.922,
+     "duur": 3.002,
+     "eind": 33.924,
+     "tekst": "Fisk had a whole car full of what the book calls \"Bowery toughs.\""
+    },
+    {
+     "nr": 239,
+     "scene": 68,
+     "start": 34.298,
+     "duur": 1.531,
+     "eind": 35.829,
+     "tekst": "Hired muscle, from New York City."
+    },
+    {
+     "nr": 240,
+     "scene": 68,
+     "start": 36.203,
+     "duur": 2.366,
+     "eind": 38.569,
+     "tekst": "The lawyer rode the rest of the way standing outside."
+    },
+    {
+     "nr": 241,
+     "scene": 68,
+     "start": 38.943,
+     "duur": 0.672,
+     "eind": 39.615,
+     "tekst": "So he made it."
+    },
+    {
+     "nr": 242,
+     "scene": 68,
+     "start": 40.702,
+     "duur": 1.979,
+     "eind": 42.681,
+     "tekst": "Unfortunately, so did everybody else."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 19,
+   "titel": "BREAKFAST FOR FIFTY",
+   "eersteRegel": 243,
+   "DUUR": 40.208333333333336,
+   "globaleStart": 897.833,
+   "STEM": [
+    1.4,
+    5.356,
+    9.39,
+    13.957,
+    16.633,
+    19.039,
+    21.71,
+    25.732,
+    29.178,
+    32.14,
+    35.524,
+    37.052
+   ],
+   "regels": [
+    {
+     "nr": 243,
+     "scene": 69,
+     "start": 1.4,
+     "duur": 3.582,
+     "eind": 4.982,
+     "tekst": "That same night, while the crowd watched the fire, the basket went up the wall."
+    },
+    {
+     "nr": 244,
+     "scene": 69,
+     "start": 5.356,
+     "duur": 3.014,
+     "eind": 8.37,
+     "tekst": "After a month of friends' houses and one tomb, the books were home."
+    },
+    {
+     "nr": 245,
+     "scene": 70,
+     "start": 9.39,
+     "duur": 4.193,
+     "eind": 13.583,
+     "tekst": "In the morning, about fifty men from New York had breakfast in the station restaurant."
+    },
+    {
+     "nr": 246,
+     "scene": 70,
+     "start": 13.957,
+     "duur": 2.303,
+     "eind": 16.26,
+     "tekst": "Some of them had no coat, and some had no socks."
+    },
+    {
+     "nr": 247,
+     "scene": 70,
+     "start": 16.633,
+     "duur": 2.032,
+     "eind": 18.665,
+     "tekst": "One had come in a pair of pants with a single leg."
+    },
+    {
+     "nr": 248,
+     "scene": 70,
+     "start": 19.039,
+     "duur": 1.311,
+     "eind": 20.35,
+     "tekst": "The owner had his silver counted."
+    },
+    {
+     "nr": 249,
+     "scene": 71,
+     "start": 21.71,
+     "duur": 3.648,
+     "eind": 25.358,
+     "tekst": "Then the fifty marched to the railroad office, with proxies in their pockets."
+    },
+    {
+     "nr": 250,
+     "scene": 71,
+     "start": 25.732,
+     "duur": 2.426,
+     "eind": 28.158,
+     "tekst": "For one day, these were the voices of the shareholders."
+    },
+    {
+     "nr": 251,
+     "scene": 72,
+     "start": 29.178,
+     "duur": 2.588,
+     "eind": 31.766,
+     "tekst": "Shearman was standing ready, with his watch in his hand."
+    },
+    {
+     "nr": 252,
+     "scene": 72,
+     "start": 32.14,
+     "duur": 3.01,
+     "eind": 35.15,
+     "tekst": "Ramsey was in his own office, waiting for his own election."
+    },
+    {
+     "nr": 253,
+     "scene": 72,
+     "start": 35.524,
+     "duur": 1.155,
+     "eind": 36.679,
+     "tekst": "There were only minutes to go."
+    },
+    {
+     "nr": 254,
+     "scene": 72,
+     "start": 37.052,
+     "duur": 0.749,
+     "eind": 37.801,
+     "tekst": "He didn't get them."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 20,
+   "titel": "THE STRAW HAT",
+   "eersteRegel": 255,
+   "DUUR": 44.291666666666664,
+   "globaleStart": 938.042,
+   "STEM": [
+    1.4,
+    5.339,
+    8.826,
+    12.66,
+    14.017,
+    17.906,
+    22.051,
+    24.419,
+    29.657,
+    32.778,
+    35.487,
+    37.84
+   ],
+   "regels": [
+    {
+     "nr": 255,
+     "scene": 73,
+     "start": 1.4,
+     "duur": 3.565,
+     "eind": 4.965,
+     "tekst": "Somebody tapped Ramsey on the arm, and told him he was under arrest."
+    },
+    {
+     "nr": 256,
+     "scene": 73,
+     "start": 5.339,
+     "duur": 3.113,
+     "eind": 8.452,
+     "tekst": "And right next to him, on schedule, the Erie's meeting began."
+    },
+    {
+     "nr": 257,
+     "scene": 73,
+     "start": 8.826,
+     "duur": 3.46,
+     "eind": 12.286,
+     "tekst": "One of the Erie's lawyers strolled over, and asked about Ramsey's health."
+    },
+    {
+     "nr": 258,
+     "scene": 73,
+     "start": 12.66,
+     "duur": 0.983,
+     "eind": 13.643,
+     "tekst": "Ramsey stayed calm."
+    },
+    {
+     "nr": 259,
+     "scene": 73,
+     "start": 14.017,
+     "duur": 2.122,
+     "eind": 16.139,
+     "tekst": "This was a man who'd been vetoed six times."
+    },
+    {
+     "nr": 260,
+     "scene": 74,
+     "start": 17.906,
+     "duur": 3.771,
+     "eind": 21.677,
+     "tekst": "The Erie brought in new officials to collect the votes, and they skipped the oath."
+    },
+    {
+     "nr": 261,
+     "scene": 74,
+     "start": 22.051,
+     "duur": 1.994,
+     "eind": 24.045,
+     "tekst": "And for a ballot box, they used a straw hat."
+    },
+    {
+     "nr": 262,
+     "scene": 74,
+     "start": 24.419,
+     "duur": 2.927,
+     "eind": 27.346,
+     "tekst": "A hundred and forty miles of railroad went into that hat."
+    },
+    {
+     "nr": 263,
+     "scene": 75,
+     "start": 29.657,
+     "duur": 2.747,
+     "eind": 32.404,
+     "tekst": "One receiver voted with a block of disputed shares."
+    },
+    {
+     "nr": 264,
+     "scene": 75,
+     "start": 32.778,
+     "duur": 2.335,
+     "eind": 35.113,
+     "tekst": "The broker who claimed them was standing right there."
+    },
+    {
+     "nr": 265,
+     "scene": 75,
+     "start": 35.487,
+     "duur": 1.979,
+     "eind": 37.466,
+     "tekst": "So far, the Erie was winning this election."
+    },
+    {
+     "nr": 266,
+     "scene": 75,
+     "start": 37.84,
+     "duur": 4.033,
+     "eind": 41.873,
+     "tekst": "But at the same desk, in the same room, Ramsey's people had started another one."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 21,
+   "titel": "BOTH SIDES WIN",
+   "eersteRegel": 267,
+   "DUUR": 52.708333333333336,
+   "globaleStart": 982.333,
+   "STEM": [
+    1.4,
+    4.845,
+    8.506,
+    11.863,
+    15.97,
+    19.395,
+    23.333,
+    26.461,
+    29.235,
+    33.431,
+    38.656,
+    43.758,
+    46.482,
+    48.584
+   ],
+   "regels": [
+    {
+     "nr": 267,
+     "scene": 76,
+     "start": 1.4,
+     "duur": 3.071,
+     "eind": 4.471,
+     "tekst": "The Erie's side counted thirteen thousand four hundred votes."
+    },
+    {
+     "nr": 268,
+     "scene": 76,
+     "start": 4.845,
+     "duur": 3.287,
+     "eind": 8.132,
+     "tekst": "Ramsey's side counted ten thousand seven hundred and forty-two."
+    },
+    {
+     "nr": 269,
+     "scene": 76,
+     "start": 8.506,
+     "duur": 1.318,
+     "eind": 9.824,
+     "tekst": "Both of them declared victory."
+    },
+    {
+     "nr": 270,
+     "scene": 77,
+     "start": 11.863,
+     "duur": 3.733,
+     "eind": 15.596,
+     "tekst": "So there were now two complete boards of directors, elected at one desk."
+    },
+    {
+     "nr": 271,
+     "scene": 77,
+     "start": 15.97,
+     "duur": 3.051,
+     "eind": 19.021,
+     "tekst": "They stood on opposite sides of the room, and looked at each other."
+    },
+    {
+     "nr": 272,
+     "scene": 77,
+     "start": 19.395,
+     "duur": 1.219,
+     "eind": 20.614,
+     "tekst": "And then everybody went home."
+    },
+    {
+     "nr": 273,
+     "scene": 78,
+     "start": 23.333,
+     "duur": 2.754,
+     "eind": 26.087,
+     "tekst": "It would take until the end of November to get to court."
+    },
+    {
+     "nr": 274,
+     "scene": 78,
+     "start": 26.461,
+     "duur": 2.4,
+     "eind": 28.861,
+     "tekst": "Gould and Fisk found something to do in the meantime."
+    },
+    {
+     "nr": 275,
+     "scene": 78,
+     "start": 29.235,
+     "duur": 3.822,
+     "eind": 33.057,
+     "tekst": "On September twenty-fourth, they tried to take over the American gold market."
+    },
+    {
+     "nr": 276,
+     "scene": 78,
+     "start": 33.431,
+     "duur": 3.457,
+     "eind": 36.888,
+     "tekst": "I mention it in case you were thinking of trusting them with a railroad."
+    },
+    {
+     "nr": 277,
+     "scene": 79,
+     "start": 38.656,
+     "duur": 4.728,
+     "eind": 43.384,
+     "tekst": "Because before the trial, the Erie offered to rent Ramsey's line, for ninety-nine years."
+    },
+    {
+     "nr": 278,
+     "scene": 79,
+     "start": 43.758,
+     "duur": 2.35,
+     "eind": 46.108,
+     "tekst": "The only guarantee that it would pay was its word."
+    },
+    {
+     "nr": 279,
+     "scene": 79,
+     "start": 46.482,
+     "duur": 0.743,
+     "eind": 47.225,
+     "tekst": "Nobody signed."
+    },
+    {
+     "nr": 280,
+     "scene": 79,
+     "start": 48.584,
+     "duur": 1.53,
+     "eind": 50.114,
+     "tekst": "But remember the ninety-nine years."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 22,
+   "titel": "ONE AT A TIME",
+   "eersteRegel": 281,
+   "DUUR": 75.08333333333333,
+   "globaleStart": 1035.042,
+   "STEM": [
+    1.4,
+    5.14,
+    10.141,
+    12.514,
+    16.665,
+    18.276,
+    23.313,
+    30.565,
+    34.314,
+    38.076,
+    40.216,
+    43.18,
+    48.559,
+    54.726,
+    59.378,
+    62.734,
+    68.373
+   ],
+   "regels": [
+    {
+     "nr": 281,
+     "scene": 80,
+     "start": 1.4,
+     "duur": 3.366,
+     "eind": 4.766,
+     "tekst": "The trial took ten days, and Fisk and Gould did not testify."
+    },
+    {
+     "nr": 282,
+     "scene": 80,
+     "start": 5.14,
+     "duur": 4.627,
+     "eind": 9.767,
+     "tekst": "In January eighteen seventy, the judge ruled that the Erie's election was a fraud."
+    },
+    {
+     "nr": 283,
+     "scene": 80,
+     "start": 10.141,
+     "duur": 0.878,
+     "eind": 11.019,
+     "tekst": "Straw hat and all."
+    },
+    {
+     "nr": 284,
+     "scene": 81,
+     "start": 12.514,
+     "duur": 3.777,
+     "eind": 16.291,
+     "tekst": "The Erie side was told to pay ninety-two thousand dollars in costs."
+    },
+    {
+     "nr": 285,
+     "scene": 81,
+     "start": 16.665,
+     "duur": 1.237,
+     "eind": 17.902,
+     "tekst": "On appeal, it got out of that."
+    },
+    {
+     "nr": 286,
+     "scene": 81,
+     "start": 18.276,
+     "duur": 4.663,
+     "eind": 22.939,
+     "tekst": "Ramsey's critics pointed out that his board voted him more than sixty thousand dollars."
+    },
+    {
+     "nr": 287,
+     "scene": 81,
+     "start": 23.313,
+     "duur": 5.212,
+     "eind": 28.525,
+     "tekst": "Still, after seventeen years of building and one summer of war, Ramsey had his railroad back."
+    },
+    {
+     "nr": 288,
+     "scene": 82,
+     "start": 30.565,
+     "duur": 2.933,
+     "eind": 33.498,
+     "tekst": "On February twenty-fourth, it was leased to another company."
+    },
+    {
+     "nr": 289,
+     "scene": 82,
+     "start": 34.314,
+     "duur": 3.389,
+     "eind": 37.703,
+     "tekst": "One account says for ninety-nine years, and another says forever."
+    },
+    {
+     "nr": 290,
+     "scene": 82,
+     "start": 38.076,
+     "duur": 1.052,
+     "eind": 39.128,
+     "tekst": "So who got the railroad?"
+    },
+    {
+     "nr": 291,
+     "scene": 82,
+     "start": 40.216,
+     "duur": 1.06,
+     "eind": 41.276,
+     "tekst": "The Delaware and Hudson."
+    },
+    {
+     "nr": 292,
+     "scene": 82,
+     "start": 43.18,
+     "duur": 3.748,
+     "eind": 46.928,
+     "tekst": "If that name means nothing to you, it's because they haven't been in this video."
+    },
+    {
+     "nr": 293,
+     "scene": 83,
+     "start": 48.559,
+     "duur": 4.943,
+     "eind": 53.502,
+     "tekst": "Jim Fisk was shot dead two years later, in a quarrel that had nothing to do with trains."
+    },
+    {
+     "nr": 294,
+     "scene": 83,
+     "start": 54.726,
+     "duur": 4.278,
+     "eind": 59.004,
+     "tekst": "That same year, Judge Barnard was removed from office, by a unanimous vote."
+    },
+    {
+     "nr": 295,
+     "scene": 83,
+     "start": 59.378,
+     "duur": 1.317,
+     "eind": 60.695,
+     "tekst": "This case was only part of it."
+    },
+    {
+     "nr": 296,
+     "scene": 84,
+     "start": 62.734,
+     "duur": 3.327,
+     "eind": 66.061,
+     "tekst": "The tunnel under Belden Hill is still there, and trains still use it."
+    },
+    {
+     "nr": 297,
+     "scene": 84,
+     "start": 68.373,
+     "duur": 0.724,
+     "eind": 69.097,
+     "tekst": "One at a time."
+    }
+   ]
+  }
+ ]
+}
