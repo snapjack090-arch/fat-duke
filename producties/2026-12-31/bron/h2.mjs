@@ -16,7 +16,7 @@ const GRIJS = 0.8; // na de zes veto's; scène 5 en 8 spelen erna, dus daar is h
 
 // Momenten die ook het geluid gebruikt
 export const M = {
-  in: 0.9, bij: 3.9, hang: 4.62, terug: 6.15, weer: 8.45, duw: 9.45, recht: 9.85, trots: 10.4,
+  in: 2.0, bij: 3.9, hang: 4.62, terug: 6.15, weer: 8.45, duw: 9.45, recht: 9.85, trots: 10.4,
   kaart: 12.3, kool: 13.3, kachel: 14.62, kachel2: 15.5, ril: 15.85, tikA: 18.55, tikB: 19.5, grens: 20.65, horloge: 21.75, start: 24.15, klaar: 28.15,
   staat: 28.85, vraag: 30.2, aan: 31.45, wet: Array.from({ length: 8 }, (_, i) => 31.75 + i * 0.19), rij: 33.4,
   slag: Array.from({ length: 8 }, (_, i) => 34.6 + i * 0.56), goed: [3, 6],
@@ -27,7 +27,7 @@ export const M = {
 // ==================== Scène 5: het plankje ====================
 const S5 = 0.76, X5 = 745, st5 = STAP(S5), HK = [1010, 265];
 function scene5(t) {
-  const x = t < M.terug ? X5 - 6 * st5 * (1 - gang(t, M.in, M.bij)) : X5 - st5 * (gang(t, M.terug, M.terug + 0.6) - gang(t, M.weer, M.weer + 0.6));
+  const x = t < M.terug ? X5 - 4 * st5 * (1 - gang(t, M.in, M.bij)) : X5 - st5 * (gang(t, M.terug, M.terug + 0.6) - gang(t, M.weer, M.weer + 0.6));
   const loopt = (t > M.in && t < M.bij) || (t > M.terug && t < M.terug + 0.6) || (t > M.weer && t < M.weer + 0.6);
   const u = t - M.hang, v = t - M.recht, scheef = v < 0 ? lerp(-3.2, 0, tel(t, M.duw + 0.05, 0.35)) : 0;
   const r = u < 0 ? 0 : scheef + 13 * Math.exp(-u * 2.3) * Math.cos(u * 9);
@@ -40,21 +40,23 @@ function scene5(t) {
     draai: sl(t, [[4, 0.75], [4.4, 0.45], [10.5, 0.45], [10.8, 0.05]]), kr: kant, leun: sl(t, [[4.0, 0], [4.15, -2], [M.hang, 3, 'snel'], [5.1, 0], [M.duw - 0.3, 0], [M.duw, 4], [10.1, 4], [10.4, 0]]),
     kop: { grijs: GRIJS, look: t > 10.7 ? 0 : 0.8, lookY: t > 3.9 && t < 10.5 ? 0 : 0.2, blink: T.knipper(t, 5.35, 7.45, 8.25, 10.62, 12.0), trek: sl(t, [[7.1, 0], [7.2, 0.8, 'snel'], [7.6, 0.8], [7.75, 0], [11.15, 0], [11.3, 1, 'snel']]), knijp: t > 7.9 && t < 10.2 ? 0.5 : 0, mond: sl(t, [[4.6, 0.1], [5, 0.7], [6.8, 0.2], [10.7, 0.2], [11, 1]]) } }), { x, y: 985, s: S5 });
   const w = d.achter + fig;
-  if (t < 4.22) return cam(w, 0.95, sl(t, [[0, 940], [4.2, 980]]), 540, { naarY: 592 });
+  if (t < 4.22) return cam(w, 0.88, sl(t, [[0, 940], [4.2, 980]]), 540, { naarY: 535 });
   if (t < 6.05) return cam(w, sl(t, [[4.22, 1.7], [6.05, 1.84]]), 885, 330, stoot(t, M.hang, 7));
-  if (t < 9.12) return cam(w, sl(t, [[6.05, 1.24], [8.4, 1.32]]), 820, 478);
+  if (t < 9.12) return cam(w, sl(t, [[6.05, 0.88], [9.1, 0.92]]), sl(t, [[6.05, 930], [9.1, 890]]), 540, { naarY: 530 });
   return cam(w, sl(t, [[9.12, 2.2], [10.45, 2.32], [12.3, 2.45]]), sl(t, [[9.12, 960], [10.45, 950], [11.15, 790], [12.3, 775]]), sl(t, [[9.12, 306], [10.45, 304], [11.15, 262]]));
 }
 
 // ==================== Scène 6: de kaart ====================
-const KAARTEN = [[], ['albany'], ['albany', 'binghamton']].map((namen) => D.decorK({ lijn: 0, namen }).achter);
-const AL = D.PLAATS.albany, BI = D.PLAATS.binghamton, KOOL = [795, 850], KA = [1300, 425], KB = [1655, 590];
+const KAARTEN = [[], [], ['binghamton']].map((namen) => D.decorK({ lijn: 0, namen }).achter);
+const AL = D.PLAATS.albany, BI = D.PLAATS.binghamton, KOOL = [795, 850], KA = [1285, 345], KB = [1655, 590];
 // Hand met potlood; de punt staat op (x, y). Korte gebogen arm vanaf de onderrand
 const potloodhand = (x, y) => g(V.potlood(), { x, y, r: 34, s: 1.2 }) + g(P.losseArm({ wie: 'ramsey', van: 78, hand: 'schrijf' }), { x: x + 63, y: y - 91, s: 1.55 });
 const neerzet = (t, a, van = 430) => sl(t, [[a - 0.42, -van], [a - 0.05, 0, 'snel'], [a, 0]]);
 function scene6(t) {
   const k = prog(t, M.start, M.klaar), lijn = t < M.start ? 0 : clamp(k * 0.8 + smooth(k) * 0.2 + Math.sin(k * Math.PI * 4) * 0.012 * (1 - k), 0.004, 1);
   let s = KAARTEN[t < M.kachel - 0.3 ? 0 : t < M.tikB ? 1 : 2];
+  const naamAL = t > M.kachel - 0.3;
+  if (naamAL) s += p(V.veelhoek(...AL, 21, 8, 0.5), V.K.goud, 6) + g(p(V.veelhoek(0, 0, 7, 8), INK, 0), { x: AL[0], y: AL[1] });
   if (lijn > 0) s += D.kaartlijn(lijn);
   // grens met Pennsylvania licht op
   const gr = sl(t, [[M.grens - 0.15, 0], [M.grens + 0.45, 1]]) , gop = 1 - tel(t, 21.6, 0.4);
@@ -78,16 +80,17 @@ function scene6(t) {
   else { const o = D.opLijn(lijn), w = tel(t, M.klaar + 0.12, 0.45); q = [o[0] + w * 150, o[1] + w * 420]; }
   const tik = t < M.start - 0.1 ? Math.min(0, ...[M.tikA, M.tikB, M.grens].map((m) => (Math.abs(t - m) < 0.6 ? wijs(m) : 0)), t > 23 ? -10 + Math.sin(t * 6) * 9 : 0) : 0;
   if (t > 17.4) s += potloodhand(q[0], q[1] + tik);
+  if (naamAL) s += text('ALBANY', AL[0] - 24, AL[1] - 42, 58, { sw: 10, anchor: 'end', ls: 2 }); // links boven de stip en boven de hand: altijd leesbaar
   const o = D.opLijn(lijn), volg = tel(t, 21.9, 1.2) * (1 - tel(t, 27.75, 0.5));
   const z = sl(t, [[12.3, 1.3], [13.8, 1.38], [14.35, 1.3], [16.5, 1.36], [17.5, 1.24], [18.8, 1.28], [19.4, 1.04], [21.7, 1.08], [23.1, 1.55], [27.75, 1.62], [28.3, 0.98]]);
   let cx = sl(t, [[12.3, 660], [13.8, 690], [14.35, 1440], [16.5, 1460], [17.5, 1240], [18.8, 1230], [19.4, 960], [28, 1010]]), cy = sl(t, [[12.3, 800], [13.8, 790], [14.35, 445], [16.5, 450], [17.5, 395], [18.8, 400], [19.4, 600]]);
-  cx = lerp(cx, o[0] - 30, volg); cy = lerp(cy, o[1] - 78, volg);
+  cx = lerp(cx, Math.max(770, o[0] - 30), volg); cy = lerp(cy, o[1] - 78, volg);
   let uit = cam(s, z, cx, cy, stoot(t, M.klaar, 8));
   // stopwatch op het scherm, met geteld cijfer
   const hx = sl(t, [[M.horloge - 0.4, -260], [M.horloge, 300, 'veer'], [M.horloge + 0.15, 290]]);
   if (t > M.horloge - 0.4) uit += g(V.stopwatch({ sec: clamp(t - M.start, 0, 4), druk: Math.max(Math.sin(prog(t, M.start - 0.12, M.start + 0.12) * Math.PI), Math.sin(prog(t, M.klaar - 0.12, M.klaar + 0.12) * Math.PI)) }), { x: hx, y: 330, s: 1.3, r: t > M.start && t < M.klaar ? Math.sin(t * Math.PI * 2) * 1.6 : 0 });
   for (let i = 1; i < 4; i++) uit += T.stoot(t, String(i), M.start + i, M.start + Math.min(4, i + 0.8), { x: 520, y: 390, maat: 150 });
-  return uit + T.stoot(t, '4 SECONDS', M.klaar, M.staat, { x: 850, y: 210, maat: 160 });
+  return uit + T.stoot(t, '4 SECONDS', M.klaar, M.staat, { x: 800, y: 210, maat: 160 });
 }
 
 // ==================== Scène 7: de staat ====================
@@ -184,7 +187,9 @@ function kantoor(t) {
 }
 
 // ==================== Scène 8: het dorp en het lint ====================
-const FD = D.decorF({ slinger: true }), FN = D.decorF({ slinger: true, naam: 'HARPURSVILLE', klok: [10, 10] });
+// Stationsbord hoog op palen boven het dak, zodat niemand ervoor staat
+const station = (naam, klok) => { const d = D.decorF({ slinger: true, naam: '', klok }), oud = p([[790, 490], [1110, 490], [1110, 548], [790, 548]], '#14202a', 6); return { ...d, achter: d.achter.replace(oud, '') + [826, 1074].map((x) => p([[x - 7, 364], [x + 7, 364], [x + 7, 190], [x - 7, 190]], '#5f3f28', 5)).join('') + p([[782, 136], [1118, 136], [1118, 196], [782, 196]], '#14202a', 7) + text(naam, 950, 183, 46, { fill: '#ffd24a', sw: 0, ls: 4 }) }; };
+const FD = station('BINGHAMTON', [1, 55]), FN = station('HARPURSVILLE', [10, 10]);
 const aandeel = (s = 0.8, dy = -30) => g(V.aandeel(), { y: dy, s });
 const zwaai = (i, t, q = {}) => { const w = Math.sin(t * 8 + i * 1.7); return P.dorpeling(i, { r: [165 + w * 26, -905 + Math.abs(w) * 16], handR: i % 2 ? 'open' : 'greep', vastR: i % 2 ? '' : aandeel(), adem: Math.sin(t * 2 + i), ky: -Math.abs(w) * 5, ...q, kop: { mond: 1, open: (i + Math.floor(t * 1.3)) % 3 ? 0 : 0.8, blink: T.knippert(t, i), ...q.kop } }); };
 function dorp(t) {
@@ -200,8 +205,8 @@ function dorp(t) {
   // Ramsey deelt lopend uit: pakken bij zijn bundel, aanreiken, loslaten
   const vol = G.find((m) => t < m), vorig = G.filter((m) => t >= m).at(-1) ?? 49.9, rk = vol ? tel(t, vol - 0.42, 0.38) : 0, los = tel(t, vorig, 0.3), hand = vol ? [lerp(lerp(235, 30, los), 235, rk), lerp(lerp(-650, -590, los), -655, rk)] : [lerp(235, 130, los), lerp(-650, -540, los)], heeft = vol && t > vorig + 0.24;
   s += g(P.ramsey({ rol: false, houding: loopt ? 'loop' : 'sta', richting: 1, fase: (x - XE) / (2 * ST) + 0.25, draai: 0.7, kr: loopt ? 0 : -5, l: [10, -575], handL: 'greep', vastL: g(V.aandeel(), { x: -4, y: -6, r: -8, s: 0.8 }) + g(V.aandeel(), { x: 6, y: -16, r: 3, s: 0.8 }), r: hand, handR: 'greep', vastR: heeft ? aandeel(0.8, -26) : '', kop: { grijs: GRIJS, look: 0.8, mond: 0.8, blink: T.knippert(t, 6), trek: t > 53.6 ? 1 : 0 } }), { x, y: Y + 14, s: S });
-  const cx = clamp(x + 190, 700, 1420);
-  return cam(s, 1.52, cx, 486);
+  const cx = clamp(x + 190, 700, 1390);
+  return cam(s, 1.52, cx, 474);
 }
 const paal = (x, y = 640) => g(p([[-44, 0], [44, 0], [28, -18], [-28, -18]], V.K.goudS, 5) + p([[-9, -14], [9, -14], [7, -400], [-7, -400]], V.K.goud, 5) + p(V.veelhoek(0, -412, 20, 8, 0.5), V.K.goud, 5), { x, y: y + 390 });
 const strik = () => p([[-12, 10], [-54, 104], [-26, 94], [-12, 112], [6, 20]], V.K.rood, 5) + p([[12, 10], [54, 104], [26, 94], [12, 112], [-6, 20]], V.K.roodS, 5) + [-1, 1].map((s) => p([[0, 0], [s * 62, -44], [s * 76, 0], [s * 62, 44]], V.K.rood, 6) + f([[s * 8, 4], [s * 74, 2], [s * 60, 40]], V.K.roodS)).join('') + p([[-20, -20], [20, -20], [20, 20], [-20, 20]], V.K.rood, 5);
@@ -213,7 +218,7 @@ function lint(t) {
   const hand = [-262 + juich * 100, -555 - juich * 420], sch = g(V.schaar({ open: op }), { x: RX + (hand[0]) * S - 86 + juich * 60, y: 1030 + hand[1] * S + 24 - juich * 62, s: 0.9, sx: -1, r: juich * 60 });
   const w = FD.achter + mensen + FD.spoor + D.stoom(tx + 398 * 0.62, 905 - 640 * 0.62, t, { s: 0.7 }) + g(D.locomotief({ naam: 'A. & S.', rij, vlag: true, machinist: g(P.ramseyman(0, { kop: { look: 0.8, mond: 1 } }), { x: -263, y: -22, s: 0.42 }) }), { x: tx, y: 905, s: 0.62 }) + FD.voor + paal(180) + paal(2080) + V.lint([180, 640], [2080, 640], { knip: kn * 0.62, t }) + (na >= 0 && na < 0.9 ? g(strik(), { x: mx - 40 * na, y: 666 + 900 * na * na, r: na * 120 }) : '') +
     g(P.ramsey({ rol: false, draai: -0.5, l: hand, handL: 'greep', r: juich > 0 ? [lerp(100, 190, juich), lerp(-520, -1000, juich)] : [100, -520], handR: juich > 0.3 ? 'open' : 'rust', leun: sl(t, [[55.1, 0], [55.4, -5], [M.knip + 0.15, -5], [M.knip + 0.5, 0]]), adem: Math.sin(t * 2), kop: { grijs: GRIJS, mond: na > 0 ? 1 : 0.4, open: juich * 0.4, look: -0.7, lookY: na < 0 ? 1 : 0, blink: T.knipper(t, 54.75, 56.6) } }), { x: RX, y: 1030, s: S }) + sch;
-  if (t > 55.15 && t < M.knip + 0.24) return cam(w, 1.5 + (t - 55.15) * 0.12, 1240, 515, stoot(t, M.knip, 8));
+  if (t > 55.15 && t < M.knip + 0.24) return cam(w, 1.5 + (t - 55.15) * 0.06, 1240, 472, stoot(t, M.knip, 8));
   return cam(w, sl(t, [[M.lint, 0.93], [55.15, 0.97], [M.knip + 0.24, 0.93], [57.2, 0.96]]), 1000, 540, { naarY: 478 });
 }
 const RIJ_VOLK = Array.from({ length: 15 }, (_, j) => [(j * 5 + 1) % 6, -140 + j * 172 + (j % 3) * 14]);
@@ -221,12 +226,12 @@ function mee(t) {
   const u = t - M.mee, s = 0.66, tx = 520 + 335 * u + 12 * u * u, cx = tx + 90 + 30 * u;
   const volk = RIJ_VOLK.filter(([, x]) => Math.abs(x - cx) < 1050).map(([i, x], j) => g(zwaai(i, t, { draai: clamp((tx - x) / 500, -0.6, 0.6) }), { x, y: 800 - Math.abs(Math.sin(t * 6 + x)) * 13, s: 0.47 })).join('');
   const w = FD.achter + volk + FD.spoor + D.stoom(tx + 398 * s, 905 - 640 * s, t, { s: 0.85, drift: -560, tempo: 0.7 }) + g(D.locomotief({ naam: 'A. & S.', rij: (tx - 520) / s + 200, vlag: true, machinist: g(P.ramseyman(0, { r: [150 + Math.sin(t * 9) * 20, -930], handR: 'open', kop: { look: 0.8, mond: 1 } }), { x: -263, y: -22, s: 0.42 }) }), { x: tx, y: 905 + Math.abs(Math.sin(t * 13)) * -2, s }) + FD.voor;
-  return cam(w, sl(t, [[M.mee, 1.12], [M.na, 1.22]]), clamp(cx, 360, 1560), 598);
+  return cam(w, sl(t, [[M.mee, 1.12], [M.na, 1.18]]), clamp(cx, 360, 1560), 566);
 }
 function naspel(t) {
-  const k = sl(t, [[M.schaduw, 0], [62.2, 1]]), don = tel(t, 60.9, 0.9), S = 0.72, RX = 820, hd = [118, -540];
+  const k = sl(t, [[M.schaduw, 0], [62.2, 1]]), don = tel(t, 60.9, 0.9), S = 0.72, RX = 620, hd = [118, -540];
   const zw = Math.sin(t * 9) * 26 * (1 - tel(t, 60.95, 0.2)), laag = sl(t, [[61.25, 0], [62.0, 1]]);
-  const mensen = [[5, 260], [0, 440], [4, 1130], [2, 1290], [1, 1450], [3, 1620]].map(([i, x], j) => g(t < 61.0 + j * 0.06 ? zwaai(i, t) : P.dorpeling(i, { r: [lerp(165, 125, tel(t, 61 + j * 0.06, 0.4)), lerp(-900, -470, tel(t, 61 + j * 0.06, 0.4))], handR: i % 2 ? 'rust' : 'greep', vastR: i % 2 ? '' : aandeel(0.8, 20), adem: Math.sin(t * 2 + j), draai: 0.3, kop: { look: 0.7, lookY: 0, brow: -0.8, wide: 0.6, mond: -0.6, blink: T.knippert(t, i) } }), { x, y: 800, s: 0.44 })).join('');
+  const mensen = [[5, 215], [0, 385], [4, 1130], [2, 1290], [1, 1450], [3, 1620]].map(([i, x], j) => g(t < 61.0 + j * 0.06 ? zwaai(i, t) : P.dorpeling(i, { r: [lerp(165, 125, tel(t, 61 + j * 0.06, 0.4)), lerp(-900, -470, tel(t, 61 + j * 0.06, 0.4))], handR: i % 2 ? 'rust' : 'greep', vastR: i % 2 ? '' : aandeel(0.8, 20), adem: Math.sin(t * 2 + j), draai: 0.3, kop: { look: 0.7, lookY: 0, brow: -0.8, wide: 0.6, mond: -0.6, blink: T.knippert(t, i) } }), { x, y: 800, s: 0.44 })).join('');
   const h = [RX + hd[0] * S, 1010 + hd[1] * S], b = 34, sag = 34 + Math.sin(t * 3) * 7, pt = Array.from({ length: 11 }, (_, i) => { const q = i / 10; return [lerp(h[0], 1760, q), lerp(h[1] - 10, 628, q) + Math.sin(q * Math.PI) * sag]; }), onder = [...pt].reverse().map(([x, y]) => [x, y + b]);
   const eind = p([[h[0] - 14, h[1]], [h[0] + 16, h[1]], [h[0] + 22 + Math.sin(t * 4) * 6, h[1] + 120], [h[0] + 4, h[1] + 104], [h[0] - 16 + Math.sin(t * 4) * 6, h[1] + 124]], V.K.roodS, 5);
   const band = p([...pt, ...onder], V.K.rood, 6) + f([...pt.map(([x, y]) => [x, y + b * 0.62]), ...onder], V.K.roodS);
@@ -247,4 +252,4 @@ function beeld(t) {
   if (t < M.na) return mee(t);
   return naspel(t);
 }
-export const frame = (t) => kader(beeld(t) + D.VIGNET + T.plaatsbord(t, 'ALBANY, JANUARY 1869', 2.45, 4.2, { y: 84, maat: 72 }) + T.hoofdstuktitel(t, 2, H.titel) + T.ondertitel(t, H.regels), D.DEFS_SPOOR, FORMAAT);
+export const frame = (t) => kader(beeld(t) + D.VIGNET + T.plaatsbord(t, 'ALBANY, JANUARY 1869', 2.45, 4.2, { x: 1190, y: 84, maat: 72 }) + T.hoofdstuktitel(t, 2, H.titel) + T.ondertitel(t, H.regels), D.DEFS_SPOOR, FORMAAT);

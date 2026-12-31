@@ -126,7 +126,7 @@ function scene3(t) {
       kop: { look: 0.6, lookY: t > 27.3 ? 1 : 0.6, open: mond, brow: puf > 0.3 ? 0.6 : 0, blink: T.knipper(t, 27.75, 29.05), wide: puf < -0.3 ? 0.4 : 0 } }, { x: TX, y: TY, s: 1 }, metMand(d), 774);
     if (t > M.spin) { // spin klimt over de rand en zakt langs een draad
       const q = tel(t, M.spin, 0.45);
-      op += q < 1 ? g(V.spin({ lengte: 0, draad: false, loop: t }), { x: lerp(735, 862, q), y: 588 - Math.sin(q * Math.PI) * 8, s: 0.55 }) : g(V.spin({ lengte: sl(t, [[M.spin + 0.45, 6], [31.3, 150]]), loop: t }), { x: 862, y: 580, s: 0.62, r: Math.sin(t * 5) * 4 });
+      op += q < 1 ? g(V.spin({ lengte: 0, draad: false, loop: t }), { x: lerp(735, 862, q), y: 588 - Math.sin(q * Math.PI) * 8, s: 0.75 }) : g(V.spin({ lengte: sl(t, [[M.spin + 0.45, 6], [31.3, 130]]), loop: t }), { x: 862, y: 580, s: 0.8, r: Math.sin(t * 5) * 4 });
     }
     const v = prog(t, M.blad, M.houdt - 0.05);
     if (v > 0) op += g(V.kransblad(), { x: 800 + Math.sin(v * 9) * 34 + v * 130, y: lerp(610, 776, v), s: 0.75, r: Math.sin(v * 9) * 38 });
@@ -139,13 +139,12 @@ function scene3(t) {
     op = g(V.spin({ lengte: 0, draad: false, loop: t }), { x: lerp(890, 1330, prog(t, M.houdt, 34.2)), y: 776, s: 0.5 });
   }
   const stof = V.stofwolk(prog(t, M.blaas + 0.05, M.blaas + 1.7), { richting: -10 }), wereld = d.achter + fig + op + (stof ? g(stof, { x: 850, y: 560, s: 1.25 }) : '');
-  if (t < M.dicht) return cam(wereld, sl(t, [[M.kantoor, 1.18], [M.dicht, 1.36]]), sl(t, [[M.kantoor, 880], [M.dicht, 820]]), sl(t, [[M.kantoor, 560], [M.dicht, 530]]));
-  if (!na) return cam(wereld, sl(t, [[M.dicht, 2.45], [M.houdt, 2.65]]), 880, sl(t, [[M.dicht, 668], [M.houdt, 684]]));
-  return cam(wereld, sl(t, [[M.houdt, 1.36], [32.7, 1.46], [34.2, 1.38]]), sl(t, [[M.houdt, 800], [34.2, 820]]), 498);
+  if (!na) return cam(wereld, sl(t, [[M.kantoor, 1.08], [28.2, 1.18], [M.dicht + 0.35, 1.38], [M.houdt, 1.41]]), sl(t, [[M.kantoor, 900], [M.dicht + 0.35, 800]]), sl(t, [[M.kantoor, 560], [M.dicht + 0.35, 514]]));
+  return cam(wereld, sl(t, [[M.houdt, 1.12], [32.2, 1.4], [32.7, 1.46], [34.2, 1.38]]), sl(t, [[M.houdt, 860], [32.2, 805], [34.2, 820]]), sl(t, [[M.houdt, 530], [32.2, 498]]));
 }
 
 // ==================== Scène 4: de kaart ====================
-const KAART = D.decorK({ erie: true, titel: true, namen: ['albany'] });
+const KAART = D.decorK({ erie: true, titel: true, namen: ['albany'], streken: false });
 const afst = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]);
 const langs = (pts, s) => { for (let i = 1; i < pts.length; i++) { const L = afst(pts[i], pts[i - 1]); if (s <= L || i === pts.length - 1) { const u = s / (L || 1); return [lerp(pts[i - 1][0], pts[i][0], u), lerp(pts[i - 1][1], pts[i][1], u)]; } s -= L; } };
 const punten = (F, a, b, n = 60) => Array.from({ length: n + 1 }, (_, i) => F(lerp(a, b, i / n)).slice(0, 2));
@@ -154,17 +153,27 @@ const naast = (F, doel, n = 500) => Array.from({ length: n + 1 }, (_, i) => i / 
 const BI = D.PLAATS.binghamton, TUN = D.PLAATS.tunnel, kB = naast(D.opErie, BI);
 // PADR: over de Erie vanuit het westen, bij Binghamton Ramseys lijn op. PADG: vanaf Albany. Afstanden in kaartpunten
 const WEST = [...punten(D.opErie, kB + 0.16, kB), BI], PADG = punten(D.opLijn, 0, 1), PADR = [...WEST, ...[...PADG].reverse().slice(1)], Lw = lengte(WEST), Lg = lengte(PADG), sT = naast((k) => langs(PADG, k * Lg), TUN) * Lg;
-const TS = 0.56, NEUS = 106 * TS, RAAK = sT - 112; // botspunt net ten oosten van de tunnel
+const TS = 0.56, NEUS = 106 * TS, RAAK = sT - 46 - 112; // botspunt net ten oosten van de tunnel
 const plek = (pad, s) => { const a = langs(pad, Math.max(0, s - 40)), b = langs(pad, s + 40); return [...langs(pad, s), (Math.atan2(b[1] - a[1], b[0] - a[0]) * 180) / Math.PI]; };
-const poortje = () => f([[-62, 6], [74, 6], [60, 18], [-52, 18]], INK, 0.3) + p([[-62, 4], [-62, -66], [-34, -98], [34, -98], [62, -66], [62, 4]], V.K.hout, 6) + f([[22, -95], [33, -95], [59, -65], [59, 1], [30, 1]], V.K.houtS) + line([[-50, -58], [-26, -84], [14, -84]], 4, '#d9a45c') + p([[62, 4], [62, -62], [76, -52], [76, 4]], '#1a0f14', 5) + line([[-34, -40], [-18, -40]], 4, V.K.houtS) + line([[-8, -20], [12, -20]], 4, V.K.houtS);
+// Heuvel met stenen tunnelmond aan de oostkant. Oorsprong op de lijn, midden in de heuvel; de mond zit op MOND, HM is de helling van de lijn daar
+const MOND = langs(PADG, sT - 46), HM = plek(PADG, sT - 46)[2] - 180;
+function heuvel() {
+  const mond = (b, h) => [[-b, 6], [-b, -h * 0.6], [-b * 0.6, -h * 0.9], [0, -h], [b * 0.6, -h * 0.9], [b, -h * 0.6], [b, 6]], st = [mond(37, 88), mond(24, 72)];
+  return g(f([[-46, 40], [84, -10], [104, 6], [-24, 52]], INK, 0.25) + p([[-56, 32], [-58, -14], [-44, -62], [-18, -96], [12, -118], [46, -126], [78, -106], [96, -66], [100, -22], [40, 4], [-10, 22]], '#6f8f58', 6) + f([[46, -123], [77, -104], [93, -65], [97, -24], [40, 1], [10, 10], [26, -60]], '#3f5f42') +
+    [[-34, -20], [-14, -66]].map(([x, y]) => line([[x - 9, y + 7], [x, y - 7], [x + 9, y + 7]], 4, '#3f5f42')).join('') + line([[-50, -14], [-38, -58], [-14, -88]], 4, '#a9c27c'), { x: TUN[0], y: TUN[1] }) +
+    g(p(st[0], '#a9adb8', 6) + f([[8, -86], [22, -79], [36, -52], [36, 4], [24, 4], [24, -44], [14, -66]], '#6b7080') + st[0].slice(1, 6).map((q, k) => line([q, st[1][k + 1]], 4)).join('') + [-20].map((y) => line([[-37, y], [-24, y]], 4) + line([[24, y], [37, y]], 4)).join('') + p(st[1], '#0d0a14', 5), { x: MOND[0], y: MOND[1], r: HM });
+}
+// Alleen het deel van de trein dat de mond al uit is
+const uitMond = (svg) => { const a = (HM * Math.PI) / 180, X = (x, y) => [MOND[0] + x * Math.cos(a) - y * Math.sin(a), MOND[1] + x * Math.sin(a) + y * Math.cos(a)].map((v) => v.toFixed(1)).join(','); return `<clipPath id="mond"><polygon points="${[X(-4, -300), X(600, -300), X(600, 200), X(-4, 200)].join(' ')}"/></clipPath><g clip-path="url(#mond)">${svg}</g>`; };
 function kaart(t) {
   const terug = sl(t, [[M.bots, 0], [M.bots + 0.12, 13, 'snel'], [M.bots + 0.35, 9]]), k = prog(t, M.rol, M.bots), rit = k * 0.45 + smooth(k) * 0.55;
   const sG = lerp(66, RAAK - NEUS, rit) - terug, sR = lerp(70, Lw + (Lg - RAAK) - NEUS, rit) - terug, G = plek(PADG, sG), R = plek(PADR, sR);
   const zet = (a) => sl(t, [[a - 0.45, -230], [a - 0.05, 0], [a, 0]]), gy = zet(M.zetR), ry = zet(M.zetF), weg = sl(t, [[38.7, 0], [39.3, 1]]);
   const trein = (q, dy, kleur, s) => g(V.houtentrein({ kleur, rol: (s / (17 * TS)) * 57.3 }), { x: q[0], y: q[1] - 4 + dy, s: TS, sx: kleur === 'groen' ? -1 : 1, r: kleur === 'groen' ? q[2] - 180 : q[2] });
-  let s = KAART.achter + p(V.veelhoek(...BI, 21, 8, 0.5), V.K.goud, 6) + text('BINGHAMTON', BI[0] - 130, BI[1] - 128, 58, { sw: 10, ls: 2 });
+  let s = KAART.achter + p(V.veelhoek(...BI, 21, 8, 0.5), V.K.goud, 6) + text('BINGHAMTON', BI[0] - 130, BI[1] - 128, 58, { sw: 10, ls: 2 }) + text('PENNSYLVANIA', 500, 794, 36, { fill: '#8a7038', sw: 0, ls: 6 }) + text('NEW ENGLAND', ...D.kaartXY(-72.72, 42.86), 44, { fill: '#8a7038', sw: 0, ls: 8 });
   if (t > M.zetF - 0.45) s += trein(R, ry, 'rood', sR);
-  s += g(poortje(), { x: TUN[0], y: TUN[1] + 4 - 9 * Math.sin(prog(t, M.bots, M.bots + 0.22) * Math.PI), s: 0.68, r: -16 });
+  s += heuvel();
+  if (t > M.rol) s += uitMond(trein(R, ry, 'rood', sR));
   if (t > M.zetR - 0.45) s += trein(G, gy, 'groen', sG);
   const wolk = V.stofwolk(prog(t, M.bots, M.bots + 0.9), { richting: -90, kleur: '#d9cfb4' }), B0 = langs(PADG, RAAK);
   if (wolk) s += g(wolk, { x: B0[0], y: B0[1] - 40, s: 0.42 });
@@ -176,7 +185,7 @@ function kaart(t) {
 }
 
 // ==================== Scène 4: het bord ====================
-const RUSTR = [800, 690], RUSTF = [1220, 690], HK = [1010, 265], HR = [-100, 118], HF = [92, 118], pl = (a, b) => [a[0] + b[0], a[1] + b[1]];
+const RUSTR = [330, 500], RUSTF = [1690, 500], HK = [1010, 265], HR = [-100, 118], HF = [92, 118], pl = (a, b) => [a[0] + b[0], a[1] + b[1]];
 const [h1, h2, h3, h4] = M.hangt, [r1, r2] = M.ruktaf;
 // Handen: eigen plankje ophangen, dat van de ander eraf rukken, en weer omlaag uit beeld
 const handR = (t) => sl(t, [[43.45, RUSTR], [h1, pl(HK, HR), 'veer'], [h1 + 0.1, pl(HK, HR)], [h1 + 0.35, RUSTR], [r2 - 0.25, RUSTR], [r2 - 0.03, pl(HK, [-92, 118]), 'snel'], [r2, pl(HK, [-92, 118])], [r2 + 0.2, RUSTR, 'snel'], [r2 + 0.24, RUSTR], [h3, pl(HK, HR), 'veer'], [M.val + 0.05, pl(HK, HR)], [M.val + 0.2, pl(HK, [-150, 90]), 'snel'], [M.val + 0.45, RUSTR]]);
@@ -196,9 +205,11 @@ function bord(t) {
   const opt = { boeken: 0, haak, klok: [11, sl(t, [[M.klok, 43], [M.twaalf, 60, 'snel']])] };
   let s = D.decorA({ licht: t < M.val + 0.12 ? 'avond' : 'nacht', ...opt }).achter; // met de klap gaat het licht uit
   s += plank(t, 'RAMSEY', handR, HR, h1, r1, handF, [100, 118]) + plank(t, 'FISK', handF, HF, h2, r2, handR, [-92, 118]) + plank(t, 'RAMSEY', handR, HR, h3, M.val) + plank(t, 'FISK', handF, HF, h4, M.val);
-  for (const [q, wie, van, knik, rust] of [[handR(t), 'ramsey', 118, -1, RUSTR], [handF(t), 'fisk', 62, 1, RUSTF]]) if (q[1] < rust[1] - 4) s += g(P.losseArm({ wie, van, knik }), { x: q[0], y: q[1], s: 0.62 });
-  if (t > M.spin2) // de spin neemt de lege plek in
-    s += g(V.spin({ lengte: sl(t, [[M.spin2, 40], [51.1, 150], [51.25, 143], [M.zit, 262], [M.zit + 0.18, 254], [M.zit + 0.35, 259]]), loop: t < M.zit + 0.4 ? t : Math.floor(t * 1.2) }), { x: 1012, y: 98, s: 0.8, r: z0 < 0 ? Math.sin(t * 4) * 2 : haak * 0.45 });
+  if (t < M.val + 0.5) for (const [q, wie, van, knik] of [[handR(t), 'ramsey', 118, -1], [handF(t), 'fisk', 62, 1]]) if (t > (wie === 'fisk' ? 44 : 43.4)) s += g(P.losseArm({ wie, van, knik }), { x: q[0], y: q[1], s: 0.62 });
+  if (t > M.spin2 && z0 < 0) { // de spin wandelt over het bord, onder de titel langs, en springt naar het haakje
+    const k = prog(t, M.spin2, M.zit - 0.3), h = prog(t, M.zit - 0.22, M.zit);
+    s += g(V.spin({ lengte: 0, draad: false, loop: t }), { x: lerp(735, 965, k) + 45 * h, y: 342 - 27 * h - 26 * Math.sin(h * Math.PI), s: 0.8, r: Math.sin(t * 16) * 3 });
+  } else if (z0 >= 0) s += g(V.spin({ lengte: 56 + 10 * Math.exp(-z0 * 5) * Math.sin(z0 * 18), loop: t < M.zit + 0.4 ? t : Math.floor(t * 1.2) }), { x: 1012, y: 271, s: 0.8, r: haak });
   const [dx, dy] = T.schok(t, h4, 9);
   return cam(s, sl(t, [[M.klok, 2.5], [43.05, 2.75], [43.5, 2.2], [47.2, 2.25], [50.5, 2.7], [DUUR, 3.1]]), sl(t, [[43.05, 1362], [43.5, 1010]]), sl(t, [[43.05, 210], [43.5, 325], [47.2, 325], [50.5, 292], [DUUR, 285]]), { naarY: 470, dx, dy });
 }

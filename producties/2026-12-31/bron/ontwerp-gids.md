@@ -130,3 +130,12 @@ export async function maak(uit) {
 - Kleurcode door de hele video: groen = Ramsey en zijn mannen, rood = Erie, kobaltblauw = Fisk, goud = recht en overheid.
 - Tekst in beeld: Engels, Anton, geel `#ffd24a` of crème `#f4ead2` met donkere rand. Geen leesbare brieven, alleen losse woorden.
 - Geen doden, geen gewonden met bloed, geen Morgan in beeld, geen grap over Barnards moeder, nooit laten zien wie Fisk gooide.
+
+## Lessen uit de controle van hoofdstuk 1 en 2 (vanaf hoofdstuk 3)
+- Ramsey is na de veto's grijs: gebruik `grijs: 0.8` (zie `GRIJS` in `h2.mjs`).
+- Kaartlabels, bordjes en plaatsnamen mogen niet half achter handen, voorwerpen, mensen of de ondertitel zitten.
+- Close-ups: hoofd in beeld. Totalen: voeten in beeld, boven de ondertitel.
+- Een tunnel op de kaart is een heuvel met stenen boog en zwart gat (zie `h1.mjs`).
+- Vallende of weggerukte voorwerpen gaan opzij, niet achter de ondertitel langs.
+- Laat een heel decor niet overvloeien met `g(..., { op })`: de tekenmotor kan vastlopen.
+- Werken twee animators tegelijk, gebruik dan per hoofdstuk een eigen map voor proefbeelden.

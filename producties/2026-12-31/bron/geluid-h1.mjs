@@ -44,6 +44,7 @@ export async function maak(uit) {
   m.krak(46.4, 0.55, 0.3);
   m.tik(M.val + 0.1, 0.4); m.plankje(M.val + 0.42, 0.7); m.plankje(M.val + 0.52, 0.6);
   m.haakje(47.25, 0.14, 9); m.haakje(50.45, 0.07, 3);
+  for (let i = 0; i < 7; i++) m.drogetik(M.spin2 + 0.1 + i * 0.12, 0.05);
   m.drogetik(M.zit, 0.2); m.haakje(M.zit + 0.05, 0.13, 5);
   m.stem(path.join(hier, 'stem/kort'), STEM, { eerste: 1 });
   m.schrijf(uit);

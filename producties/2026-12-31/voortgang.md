@@ -9,7 +9,7 @@ Branch: `claude/spoorwegoorlog`. Lees dit eerst en werk het bij na elke stap.
 - [x] Ontwerp voor hoofdstuk 1 en 2 (`assets/spoor-*.mjs`, gids: `bron/ontwerp-gids.md`)
 - [x] Hoofdstuk 1 (`bron/h1.mjs`, `bron/geluid-h1.mjs`)
 - [x] Hoofdstuk 2 (`bron/h2.mjs`, `bron/geluid-h2.mjs`)
-- [ ] Proefstuk `proef-h1-h2.mp4` en verslag
+- [x] Proefstuk `proef-h1-h2.mp4` en `verslag.md` (maken: `node studio/lang.mjs producties/2026-12-31 4 --alleen 1,2 --proef proef-h1-h2.mp4`)
 - [ ] **STOP: de eigenaar bekijkt eerst hoofdstuk 1 en 2.** Begin niet aan hoofdstuk 3 zonder zijn akkoord.
 - [ ] Hoofdstuk 3 tot en met 22
 - [ ] Hele video plakken en controleren

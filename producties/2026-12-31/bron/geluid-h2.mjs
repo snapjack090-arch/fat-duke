@@ -13,7 +13,7 @@ export async function maak(uit) {
 
   // Scène 5: lopen, ophangen, een stap terug, een millimeter rechter
   m.stoomfluit(0.1, 0.5, 0.1);
-  stap(1.4, M.bij, 5, 0.22);
+  stap(M.in, M.bij, 4, 0.22);
   m.plankje(M.hang, 0.5); m.haakje(M.hang + 0.25, 0.08, 4);
   m.voetstap(M.terug + 0.5, 0.25); m.voetstap(M.weer + 0.5, 0.25);
   m.krak(M.duw + 0.08, 0.28, 0.14); m.drogetik(M.recht, 0.3);
