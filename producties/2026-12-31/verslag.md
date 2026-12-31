@@ -75,3 +75,30 @@ Dit is een schatting op basis van deze ene run.
 - Om na te kijken: de bijfiguren delen één hoofdvorm en lijken van dichtbij op elkaar; er is geen echt zijaanzicht.
 - Luisterproef: `bron/ontwerp-geluid2.mjs` (let vooral op sopraan, koe, kwaak, geroep en mondharmonica).
 - Tokens subagents: ongeveer 896.000, in ongeveer 35 minuten met twee animators tegelijk.
+
+## Aanvulling run B: hoofdstuk 3 tot en met 9 (31 december 2026)
+
+### Af
+- Hoofdstuk 3 tot en met 9 (`bron/h3.mjs` tot en met `h9.mjs` met `geluid-h*.mjs`), samen 5 minuten en 42 seconden. Geen shorts, volgens de opdracht.
+- Niet in deze run: hoofdstuk 10 tot en met 22 en de controle van de hele video. De regel hierboven "Hoofdstuk 3 tot en met 22 niet begonnen" is voor 3 tot en met 9 achterhaald.
+
+### Controle
+- Elk hoofdstuk door de tekenaar bekeken op de mp4; daarna heb ik van elk een blad met ongeveer 20 beelden nagekeken. Na de laatste herstelronde zijn niet overal alle sneden opnieuw bekeken.
+- Stem: alle regels 26 tot en met 121 aanwezig, in volgorde, zonder overlap, minstens 14 dB boven de rest (in de mix). Vanaf alleen de flacs getest op een schone kopie.
+- Losse hoofdstukken meten rond -15,4 LUFS; `lang.mjs` zet de hele video op -14.
+- **Niet gedaan:** niemand heeft het geluid beluisterd. De overgangen tussen de hoofdstukken zijn niet als doorlopende video bekeken.
+- Zelf hersteld: in hoofdstuk 5 lag Ramsey bij het graf bijna plat (kapotte buigpose).
+
+### Wat jij moet nakijken
+- **Extra woorden in beeld:** onder meer ERIE, JUNE 1869, PROMISE, ABOUT $450,000, 9,500 NEW SHARES, 10% DOWN, TOWN 1 t/m 3, BREAD, de tellers 7/7/6, STATION, ORDER, HALF A MILE, SATURDAY, SUNDAY en MONDAY.
+- **Verzonnen grappen en figuren:** Fisk als tegenspeler aan de kaarttafel (h5), de twee poppetjesstokken die in dezelfde Erie-mouwen zitten (h7, suggereert opzet), bankbiljetten en hoofden in ramen en kast (h8), Fisk die zijn eigen uitworp nadoet (h9).
+- Het citaat uit regel 98 en 101 staat alleen in de ondertiteling, niet groot in beeld.
+- Scène 34 is niet helemaal één stilstaand beeld: vlieg en boterham hebben een dichter kader.
+- Kleine gebreken die bleven: ondertitel soms over benen of tafelrand; het bord IN CHARGE soms half achter een hoofd; in h3 verdwijnt de zangeres even achter Fisk en loopt het touw achter zijn buik door.
+
+### Voor de volgende runs
+- Het bord met twee bazen: `tweeBazen` uit `bron/h7.mjs` (`V.bordInCharge` maakt FISK onleesbaar). `h8.mjs` en `h9.mjs` importeren dit; `lang.mjs` merkt een wijziging in `h7.mjs` niet voor die twee, dus render ze dan opnieuw.
+
+### Tokens en duur
+- Zeven animators, samen ongeveer 1,94 miljoen tokens, met steeds twee tegelijk in ongeveer een uur.
+- Bronnen en licenties: ongewijzigd (eigen beeld, muziek en effecten in code; stem Kokoro, Apache 2.0; lettertype Anton, OFL).
