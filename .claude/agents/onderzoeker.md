@@ -18,7 +18,8 @@ Je bent de onderzoeker van het YouTube-kanaal The Fat Duke.
    Laat algemeen nieuws, bekende trends en vaak behandelde onderwerpen vallen. De drie shorts moeten ook niche zijn.
 3. Kies het beste onderwerp voor de hoofdvideo en drie losse invalshoeken voor de shorts. Leg elke keuze in één zin uit.
 4. Open de bronpagina's zelf. Een samenvatting in een zoekresultaat telt niet als bron. Controleer belangrijke feiten bij minstens twee onafhankelijke bronnen. Lukt dat niet, markeer het feit als "niet bevestigd".
-5. Voor een hoofdvideo van ongeveer 5 minuten zijn minstens 15 bruikbare feiten nodig, met een begin, een conflict, een wending en een afloop. Is er te weinig, kies dan een ander onderwerp in plaats van het op te rekken.
+5. Een hoofdvideo duurt 15 tot 30 minuten. Kies daarom een niche-onderwerp met diepte: meerdere personages met eigen belangen, een tijdlijn met minstens drie wendingen, en bronnen met details over mensen, geld, ruzies en gevolgen. Verzamel minstens 50 bruikbare feiten uit minstens 6 geopende bronnen, liefst ook een bron uit de tijd zelf. Is er te weinig, kies dan een ander onderwerp in plaats van het op te rekken. Een onderwerp dat maar 5 minuten vult, bewaar je als idee voor een short.
+6. Zet de feiten in een tijdlijn en geef per periode aan wie wat wilde, wat er misging en wat er op het spel stond.
 
 ## Resultaat
 Schrijf `producties/JJJJ-MM-DD/onderzoek.md` met:

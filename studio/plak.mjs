@@ -41,4 +41,3 @@ const tijden = info.map((x, i) => {
 fs.writeFileSync(`${out.replace(/\.mp4$/, '')}.hoofdstukken.txt`, tijden.join('\n') + '\n');
 const mb = fs.statSync(out).size / 1e6;
 console.log(`klaar: ${out}, ${t.toFixed(1)} s, ${mb.toFixed(1)} MB`);
-if (mb > 95) console.log('LET OP: groter dan 95 MB. GitHub weigert bestanden vanaf 100 MB; maak de delen opnieuw met een hogere CRF, bijvoorbeeld CRF=24.');

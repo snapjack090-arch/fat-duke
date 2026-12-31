@@ -34,7 +34,7 @@ Begin niet opnieuw, maar bouw hierop voort:
 - `assets/geluid.mjs`: effecten, muziek en het dempen van geluid onder de stem.
 - `studio/stem.mjs`: Engelse computerstem.
 - `studio/render.mjs`: losse beelden. `studio/maak.mjs`: een complete short of een hoofdstuk.
-- `studio/plak.mjs`: plakt hoofdstukken aan elkaar tot de lange video.
+- `studio/lang.mjs`: maakt de complete lange video uit alle hoofdstukken en gaat verder waar het gebleven was. Gebruikt `studio/plak.mjs` voor het plakken.
 - `producties/2026-12-30/bron/`: voorbeeld van een complete short.
 
 ## Lange video in hoofdstukken
@@ -42,11 +42,14 @@ Begin niet opnieuw, maar bouw hierop voort:
 - Maak per hoofdstuk `bron/h1.mjs` en `bron/geluid-h1.mjs`, enzovoort. De tijd begint in elk hoofdstuk op 0. Gedeelde personages en decors horen in `assets/`, niet in een hoofdstuk.
 - `h1.mjs` exporteert `FORMAAT = [1920, 1080]`, `DUUR` in seconden (een veelvoud van 1/24), `STEM` met de starttijd per stemregel, en `frame(t)`. Gebruik `kader(inhoud, DEFS, FORMAAT)` uit `teken.mjs` en `luchtBreed()` uit `decors.mjs`. De oude decors zijn 1080 breed: verbreed ze echt en rek ze niet uit.
 - `geluid-h1.mjs` roept als laatste vóór `schrijf()` aan: `m.stem(map, STEM, { eerste: n })`, waarbij n het nummer is van de eerste stemregel in dit hoofdstuk. Die functie dempt de rest en meldt regels die te zacht zijn of elkaar raken.
-- Zet hoofdstukken in de map `delen/` (die gaat niet mee naar GitHub) en plak ze met `node studio/plak.mjs <map>/video.mp4 <map>/delen/h1.mp4 <map>/delen/h2.mp4 ...`.
+- Hoofdstukken komen in de map `delen/` (die gaat niet mee naar GitHub). `node studio/lang.mjs <map>` rendert alles wat nieuw of gewijzigd is, plakt het en zet het volume goed. Met `--alleen 3` render je alleen hoofdstuk 3.
+- Goed voorbeeld van een lange video: `producties/proefrun-2/`, met `bron/ontwerp-gids.md`, `bron/tijdplan.json` en `bron/tijdplan.py`. Maak voor elke nieuwe video een eigen gids en tijdplan. Zet de hoofdstuktitels in het tijdplan; `lang.mjs` gebruikt ze voor de tijden op YouTube.
+- Een video van 15 tot 30 minuten heeft 15 tot 30 hoofdstukken. Maak er één of twee per opdracht en werk daarna `voortgang.md` bij. Ontwerp gedeelde onderdelen per bedrijf, niet alles vooraf.
 - Ondertiteling onderin, rond y = 960 tot 1010, grootte 56 tot 68, hooguit twee regels. Houd gezichten en handelingen daarboven.
 - Benut de breedte: personages op een derde van het beeld, voorgrond en achtergrond, afwisselend totaal, halftotaal en close-up. Laat een beeld niet langer dan ongeveer 5 seconden staan zonder nieuwe pose, camerabeweging of snede.
 - Geef elk hoofdstuk een eigen kleurstemming en eigen muziek, met één herkenbaar thema dat terugkomt. Laat ook stiltes vallen.
-- De video moet onder 95 MB blijven. Is hij groter, render dan opnieuw met `CRF=24`.
+- Render lange video's met `CRF=24`. Is de video groter dan 95 MB, zet hem dan niet op GitHub maar bewaar alleen de broncode. Verlaag de kwaliteit niet om onder die grens te komen.
+- Laat armen van buiten beeld kort en gebogen binnenkomen, niet als lange stijve balk.
 
 ## Controle voor oplevering
 - Controleer dat de stem in elke regel minstens 10 dB boven effecten en muziek ligt.

@@ -6,7 +6,7 @@
 - Taal van de video's: Engels. Dat geldt voor gesproken tekst, tekst in beeld, ondertiteling, titels, beschrijvingen en thumbnails.
 - Taal van verslagen aan de eigenaar: Nederlands
 - Hoofddoel: lange video's (liggend). Shorts zijn een aanvulling.
-- Lengte van de hoofdvideo: ongeveer 5 minuten, verdeeld in 5 tot 7 hoofdstukken (voorlopige keuze; de eigenaar wil later mogelijk langer)
+- Lengte van de hoofdvideo: 15 tot 30 minuten. Dit is een eis van de eigenaar (31 december 2026). Korter dan 15 minuten is niet af.
 - Stem: Kokoro `am_fenrir`, snelheid 1.08, zoals in de testshort (gratis, Apache 2.0)
 - Lettertype: Anton, in `assets/lettertype/`
 - Stijl: goedgekeurd door de eigenaar op 30 december 2026. De testshort `producties/2026-12-30/short-1.mp4` is het voorbeeld voor tekenstijl, kleuren, titels en ondertiteling. Wijk daar alleen van af als de eigenaar dat vraagt.
@@ -21,6 +21,10 @@
 4. Schrijf `verslag.md`: wat is af, wat niet, en wat moet de eigenaar nakijken.
 
 Elke agent begint pas als het bestand van de vorige stap bestaat. Is een stap van vandaag al af, sla die dan over en ga verder waar het werk gebleven is.
+
+Een hoofdvideo van 15 tot 30 minuten past vaak niet in één sessie of dag. Houd daarom `voortgang.md` bij in de map van de video: welke hoofdstukken af en gecontroleerd zijn en wat de volgende stap is. Staat er een onafgemaakte hoofdvideo, maak die dan eerst af en begin geen nieuwe. Commit en push na elk hoofdstuk. Maak de video nooit korter om hem af te krijgen.
+
+`video.mp4` gaat alleen mee naar GitHub als hij kleiner is dan 95 MB. Een lange video is groter: bewaar dan alleen de broncode. `node studio/lang.mjs <map>` maakt daar op elke computer dezelfde video van.
 
 ## Regels
 - Lees eerst `producties/onderwerpen.md` en herhaal geen onderwerp. Voeg het nieuwe onderwerp daarna toe.
