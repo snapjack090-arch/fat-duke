@@ -12,7 +12,7 @@ Branch: `claude/spoorwegoorlog`. Lees dit eerst en werk het bij na elke stap.
 - [x] Proefstuk `proef-h1-h2.mp4` en `verslag.md` (maken: `node studio/lang.mjs producties/2026-12-31 4 --alleen 1,2 --proef proef-h1-h2.mp4`)
 - [x] Groen licht van de eigenaar om door te gaan met de rest (31 december 2026)
 - [x] Ontwerp voor hoofdstuk 3 tot en met 22 (run A, zie `bron/opdracht-h3-h22.md`)
-- [ ] Hoofdstuk 3
+- [x] Hoofdstuk 3 (`bron/h3.mjs`, `bron/geluid-h3.mjs`)
 - [ ] Hoofdstuk 4
 - [ ] Hoofdstuk 5
 - [ ] Hoofdstuk 6
