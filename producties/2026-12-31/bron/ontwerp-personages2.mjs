@@ -5,7 +5,7 @@ import * as Q from '../../../assets/spoor-personages2.mjs';
 import * as D from '../../../assets/spoor-decors.mjs';
 import * as V from '../../../assets/spoor-voorwerpen.mjs';
 export const FORMAAT = [1920, 1080];
-export const DUUR = 60;
+export const DUUR = 35;
 const vloer = rect(0, 0, 1920, 1080, '#5f7088') + rect(0, 985, 1920, 95, '#414e63');
 const rij = (l, s = 0.8, y = 1020) => vloer + l.map((q, i) => g(q, { x: (1920 / l.length) * (i + 0.5), y, s })).join('');
 const BLAD = [
@@ -66,5 +66,13 @@ const BLAD = [
   () => vloer + Array.from({ length: 8 }, (_, i) => g(Q.shearman({ houding: 'loop', draai: 0.8, fase: i / 8 }), { x: 130 + i * 236, y: 500, s: 0.42 }) + g(Q.jongeAdvocaat({ houding: 'ren', draai: 0.8, fase: i / 8, opHoed: 'l' }), { x: 130 + i * 236, y: 1030, s: 0.5 })).join(''),
   // 30 rest
   () => rij([Q.jongen({ houding: 'ren', draai: 0.8, fase: 0.1 }), Q.rijkeSchim({ houding: 'trek', draai: 0.8, fase: 0.1 }), Q.sheriff({ hoed: false }), Q.peckham({ houding: 'zit', zitH: 330 }), Q.barnard({ houding: 'zijzit', draai: 0.7, zitH: 270 }), Q.hoffman({ hoed: false, houding: 'zijzit', draai: -0.7, zitH: 270 }), Q.zwaargewicht(3, { houding: 'loop', draai: 0.8, fase: 0.05, handR: 'greep', vastR: g(Q.volmacht({ soort: 'dominee' }), { y: -60, s: 0.6 }), r: [170, -470] })], 0.8),
+  // 31 scene 22: Ramsey blijft half gebogen hangen met STOP op zijn borst; scene 21: opgetild aan zijn kraag; scene 23: telegrafist slaapt; scene 36: sheriff plakt; scene 38: aan de wisselhendel
+  () => rij([Q.ramseyX({ houding: 'buk', leun: -30, draai: 0.6, l: [-40, -430], r: [120, -430], tussen: g(V.vel(), { x: 80, y: -600, r: 16, s: 0.75 }), kop: { wide: 0.8, brow: -1, look: 0.5, grijs: 0.8 } }), Q.ramseyX({ houding: 'spring', draai: 0.8, kop: { wide: 1, brow: -1, grijs: 0.8 } }), Q.telegrafist({ houding: 'zit', zitH: 300, kr: 16, ky: 10, leun: 4, kop: { blink: 1, open: 0.5 } }), Q.sheriff({ papieren: true, draai: 0.5, r: [250, -790], handR: 'plat', buigR: 0.6 }), Q.ramseyMan(2, { houding: 'trek', draai: 0.7, greepY: -520 }), Q.machinist({ houding: 'trek', draai: -0.7, kop: { wide: 0.8, open: 0.6 } })], 0.78),
+  // 32 scene 45: schouders ophalen langs de rij; monteur geeft zijn stok weg
+  (t) => vloer + [0, 1, 2, 3, 4].map((i) => g(Q.erieMan(i, { ...Q.pose('schouders', ['breed', 'gewoon', 'smal', 'gewoon', 'dik'][i], { k: Math.max(0, 1 - Math.abs(i - 2) * 0.5) }) }), { x: 170 + i * 260, y: 1020, s: 0.66 })).join('') + g(Q.monteur({ draai: 0.4, r: [206, -600], handR: 'greep', vastR: g(Q.stok(), { r: 10 }), kop: { brow: -1 } }), { x: 1500, y: 1020, s: 0.7 }) + g(Q.ramseyMan(1, { draai: -0.4, l: [-270, -540], handL: 'open', kop: { liftL: 1 } }), { x: 1780, y: 1020, s: 0.7 }),
+  // 33 scene 52: twee koren schelden om de beurt, met dirigent
+  (t) => rect(0, 0, 1920, 1080, '#1a2140') + rect(0, 985, 1920, 95, '#10142a') + Q.groep({ kant: 'erie', n: 4, rijen: 2, houding: 'roep', x0: 130, stap: 190, y: 1000, s: 0.52, t }) + Q.groep({ kant: 'ramsey', n: 4, rijen: 2, houding: 'roep', dir: -1, x0: 1230, stap: 190, y: 1000, s: 0.52, t }) + g(Q.erieMan(2, Q.pose('dirigeer', 'smal', { t })), { x: 960, y: 1030, s: 0.55 }),
+  // 34 scene 53: militie op de heuvelrand; scene 70: ontbijt van voren; scene 29: Fisk gaat op de tafel zitten
+  (t) => rect(0, 0, 1920, 1080, '#8a4a5a') + rect(0, 400, 1920, 680, '#171226') + Array.from({ length: 11 }, (_, i) => g(Q.militie(i, { soort: i % 3 ? 'geweer' : 'trom', slag: (Math.sin(t * 20) + 1) / 2 }), { x: 90 + i * 175, y: 410, s: 0.3 })).join('') + g(Q.zwaargewicht(0, { houding: 'zit', zitH: 260, r: [96, -560], handR: 'greep', vastR: g(Q.lepel(), { r: -24 }), kop: { open: 0.6 } }), { x: 300, y: 1050, s: 0.75 }) + g(P.fisk({ houding: 'zit', zitH: 240, l: [-250, -230], r: [250, -230], handL: 'plat', handR: 'plat' }), { x: 900, y: 1050, s: 0.75 }) + g(Q.morganAdvocaat({ houding: 'zijzit', draai: 0.7, zitH: 150, nat: true, l: [230, -330], r: [250, -350], handL: 'greep', handR: 'greep' }), { x: 1450, y: 1050, s: 0.75 }),
 ];
 export const frame = (t) => kader(BLAD[Math.floor(t)](t), D.DEFS_SPOOR, FORMAAT);
