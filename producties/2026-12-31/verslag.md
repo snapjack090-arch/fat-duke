@@ -67,3 +67,11 @@ Dit is een schatting op basis van deze ene run.
 - Lettertype: Anton, SIL Open Font License.
 - Beeld, muziek en effecten: zelf gemaakt met code.
 - Geen betaalde diensten gebruikt. Niets geüpload of gepubliceerd.
+
+## Aanvulling run A: ontwerp voor hoofdstuk 3 tot en met 22
+- Af: personages, decors, voorwerpen en geluidseffecten (`assets/spoor-*2.mjs`), met gidsen in `bron/`. De regels hierboven over ontbrekende decors en personages zijn daarmee achterhaald.
+- Bestaande bestanden van hoofdstuk 1 en 2 zijn niet gewijzigd.
+- Controle: stilstaande voorbeeldbladen bekeken. Beweging is nog niet als video gezien en het nieuwe geluid is niet beluisterd.
+- Om na te kijken: de bijfiguren delen één hoofdvorm en lijken van dichtbij op elkaar; er is geen echt zijaanzicht.
+- Luisterproef: `bron/ontwerp-geluid2.mjs` (let vooral op sopraan, koe, kwaak, geroep en mondharmonica).
+- Tokens subagents: ongeveer 896.000, in ongeveer 35 minuten met twee animators tegelijk.

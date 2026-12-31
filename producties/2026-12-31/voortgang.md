@@ -11,7 +11,7 @@ Branch: `claude/spoorwegoorlog`. Lees dit eerst en werk het bij na elke stap.
 - [x] Hoofdstuk 2 (`bron/h2.mjs`, `bron/geluid-h2.mjs`)
 - [x] Proefstuk `proef-h1-h2.mp4` en `verslag.md` (maken: `node studio/lang.mjs producties/2026-12-31 4 --alleen 1,2 --proef proef-h1-h2.mp4`)
 - [x] Groen licht van de eigenaar om door te gaan met de rest (31 december 2026)
-- [ ] Ontwerp voor hoofdstuk 3 tot en met 22 (run A, zie `bron/opdracht-h3-h22.md`)
+- [x] Ontwerp voor hoofdstuk 3 tot en met 22 (run A, zie `bron/opdracht-h3-h22.md`)
 - [ ] Hoofdstuk 3
 - [ ] Hoofdstuk 4
 - [ ] Hoofdstuk 5
@@ -33,6 +33,12 @@ Branch: `claude/spoorwegoorlog`. Lees dit eerst en werk het bij na elke stap.
 - [ ] Hoofdstuk 21
 - [ ] Hoofdstuk 22
 - [ ] Hele video plakken en controleren
+
+## Ontwerp van run A (voor run B, C en D)
+- Gidsen, naast `bron/ontwerp-gids.md`: `bron/ontwerp-gids-personages2.md` en `bron/ontwerp-gids-decors2.md` (decors, voorwerpen, geluid per hoofdstuk). Geef ze aan elke animator mee.
+- Nieuwe bestanden: `assets/spoor-personages2.mjs`, `spoor-decors2.mjs`, `spoor-voorwerpen2.mjs`, `spoor-muziek2.mjs` (`SpoorMix2`). Maak geen `spoor-bedrijfN.mjs` meer voor wat hier al in staat.
+- **Vastlopen van de tekenmotor:** gebruik `kader(D2.veilig(inhoud), D2.DEFS_SPOOR2, FORMAAT)`. Zonder `veilig` kan een render hard stoppen, ook zonder overvloeien (sterk inzoomen en ver schuiven). Dit vervangt `D.DEFS_SPOOR` uit het skelet in de eerste gids. Harde sneden blijven de norm.
+- `decorWissel`: op het zijspoor `tender: false`. `D2.spot` niet over een figuur heen tekenen.
 
 ## Afspraken
 - Het script is goedgekeurd: verander geen gesproken tekst en neem de stem niet opnieuw op.
