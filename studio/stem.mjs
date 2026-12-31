@@ -44,3 +44,4 @@ const lengtes = cfg.lines.map((_, i) => {
 });
 fs.writeFileSync(path.join(kort, 'duren.json'), JSON.stringify(lengtes));
 console.log('zonder stiltes', JSON.stringify(lengtes));
+execFileSync(process.execPath, [path.join(import.meta.dirname, 'stem-gelijk.mjs'), kort], { stdio: 'inherit' });

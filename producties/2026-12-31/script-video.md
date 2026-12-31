@@ -334,14 +334,13 @@ Regels 281-297, 177 woorden, ongeveer 72 s.
 ## Uitspraak
 | Spelling in beeld | In regels.json |
 |---|---|
-| Susquehanna | Suss-kwa-hanna |
-| Binghamton | Bingum-ton |
+| Erie | Eerie |
 | Gould | Goold |
 | Peckham | Peckum |
 | Shearman | Sherman |
 | J. P. Morgan | Jay Pee Morgan |
 
-Niet beluisterd. Controleer bij de stemopname vooral deze namen en ook "Erie", "Barnard" en "Valkenburg". Aanhalingstekens staan alleen in de tabellen, niet in het JSON-bestand.
+Gecontroleerd met de fonetische uitvoer van de stem, niet met het oor. Aanhalingstekens staan alleen in de tabellen, niet in het JSON-bestand.
 
 ## Aanwijzingen voor de animator
 - De scèneduren zijn schattingen uit het aantal woorden. De stemopname gaat voor.

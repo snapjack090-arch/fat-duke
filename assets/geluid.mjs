@@ -1,5 +1,6 @@
 // Zelfgemaakte geluiden en muziek (synthese), dus zonder licentie van anderen.
 import fs from 'node:fs';
+import { execFileSync } from 'node:child_process';
 export const SR = 48000;
 
 let seed = 7;
@@ -96,6 +97,8 @@ export class Mix {
   // Maakt een stuk echt stil: alles wat al gemengd is gaat naar nul
   stilte(t0, t1, vloei = 0.012) { for (let i = Math.max(0, Math.round((t0 - vloei) * SR)); i < Math.min(this.b.length, Math.round(t1 * SR)); i++) this.b[i] *= Math.max(0, (t0 - i / SR) / vloei); }
   wav(file, t0, gain = 1) {
+    const flac = file.replace(/wav$/, 'flac'); // op GitHub staan alleen flacs; de wav wordt er hier uit gemaakt
+    if (!fs.existsSync(file) && fs.existsSync(flac)) execFileSync(process.env.FFMPEG ?? 'ffmpeg', ['-v', 'error', '-y', '-i', flac, '-ar', '48000', '-ac', '1', '-c:a', 'pcm_s16le', file]);
     const b = fs.readFileSync(file); let p = 12, rate = 0, data;
     while (p < b.length - 8) { const id = b.toString('ascii', p, p + 4), len = b.readUInt32LE(p + 4); if (id === 'fmt ') rate = b.readUInt32LE(p + 12); if (id === 'data') { data = b.subarray(p + 8, p + 8 + len); break; } p += 8 + len + (len % 2); }
     if (rate !== SR || !data) throw new Error(`${file}: verwacht 48 kHz 16-bit mono`);
