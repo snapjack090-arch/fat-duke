@@ -2,3 +2,4 @@ node_modules/
 *.log
 producties/*/delen/
 producties/*/bron/stem/kort/*.wav
+klaar-voor-youtube/*.mp4

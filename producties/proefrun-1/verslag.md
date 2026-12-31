@@ -1,5 +1,10 @@
 # Verslag proefrun 1 (30 december 2026)
 
+## Aanvulling 31 december 2026: nu met stem
+- `short-1.mp4` heeft nu een stem (Kokoro-82M, `am_fenrir`, Apache 2.0, op de pc van de eigenaar opgenomen). De ondertiteling loopt mee met de stem. Elke zin ligt minstens 12,5 dB boven de rest; volume -15,2 LUFS.
+- Feiten nagekeken op Wikipedia, Amusing Planet, Story of Leicester en Mental Floss: ongeveer 50.000 bezoekers, het gerucht over de ballon, Coxwell die eerst zelf het gas liet ontsnappen, de verscheurde ballon en de verbrande mand kloppen. De bijnaam "Balloonatics" staat in drie van de vier bronnen; wie hem bedacht verschilt, dus de video noemt niemand.
+- Hieronder staat het oorspronkelijke verslag, van voor de stem.
+
 **De short is af, maar zonder stem.** Het netwerkbeleid van de cloudomgeving weigert huggingface.co, waar het stemmodel vandaan komt.
 
 ## Onderwerp

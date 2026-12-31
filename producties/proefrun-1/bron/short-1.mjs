@@ -1,5 +1,5 @@
 // Proefrun, short 1: de ballonrel van Leicester (1864). frame(t) geeft het SVG-beeld op tijdstip t (seconden).
-// Zonder stem: de grote ondertiteling vertelt het verhaal.
+// Met stem (Kokoro am_fenrir) en ondertiteling.
 import { p, f, line, rect, g, text, silhouet, clamp, lerp, mix, prog, smooth, easeIn, easeOut, backOut, taper, INK } from '../../../assets/teken.mjs';
 import { coxwell, geruchtman, loep, agent, agentHelm, toeschouwer, toeschouwerVoor } from '../../../assets/personages.mjs';
 import { DEFS, DEFS_PARK, lucht, zon, hek, park, ballon, ballonDoek, ballonnetje, mand, vuur, streepdoek, reep, HALS } from '../../../assets/decors.mjs';
@@ -9,13 +9,26 @@ export const SCENES = [0, 4, 10, 14, 20, 24];
 export const KNAL = 27.6, ZWART = KNAL + 2 / 24;
 
 // [van, tot, tekst]. \n = nieuwe regel
+// Starttijd per stemregel (bron/stem/kort); de ondertitels volgen de stem
+export const STEM = [0.35, 4.15, 6.02, 10.45, 14.25, 18.02, 20.15, 24.3, 26.22];
 const ONDERTITELS = [
-  [0, 1.3, 'THIS BALLOON\nIS ABOUT'], [1.3, 2.4, 'TO BE DESTROYED'], [2.4, 4, 'BY ITS OWN\nAUDIENCE.'],
-  [4, 5.6, 'LEICESTER, ENGLAND,\n1864.'], [5.6, 7.1, 'AROUND\n50,000 PEOPLE'], [7.1, 8.2, 'CAME TO WATCH'], [8.2, 10, 'HENRY COXWELL\nFLY IT.'],
-  [10, 11.6, 'THEN A RUMOUR\nSPREAD:'], [11.6, 12.6, "THIS WASN'T HIS"], [12.6, 14, 'BIGGEST BALLOON.'],
-  [14, 15.2, 'AS TROUBLE GREW,'], [15.2, 17.2, 'COXWELL LET\nTHE GAS OUT.'], [18, 20, 'NOW IT WAS\nDEFINITELY SMALLER.'],
-  [20, 22.2, 'THE CROWD TORE\nIT TO PIECES'], [22.2, 24, 'AND BURNED\nTHE BASKET.'],
-  [24, 25.1, 'THE LOCALS EARNED'], [25.1, 26.2, 'A NEW NICKNAME:'],
+  [0.30, 1.51, 'THIS BALLOON\nIS ABOUT'],
+  [1.51, 2.28, 'TO BE DESTROYED'],
+  [2.28, 3.63, 'BY ITS OWN\nAUDIENCE.'],
+  [4.10, 6.02, 'LEICESTER, ENGLAND,\n1864.'],
+  [5.97, 7.57, 'AROUND\n50,000 PEOPLE'],
+  [7.57, 8.31, 'CAME TO WATCH'],
+  [8.31, 9.79, 'HENRY COXWELL\nFLY IT.'],
+  [10.40, 11.49, 'THEN A RUMOUR\nSPREAD:'],
+  [11.49, 12.16, 'THIS WASN\'T HIS'],
+  [12.16, 13.24, 'BIGGEST BALLOON.'],
+  [14.20, 15.09, 'AS TROUBLE GREW,'],
+  [15.09, 16.57, 'COXWELL LET\nTHE GAS OUT.'],
+  [17.97, 19.64, 'NOW IT WAS\nDEFINITELY SMALLER.'],
+  [20.10, 21.38, 'THE CROWD TORE\nIT TO PIECES'],
+  [21.38, 22.70, 'AND BURNED\nTHE BASKET.'],
+  [24.25, 25.02, 'THE LOCALS EARNED'],
+  [25.02, 25.89, 'A NEW NICKNAME:'],
 ];
 
 const knipper = (t, ...m) => (m.some((x) => t >= x && t < x + 0.12) ? 1 : 0);

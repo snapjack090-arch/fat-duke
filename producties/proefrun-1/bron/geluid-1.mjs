@@ -1,6 +1,6 @@
-// Geluidsband van de proefrun-short: alleen effecten en eigen muziek, geen stem. maak(uit.wav)
+// Geluidsband van de proefrun-short: effecten, eigen muziek en stem. maak(uit.wav)
 import { Mix } from '../../../assets/geluid.mjs';
-import { BOOS, BRAND, DUUR, FLUIT, HOP, KNAL, LEEG, SCHEUR, ZUIG } from './short-1.mjs';
+import { BOOS, BRAND, DUUR, FLUIT, HOP, KNAL, LEEG, SCHEUR, STEM, ZUIG } from './short-1.mjs';
 
 const N = { bes2: 116.5, c3: 130.8, d3: 146.8, es3: 155.6, f2: 87.3, f3: 174.6, f4: 349.2, g4: 392, a4: 440, bes4: 466.2, c5: 523.3, d5: 587.3, es5: 622.3, f5: 698.5, bes3: 233.1, d4: 293.7 };
 export const STIL = [LEEG[1] + 0.03, 18.0];
@@ -57,5 +57,6 @@ export function maak(uit) {
   m.tik(26.42, 0.22);
   m.stilte(KNAL - 0.03, KNAL);
   m.knal(KNAL, 1);
+  m.stem(`${import.meta.dirname}/stem/kort`, STEM, { niveau: 0.13 });
   m.schrijf(uit);
 }
