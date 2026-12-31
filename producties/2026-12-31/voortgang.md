@@ -8,7 +8,7 @@ Branch: `claude/spoorwegoorlog`. Lees dit eerst en werk het bij na elke stap.
 - [x] Tijdplan voor alle 22 hoofdstukken (`bron/tijdplan.json`, 18,5 min; maken met `bron/tijdplan.py`)
 - [x] Ontwerp voor hoofdstuk 1 en 2 (`assets/spoor-*.mjs`, gids: `bron/ontwerp-gids.md`)
 - [x] Hoofdstuk 1 (`bron/h1.mjs`, `bron/geluid-h1.mjs`)
-- [ ] Hoofdstuk 2
+- [x] Hoofdstuk 2 (`bron/h2.mjs`, `bron/geluid-h2.mjs`)
 - [ ] Proefstuk `proef-h1-h2.mp4` en verslag
 - [ ] **STOP: de eigenaar bekijkt eerst hoofdstuk 1 en 2.** Begin niet aan hoofdstuk 3 zonder zijn akkoord.
 - [ ] Hoofdstuk 3 tot en met 22
