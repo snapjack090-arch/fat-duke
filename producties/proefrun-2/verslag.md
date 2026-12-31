@@ -50,7 +50,7 @@ ffmpeg -i <map>/delen/geplakt.mp4 -c:v copy -af "volume=1.4dB,aresample=48000,as
 ```
 
 ## Duur en tokens
-Start 23:10 UTC (30 december), klaar rond 01:00 UTC (31 december): ongeveer 1 uur en 50 minuten.
+Start 23:10 UTC (30 december), klaar om 00:56 UTC (31 december): ongeveer 1 uur en 45 minuten.
 
 | Stap | Minuten | Tokens animator |
 |---|---|---|
@@ -100,7 +100,7 @@ Hoofdstuktijden (ook in `video.hoofdstukken.txt`):
 
 ## Is 1 lange video plus 3 shorts per dag haalbaar?
 **In tijd waarschijnlijk wel, als dagelijkse gewoonte nog niet.**
-- Deze video kostte 1 uur 50 en ruim 2 miljoen tokens aan animatoren, zonder onderzoek, script en stem.
+- Deze video kostte 1 uur 45 en ruim 2 miljoen tokens aan animatoren, zonder onderzoek, script en stem.
 - Drie shorts komen daar naar schatting met 0,5 tot 0,8 miljoen tokens en 30 tot 60 minuten bovenop, plus onderzoek en scripts. Dat is een schatting, niet gemeten met drie shorts.
 - Of dat elke dag binnen je gebruikslimiet past, weet ik niet. Kijk na deze run hoeveel van je limiet is verbruikt.
 - De stem moet nu vooraf op je pc worden opgenomen, omdat de cloudomgeving het stemmodel niet kan ophalen. Zonder toegang tot `huggingface.co` blijft dat dagelijks handwerk.
