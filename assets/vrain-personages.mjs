@@ -524,3 +524,11 @@ export function andereArm({ jas = [CH.jas, CH.jasS], huid = CH.huid, zij = -1, h
   const S = { ...vrainSpec({}), aw: 36, l1: lang, l2: 170, mouw: jas, mouwR: jas, huid, lap: null, vlek: false }, D = lang + 170 + GREEP * S.hs - 1, a = (hoek * Math.PI) / 180;
   return arm(S, -zij, [-zij * Math.cos(a) * D, Math.sin(a) * D], [0, 0], { hand: soort, vast, hr });
 }
+
+// ---------- Toegevoegd voor hoofdstuk 6 ----------
+// Galileo zittend, in een lange toga. Oorsprong op de grond tussen de voeten, zithoogte 300 zoals de anderen op de getuigenbank. P: zie galileo()
+export function galileoZit(P = {}) {
+  const toga = [[-184, -330], [184, -330], [214, -262], [196, -30], [-196, -30], [-214, -262]];
+  return [-1, 1].map((s) => p([[s * 40, -34], [s * 118, -34], [s * 150, -10], [s * 150, 0], [s * 36, 0]], s < 0 ? '#1f1d2a' : '#100e17', 5)).join('') + f(toga, GA.jas) + f([[44, -330], [184, -330], [214, -262], [196, -30], [70, -30], [84, -250]], GA.jasS) +
+    line([[-120, -246], [-108, -60]], 5, GA.jasS) + line([[-40, -240], [-30, -60]], 5, GA.jasS) + line([[-212, -262], [-60, -246], [60, -246], [212, -262]], 5) + o(toga) + g(galileo(P), { y: -318 });
+}
