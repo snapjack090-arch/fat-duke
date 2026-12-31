@@ -25,7 +25,7 @@ Branch: `claude/spoorwegoorlog`. Lees dit eerst en werk het bij na elke stap.
 - [x] Hoofdstuk 13 (`bron/h13.mjs`, `bron/geluid-h13.mjs`)
 - [x] Hoofdstuk 14 (`bron/h14.mjs`, `bron/geluid-h14.mjs`)
 - [x] Hoofdstuk 15 (`bron/h15.mjs`, `bron/geluid-h15.mjs`)
-- [ ] Hoofdstuk 16
+- [x] Hoofdstuk 16 (`bron/h16.mjs`, `bron/geluid-h16.mjs`)
 - [ ] Hoofdstuk 17
 - [ ] Hoofdstuk 18
 - [ ] Hoofdstuk 19

@@ -102,3 +102,30 @@ Dit is een schatting op basis van deze ene run.
 ### Tokens en duur
 - Zeven animators, samen ongeveer 1,94 miljoen tokens, met steeds twee tegelijk in ongeveer een uur.
 - Bronnen en licenties: ongewijzigd (eigen beeld, muziek en effecten in code; stem Kokoro, Apache 2.0; lettertype Anton, OFL).
+
+## Aanvulling run C: hoofdstuk 10 tot en met 16 (31 december 2026)
+
+### Af
+- Hoofdstuk 10 tot en met 16 (`bron/h10.mjs` tot en met `h16.mjs` met `geluid-h*.mjs`), samen 5 minuten en 49 seconden. Geen shorts, volgens de opdracht.
+- Niet in deze run: hoofdstuk 17 tot en met 22 en de controle van de hele video (run D). De oudere regel dat 10 tot en met 22 niet gedaan zijn, is voor 10 tot en met 16 achterhaald.
+
+### Controle
+- Elk hoofdstuk door de tekenaar op de mp4 bekeken (elke halve tot hele seconde en rond de sneden); daarna heb ik van elk een blad met ongeveer 20 beelden nagekeken. Na de laatste herstelronde zijn niet overal alle beelden opnieuw bekeken.
+- Stem: alle regels 122 tot en met 216 op de tijden uit het tijdplan, zonder overlap, minstens 17,9 dB boven de rest (gemeten in de mix).
+- **Niet gedaan:** niemand heeft het geluid beluisterd. De overgangen tussen de hoofdstukken zijn niet als doorlopende video bekeken.
+
+### Wat jij moet nakijken
+- **Extra woorden in beeld:** SEIZED, ALBANY, BINGHAMTON, STATION, HARPURSVILLE, AFTON, BAINBRIDGE, PATENT FROG, TUESDAY, 10 A.M., 15 MILES, ABOUT 2,200 FEET, THAT MORNING, STOP, YEAR 1 t/m YEAR 40.
+- **Verzonnen illustraties:** Ramsey die een arbeider de hand schudt (h12), een man die de mannen telt met een lei (h12, h14), de kikker die de wig voordoet en later op de hoed van de sheriff en op de rail zit (h11, h14), de conducteur en machinist (h13), een jongen die een vel opraapt (h15), de richting waarin Ramsey de staat uit vlucht (h16, naar het oosten).
+- **h11:** Van Valkenburg rijdt mee op Ramseys trein, zoals de scènetabel zegt, terwijl h10 hem in Albany laat.
+- **h13:** de laars die op het eind naar voren stapt komt van Ramseys kant. Dat kan gelezen worden als "Ramsey begon".
+- **h15:** Fisk draagt weer epauletten en medailles, al verloor hij die in h8 en h9.
+- Kleine gebreken die bleven: ondertitel soms over benen, achterhoofden of tafelrand; het bord IN CHARGE (h10) deels boven buiten beeld; stationsnamen soms heel even half in beeld; in h16 bedekt een pet een stukje van NEW YORK.
+
+### Voor run D
+- De stapel bevelen is aan het eind van h16 ongeveer 330 hoog (h9: 120).
+- Het plankje van de staat: `V.plankje({ tekst: 'STATE OF\nNEW YORK' })`, schaal 1.12.
+
+### Tokens en duur
+- Zeven animators, samen ongeveer 1,96 miljoen tokens, steeds twee tegelijk.
+- Bronnen en licenties: ongewijzigd (eigen beeld, muziek en effecten in code; stem Kokoro, Apache 2.0; lettertype Anton, OFL).
