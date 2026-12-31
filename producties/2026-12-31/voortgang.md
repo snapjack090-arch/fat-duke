@@ -13,7 +13,7 @@ Branch: `claude/spoorwegoorlog`. Lees dit eerst en werk het bij na elke stap.
 - [x] Groen licht van de eigenaar om door te gaan met de rest (31 december 2026)
 - [x] Ontwerp voor hoofdstuk 3 tot en met 22 (run A, zie `bron/opdracht-h3-h22.md`)
 - [x] Hoofdstuk 3 (`bron/h3.mjs`, `bron/geluid-h3.mjs`)
-- [ ] Hoofdstuk 4
+- [x] Hoofdstuk 4 (`bron/h4.mjs`, `bron/geluid-h4.mjs`)
 - [ ] Hoofdstuk 5
 - [ ] Hoofdstuk 6
 - [ ] Hoofdstuk 7
