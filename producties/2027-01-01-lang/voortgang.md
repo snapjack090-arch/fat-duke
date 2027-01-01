@@ -1,4 +1,4 @@
-STATUS: script-klaar
+STATUS: stem-klaar
 
 # Lange video: de moord die Mickey Featherstone niet pleegde (de Westies, New York, 1985)
 
@@ -8,6 +8,10 @@ Onderwerp op verzoek van de eigenaar (1 januari 2027): een Ierse misdaadgroep in
 - `onderzoek.md`: bronnen geopend, feiten nagekeken, twijfels opgeschreven.
 - `script-video.md` en `script-lezen.md`: 25 hoofdstukken, 74 scènes. Elke gesproken zin is naast de bronnen gelegd.
 - `bron/regels.json`: tekst voor de stem. Vijf namen staan daar expres anders gespeld, zodat de stem ze goed uitspreekt. **Neem voor ondertiteling de spelling uit `script-video.md`.**
+- Stem: 326 regels in `bron/stem/kort/` (flac), samen 14,3 minuten zonder pauzes. Met pauzes wordt de video ongeveer 19 tot 20 minuten. Gemeten op lengte, tempo, volume, gaten en afkappen. **Niet met het oor beluisterd.**
+
+## Volgende stap
+Nachtploeg: ontwerp deel 1 (`bron/tijdplan.json`, ontwerp-gids, hoofdstuk 1 en 2).
 
 ## Tekst veranderen
 Pas `bron/verhaal.txt` of `bron/kop.md` aan en draai `node producties/2027-01-01-lang/bron/maak-script.mjs`. Neem daarna de veranderde regels opnieuw op.
