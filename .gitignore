@@ -3,3 +3,5 @@ node_modules/
 producties/*/delen/
 producties/*/bron/stem/kort/*.wav
 klaar-voor-youtube/*.mp4
+# te groot voor GitHub (grens 95 MB), opnieuw te maken met studio/lang.mjs
+producties/2026-12-31/video.mp4

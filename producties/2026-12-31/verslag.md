@@ -7,6 +7,13 @@
 - Geen shorts, volgens de opdracht. Niets geüpload of gepubliceerd, geen betaalde diensten.
 - Alles hieronder onder "Eerdere verslagen" is de geschiedenis per run; "niet af" daarin is achterhaald.
 
+## Aanvulling: gemaakt en gecontroleerd op de pc (1 januari 2027)
+- `video.mp4` op de pc gemaakt: 18:30, 1920x1080, 366 MB, -14,0 LUFS, piek -2,8 dB. Staat ook in `klaar-voor-youtube/`.
+- Opgelost: de geluidscompressie (aac `twoloop`) gaf rond 5:07 een harde tik van +3 dB en op meer plekken kleine fouten. `maak.mjs`, `plak.mjs` en `lang.mjs` gebruiken nu `aac_coder fast` op 320k. Alle hoofdstukken zijn daarna tegen het ongecomprimeerde geluid vergeleken: geen fouten meer. `lang.mjs` waarschuwt bij een te hoge piek.
+- Beeld: elke 3 seconden een beeld bekeken vanaf hoofdstuk 3, plus alle 21 overgangen. Geen stilstand langer dan 2,5 seconde, alleen zwart aan het slot.
+- Punt 5 hieronder (letterlijke citaten) is vervallen: de citaten in regel 98, 101, 155, 194 en 238 komen overeen met de originele teksten, zie `onderzoek.md`.
+- Nog steeds niet gedaan: met het oor beluisterd.
+
 ## Controle van de hele video
 - Lengte 1110,1 s beeld en 1110,1 s geluid (verschil 0,02 s).
 - Volume -14,0 LUFS, piek -1,7 dBFS. Per hoofdstuk tussen -14,4 en -13,8, dus geen sprongen.

@@ -28,7 +28,7 @@ try {
   const audio = info.map((x, i) => `[${i + 1}:a]asetpts=N/SR/TB,apad,atrim=0:${x.duur.toFixed(6)},asetpts=PTS-STARTPTS[a${i}]`).join(';');
   execFileSync(ffmpeg, ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', list, ...delen.flatMap((f) => ['-i', f]),
     '-filter_complex', `${audio};${info.map((_, i) => `[a${i}]`).join('')}concat=n=${delen.length}:v=0:a=1[a]`,
-    '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', out], { stdio: 'inherit' });
+    '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-aac_coder', 'fast', '-b:a', '320k', '-movflags', '+faststart', out], { stdio: 'inherit' });
 } finally {
   fs.rmSync(tmp, { recursive: true, force: true });
 }

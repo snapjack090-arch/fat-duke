@@ -50,11 +50,12 @@ if (!alleen || proef) {
   const ruw = path.join(delen, 'geplakt.mp4'), video = path.join(map, proef ?? 'video.mp4');
   execFileSync(process.execPath, [path.join(studio, 'plak.mjs'), ruw, ...keus.map((n) => path.join(delen, `h${n}.mp4`))], { stdio: 'inherit' });
   // Volume van het geheel naar -14 LUFS, met een begrenzer zodat pieken niet kraken
+  // aac_coder fast: de standaardinstelling (twoloop) maakte in de spoorwegvideo een harde tik van +3 dB
   const lufs = (f) => Number(/I:\s+(-?[\d.]+) LUFS\s+Threshold/.exec(spawnSync(ffmpeg, ['-hide_banner', '-nostats', '-i', f, '-vn', '-af', 'ebur128=framelog=quiet', '-f', 'null', '-'], { encoding: 'utf8', maxBuffer: 1 << 26 }).stderr)?.[1]);
   const nu = lufs(ruw);
   if (!Number.isFinite(nu)) throw new Error('Kon het volume niet meten');
   execFileSync(ffmpeg, ['-v', 'error', '-y', '-i', ruw, '-c:v', 'copy', '-af', `volume=${(-14 - nu).toFixed(2)}dB,alimiter=limit=0.8:level=false:latency=true,aresample=48000,asetpts=N/SR/TB`,
-    '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', video], { stdio: 'inherit' });
+    '-c:a', 'aac', '-aac_coder', 'fast', '-b:a', '320k', '-movflags', '+faststart', video], { stdio: 'inherit' });
   // Starttijden voor YouTube, met de titels uit het tijdplan als die er zijn
   const plan = path.join(bron, 'tijdplan.json');
   const titels = fs.existsSync(plan) ? JSON.parse(fs.readFileSync(plan, 'utf8')).hoofdstukken?.map((h) => h.titel) ?? [] : [];
@@ -63,5 +64,7 @@ if (!alleen || proef) {
   fs.rmSync(ruw);
   const mb = fs.statSync(video).size / 1e6;
   console.log(`klaar: ${video}, ${mb.toFixed(0)} MB, ${lufs(video)} LUFS, ${min()} min`);
+  const piek = Number(/Peak:\s+(-?[\d.]+) dBFS/.exec(spawnSync(ffmpeg, ['-hide_banner', '-nostats', '-i', video, '-vn', '-af', 'ebur128=peak=true:framelog=quiet', '-f', 'null', '-'], { encoding: 'utf8', maxBuffer: 1 << 26 }).stderr)?.[1]);
+  console.log(piek <= -1 ? `piek: ${piek} dB` : `LET OP: geluidspiek van ${piek} dB, dat kan kraken`);
   if (mb > 95) console.log('Deze video is te groot voor GitHub. Commit alleen de broncode, niet video.mp4.');
 }

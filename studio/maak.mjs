@@ -25,7 +25,7 @@ try {
   const list = path.join(tmp, 'lijst.txt');
   fs.writeFileSync(list, parts.map((f) => `file '${f.replace(/\\/g, '/')}'`).join('\n'));
   await run(ffmpeg, ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', list, '-i', wav, '-c:v', 'copy', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000',
-    '-c:a', 'aac', '-b:a', '192k', '-ac', '2', '-movflags', '+faststart', out]);
+    '-c:a', 'aac', '-aac_coder', 'fast', '-b:a', '320k', '-ac', '2', '-movflags', '+faststart', out]);
   console.log(`klaar: ${out} (${total} beelden)`);
 } finally {
   fs.rmSync(tmp, { recursive: true, force: true });
