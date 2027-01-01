@@ -11,6 +11,7 @@ STATUS: stem-klaar
 Ochtendploeg: de short tekenen op de lengtes in `bron/stem/kort/duren.json`. Lees ook de aanwijzingen onderaan het script.
 
 ## Keuzes
+- Minder geluidseffecten, op verzoek van de eigenaar. Zie de aanwijzingen onderaan het script.
 - Onderzoek en script in de hoofdsessie geschreven, zonder aparte agents, omdat het om één korte short gaat.
 - Eén short, geen hoofdvideo: de drie shorts en vier afgevallen onderwerpen uit de agentbestanden gelden hier niet.
 - Het jaartal van de latere paniek staat niet in de tekst. Het gebeurde twee keer opnieuw: in 1889 en in 1893.
