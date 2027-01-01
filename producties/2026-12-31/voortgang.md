@@ -29,7 +29,7 @@ Branch: `claude/spoorwegoorlog`. Lees dit eerst en werk het bij na elke stap.
 - [x] Hoofdstuk 17 (`bron/h17.mjs`, `bron/geluid-h17.mjs`)
 - [x] Hoofdstuk 18 (`bron/h18.mjs`, `bron/geluid-h18.mjs`)
 - [x] Hoofdstuk 19 (`bron/h19.mjs`, `bron/geluid-h19.mjs`)
-- [ ] Hoofdstuk 20
+- [x] Hoofdstuk 20 (`bron/h20.mjs`, `bron/geluid-h20.mjs`)
 - [ ] Hoofdstuk 21
 - [ ] Hoofdstuk 22
 - [ ] Hele video plakken en controleren
