@@ -1,3 +1,92 @@
+# Eindverslag: spoorwegoorlog 1869, lange video (1 januari 2027)
+
+## Stand
+- **De video is af:** alle 22 hoofdstukken, 1920x1080, 24 beelden per seconde, 18 minuten en 30 seconden, Engels met stem en ondertiteling.
+- **`video.mp4` staat niet op GitHub** (357 MB, grens 95 MB). Maak hem op je pc, vanuit de hoofdmap op de branch `claude/spoorwegoorlog`: `node studio/lang.mjs producties/2026-12-31 4`. In de cloud duurde de render ongeveer 30 minuten.
+- **Thumbnail:** `thumbnail.png` (1280x720), opnieuw te maken met `node producties/2026-12-31/bron/thumbnail.mjs`.
+- Geen shorts, volgens de opdracht. Niets geüpload of gepubliceerd, geen betaalde diensten.
+- Alles hieronder onder "Eerdere verslagen" is de geschiedenis per run; "niet af" daarin is achterhaald.
+
+## Controle van de hele video
+- Lengte 1110,1 s beeld en 1110,1 s geluid (verschil 0,02 s).
+- Volume -14,0 LUFS, piek -1,7 dBFS. Per hoofdstuk tussen -14,4 en -13,8, dus geen sprongen.
+- Stem: alle 297 regels teruggevonden in de eindmix, elk binnen 1 milliseconde van de tijd uit het tijdplan.
+- Beeld: elke 4 seconden een beeld bekeken en vier beelden rond elke hoofdstukovergang. Geen zwart behalve het slot, en geen stilstand van 3 seconden of langer.
+- Hoofdstuk 17 tot en met 22: door de tekenaar op de mp4 bekeken, daarna door mij een blad van 20 tot 24 beelden per hoofdstuk. Na de laatste herstelrondes zijn niet overal alle beelden opnieuw bekeken.
+- **Niet gedaan:** niemand heeft het geluid beluisterd en niemand heeft de video als doorlopende film gezien.
+
+## Wat jij moet nakijken
+1. **Kijk en luister de hele video** voordat je hem goedkeurt: muziek, effecten, tempo en de overgangen.
+2. **Deurklap in hoofdstuk 21** (rond 16:45): klinkt na de stilte mogelijk hard. Zachter: `m.deurdicht(M.dicht, 0.34)` in `bron/geluid-h21.mjs`.
+3. **Extra woorden in beeld (17 tot en met 22):** SEPTEMBER 7 TUESDAY, PROXY, "BOWERY TOUGHS", ALBANY, VOTES, STOP, SEPTEMBER/OCTOBER/NOVEMBER op kalenderbladen, SEPTEMBER 24, LEASE, GUARANTEE, APPEALS, COSTS, JUDGE en een dollarteken. Klokstanden in hoofdstuk 18 (10:05, 10:20, 5:40) hebben geen bron.
+4. **Verzonnen grappen die iets kunnen suggereren:**
+   - h19: een lepel onder een laars, vlak voor het tellen van het zilver. Dat suggereert diefstal.
+   - h20: de hulpsheriff laat handboeien bungelen.
+   - h21: Fisk verstopt een goudstaaf; bij het vertrek zeggen Ramsey en Fisk "na u" en gaat Ramsey eerst; er valt een hartenaas uit naast het contract.
+   - h22: de man van de Delaware & Hudson geeft Ramsey zijn naamplankje terug.
+   - h18: Ramsey zoekt de advocaat onder een stapel papier; op het perron sluiten Fisks mannen de advocaat in. Beide staan niet in de bron.
+5. **Feiten:** veel punten rusten op een enkele bron, vooral Adams (1871), die partij koos tegen de Erie. Zie `feitenlijst.md` en `onderzoek.md`. Het onderzoek waarschuwt dat de bronteksten via samenvattingen zijn gelezen: controleer de letterlijke citaten (regels 98, 101, 155, 194 en 238) in de scans.
+6. **Kleine gebreken:** ondertitel soms over benen, tafelrand of hoedrand; het bord IN CHARGE soms deels bedekt of half in beeld; in h19 lopen er 24 mannen in plaats van vijftig; in h18 en bij groepen komen gezichten dubbel voor; enkele briefjes en horloges gaan kort achter de ondertitel langs (h17, h22).
+
+## Titels (Engels)
+1. Both Sides Won This Railroad War. Neither Kept the Railroad.
+2. This Railroad Hid Its Account Books in a Tomb
+3. The Railroad Election That Used a Straw Hat as a Ballot Box
+
+## Beschrijving (Engels, om te plakken)
+```
+In 1869, two groups fought over a small New York railroad with court orders, a fake policeman, hidden account books and two very slow trains. Then they held an election. Both of them won it.
+
+This is the story of Joseph Ramsey, Jim Fisk, Jay Gould and the Albany and Susquehanna Railroad.
+
+0:00 The Basket
+0:53 Six Vetoes
+1:57 The Opera House
+2:44 Votes for Sale
+3:30 The Tomb
+4:21 Seven Against Seven
+5:09 Two Caretakers
+6:04 Raid Number Twenty-Six
+6:51 A Day Off
+7:39 The Third Locomotive
+8:27 The Patent Frog
+9:18 Both Sides of a Hill
+10:03 The Thud
+10:57 The Second Phase
+11:49 The Governor
+12:39 Forty Years
+13:28 Fifteen Seconds Past Noon
+14:12 The Lifeboat
+14:57 Breakfast for Fifty
+15:38 The Straw Hat
+16:22 Both Sides Win
+17:15 One at a Time
+
+Main sources:
+C. F. Adams Jr., "An Erie Raid", in Chapters of Erie (1871). Adams was openly critical of the Erie side.
+R. W. McAlpine, The Life and Times of Col. James Fisk, Jr. (1872)
+Carl Hovey, The Life Story of J. Pierpont Morgan (1911)
+Scientific American, August 28, 1869
+
+#history #railroad #1869
+```
+
+## Tags
+railroad history, Albany and Susquehanna Railroad, Jim Fisk, Jay Gould, Erie Railway, Joseph Ramsey, Gilded Age, 1869, New York history, Binghamton, Belden Tunnel, J. P. Morgan, robber barons, animated history, forgotten history
+
+## Bronnen en licenties
+- Stem: Kokoro-82M, Apache 2.0, stem `am_fenrir`.
+- Lettertype: Anton, SIL Open Font License.
+- Beeld, muziek en effecten: zelf gemaakt met code.
+- Feiten: zie `onderzoek.md` (met links) en `feitenlijst.md`.
+
+## Tokens run D
+Zes animators voor de hoofdstukken (samen ongeveer 1,7 miljoen tokens) en een voor de thumbnail (ongeveer 86.000). De hoofdsessie komt daarbij.
+
+---
+
+# Eerdere verslagen
+
 # Verslag: proefstuk spoorwegoorlog, hoofdstuk 1 en 2 (31 december 2026)
 
 ## Af

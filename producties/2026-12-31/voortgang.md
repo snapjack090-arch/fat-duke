@@ -32,7 +32,7 @@ Branch: `claude/spoorwegoorlog`. Lees dit eerst en werk het bij na elke stap.
 - [x] Hoofdstuk 20 (`bron/h20.mjs`, `bron/geluid-h20.mjs`)
 - [x] Hoofdstuk 21 (`bron/h21.mjs`, `bron/geluid-h21.mjs`)
 - [x] Hoofdstuk 22 (`bron/h22.mjs`, `bron/geluid-h22.mjs`)
-- [ ] Hele video plakken en controleren
+- [x] Hele video geplakt en gecontroleerd; `verslag.md`, `video.hoofdstukken.txt` en `thumbnail.png` af. Rest: de eigenaar kijkt en luistert na.
 
 ## Ontwerp van run A (voor run B, C en D)
 - Gidsen, naast `bron/ontwerp-gids.md`: `bron/ontwerp-gids-personages2.md` en `bron/ontwerp-gids-decors2.md` (decors, voorwerpen, geluid per hoofdstuk). Geef ze aan elke animator mee.
