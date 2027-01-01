@@ -1,15 +1,17 @@
-STATUS: script-klaar
+STATUS: stem-klaar
 
 # Short: de schapenpaniek van Oxfordshire (1888)
 
 ## Af
 - `onderzoek.md`, `script-short-1.md`, `bron/regels.json` (ochtendploeg, 1 januari 2027)
 
-## Pc-ploeg: eerst controleren
-Geen enkele bronpagina kon in de cloud geopend worden. Alle feiten komen uit samenvattingen van zoekresultaten. Open de links in `onderzoek.md` en loop de lijst "Controleren" na, daarna pas de stem opnemen.
+- Feitencontrole en stem (pc-ploeg, 1 januari 2027): uitslag in `onderzoek.md`, 12 regels in `bron/stem/kort/`, samen 25,7 seconden zonder pauzes. Gemeten op lengte, tempo, volume en afkappen, niet met het oor beluisterd.
+
+## Volgende stap
+Ochtendploeg: de short tekenen op de lengtes in `bron/stem/kort/duren.json`. Lees ook de aanwijzingen onderaan het script.
 
 ## Keuzes
 - Onderzoek en script in de hoofdsessie geschreven, zonder aparte agents, omdat het om één korte short gaat.
 - Eén short, geen hoofdvideo: de drie shorts en vier afgevallen onderwerpen uit de agentbestanden gelden hier niet.
-- Het jaartal van de tweede paniek (1889 of 1893) staat niet in de tekst, omdat de bronnen elkaar tegenspreken.
+- Het jaartal van de latere paniek staat niet in de tekst. Het gebeurde twee keer opnieuw: in 1889 en in 1893.
 - De donkerte is gebracht als verdenking van een natuurkenner, niet als bewezen oorzaak.

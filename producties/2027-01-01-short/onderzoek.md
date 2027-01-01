@@ -2,7 +2,7 @@
 
 Datum: 2027-01-01. Voor één Engelstalige short.
 
-**Let op: geen bronpagina geopend.** De cloud blokkeert de sites. Alles hieronder komt uit samenvattingen van zoekresultaten en is dus **niet bevestigd** tot de pc-ploeg het heeft nagekeken.
+**Nagekeken door de pc-ploeg op 1 januari 2027**, zie de uitslag onderaan. Het onderzoek zelf is gemaakt met samenvattingen van zoekresultaten.
 
 ## Waarom kijkers klikken
 Tienduizenden schapen op dezelfde avond op de vlucht, in een groot gebied, en de verdachte blijkt (waarschijnlijk) het donker.
@@ -22,3 +22,17 @@ Tienduizenden schapen op dezelfde avond op de vlucht, in een groot gebied, en de
 ## Niet gebruiken
 - Dat de oorzaak vaststaat. De donkerte is een verklaring, geen bewijs, en schapen doorstaan gewoonlijk donkere nachten.
 - Waar Aplin publiceerde: de bronnen spreken elkaar tegen.
+
+## Uitslag feitencontrole (pc-ploeg, 1 januari 2027)
+Alle acht pagina's hierboven zijn geopend en gelezen. De oorspronkelijke bronnen zijn niet gelezen: Nature (1921) vraagt om in te loggen, en The Times (1888) en het artikel van Aplin (1894) zijn alleen via anderen gezien.
+
+| Nr. | Uitslag |
+|---|---|
+| 1 | Klopt: 3 november 1888, rond 20.00 uur. Meerdere pagina's noemen dag en uur. |
+| 2 | Klopt: tienduizenden schapen, ongeveer 200 vierkante mijl. Een brief uit die tijd noemt ook de omgeving van Reading, dus regel 3 zegt nu "in and around Oxfordshire". |
+| 3 | Klopt: ze braken door hekken en uit hun perken (Amusing Planet, Historic Mysteries, ESOTERX). |
+| 4 | Klopt: kilometers verderop, hijgend, onder heggen. "Panting" staat op meerdere pagina's. |
+| 5 | Klopt, maar alleen via anderen. Volgens ESOTERX kwam de uitspraak van een briefschrijver. Regel 7 zegt daarom "reported that" in plaats van "said". |
+| 6 | Klopt: opnieuw in 1889 (bij Reading) en op 4 december 1893 (Oxfordshire). Dat zijn twee gebeurtenissen, geen tegenspraak. |
+| 7 | Klopt: Aplin onderzocht de paniek van 1893 en noemde dikke duisternis als oorzaak (ESOTERX, Amusing Planet, Grunge). De Wikipedia-pagina over Aplin noemt dit niet. |
+| 8 | Klopt via Wikipedia, dat Nature uit 1921 aanhaalt: zeer donker, met af en toe weerlicht. |
