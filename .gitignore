@@ -5,3 +5,5 @@ producties/*/bron/stem/kort/*.wav
 klaar-voor-youtube/*.mp4
 # te groot voor GitHub (grens 95 MB), opnieuw te maken met studio/lang.mjs
 producties/2026-12-31/video.mp4
+# gereedschap op de pc van de eigenaar, zie studio/pc-omgeving.ps1
+/gereedschap/

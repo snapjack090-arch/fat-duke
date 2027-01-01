@@ -1,4 +1,4 @@
-# The Fat Duke: dagelijkse videoproductie
+# The Fat Duke: videoproductie
 
 ## Kanaalgegevens
 - Kanaal: The Fat Duke (YouTube)
@@ -11,8 +11,10 @@
 - Lettertype: Anton, in `assets/lettertype/`
 - Stijl: goedgekeurd door de eigenaar op 30 december 2026. De testshort `producties/2026-12-30/short-1.mp4` is het voorbeeld voor tekenstijl, kleuren, titels en ondertiteling. Wijk daar alleen van af als de eigenaar dat vraagt.
 
-## Doel per dag
-1 hoofdvideo (16:9, 1920x1080) en 3 shorts (9:16, 1080x1920). Lukt dat niet op één dag, maak dan eerst de hoofdvideo af en daarna zoveel shorts als lukt. Lever liever één goede video dan vier slechte, en meld eerlijk wat niet af is.
+## Planning
+Afgesproken met de eigenaar op 1 januari 2027: 1 hoofdvideo per week (16:9, 1920x1080) en 1 short per dag (9:16, 1080x1920), tot de eigenaar zegt dat het moet stoppen. Lever liever één goede video dan vier slechte, en meld eerlijk wat niet af is.
+
+De automatische taken volgen `producties/werkwijze.md`: wie wat doet, de branch `claude/productie` en de status per map. Dat bestand gaat boven de volgorde hieronder.
 
 ## Volgorde
 1. `onderzoeker` levert `producties/JJJJ-MM-DD/onderzoek.md`.
