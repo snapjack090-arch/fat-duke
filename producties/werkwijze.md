@@ -50,6 +50,14 @@ De lange video van 31 december 2026 telt voor de week van 28 december. De volgen
 
 Hoe je hoofdstukken maakt en controleert staat in `producties/2026-12-31/bron/opdracht-h3-h22.md` (de kopjes "Elke run", "Hoofdstukken" en "Slot"), met `producties/2026-12-31/` als voorbeeld. Lees daar de juiste map en de branch `claude/productie`. Gebruik de agents `onderzoeker`, `scriptschrijver` en `animator`, hooguit twee tegelijk.
 
+### Gevraagd onderwerp voor de volgende lange video
+De eigenaar vroeg op 1 januari 2027: na de Westies (`2027-01-01-lang`) een lange video over "the gang race war in Las Vegas". Begin pas als de Westies-video op `tekenen-klaar` of `klaargezet` staat, en kies dan geen ander onderwerp.
+
+- **Welke gebeurtenis is nog niet bevestigd door de eigenaar.** Voorstel: de strijd tussen racistische en antiracistische skinheads in Las Vegas, met de moord op Lin Newborn en Daniel Shersty op 4 juli 1998. Staat hier nog geen bevestiging, werk dan dit voorstel uit tot en met het script en meld dat.
+- Begin bij: [Justitie, 2012](https://justice.gov/opa/pr/three-individuals-charged-1998-racially-motivated-murders-two-men-las-vegas), [SPLC over het proces](https://www.splcenter.org/resources/hatewatch/trial-racially-charged-double-murder-16-years-making-opens-las-vegas/), [Las Vegas Sun, 2014](https://lasvegassun.com/news/2014/may/23/plea-deal-reveals-new-details-1998-slayings-anti-r/). Deze pagina's zijn nog niet gelezen, alleen gevonden.
+- Let op: volgens de zoekresultaten zijn Ross Hack en Leland Jones vrijgesproken. Noem hen nooit als daders. Controleer alle uitspraken.
+- Geen racistische leuzen of symbolen als versiering of grap, geen grappen over slachtoffers, geen geweld in beeld. Minder geluidseffecten, net als bij de Westies.
+
 ## Ochtendploeg: short
 1. Staat er een short op `stem-klaar`? Teken de oudste. Render, controleer het bestand, zet titel, beschrijving en tags in `verslag.md` en zet de status op `tekenen-klaar`.
 2. Zijn er minder dan 3 shorts met status `script-bezig`, `script-klaar` of `stem-klaar`? Schrijf dan één nieuwe: `onderzoek.md`, `script-short-1.md` en `bron/regels.json`, 20 tot 45 seconden. Status `script-klaar`.
