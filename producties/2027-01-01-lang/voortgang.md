@@ -20,7 +20,7 @@ Onderwerp op verzoek van de eigenaar (1 januari 2027): een Ierse misdaadgroep in
 - [ ] thumbnail en verslag
 
 ## Volgende stap
-Nachtploeg: ontwerp deel 2 (stap 2 in `producties/werkwijze.md`). Zie `bron/ontwerp-gids.md`.
+Vanaf 2 januari, 13:00 (op verzoek van de eigenaar) tekent de pc ook overdag door: eerst ontwerp deel 2, daarna hoofdstuk 3 en verder. De lijst hierboven is steeds bijgewerkt. Nachtploeg: neem het laagste open onderdeel, maar niet als daaraan in de laatste 60 minuten nog is gecommit. Nog twee gidsen in de maak: `bron/ontwerp-gids-personages2.md` en `bron/ontwerp-gids-decors2.md`.
 
 ## Keuzes van de nachtploeg
 - 2 januari: stiltes zo gekozen dat de video ongeveer 19,5 minuten wordt; na elke scène minstens 1,8 s, zodat het ene effect buiten de stem valt.
