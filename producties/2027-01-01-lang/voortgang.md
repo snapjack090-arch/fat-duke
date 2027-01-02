@@ -16,7 +16,11 @@ Onderwerp op verzoek van de eigenaar (1 januari 2027): een Ierse misdaadgroep in
 - [x] hoofdstuk 1 (49 s, gecontroleerd)
 - [x] hoofdstuk 2 (54 s, gecontroleerd)
 - [x] ontwerp deel 2: alles voor hoofdstuk 3-25 (`bron/ontwerp-gids-personages2.md` en `bron/ontwerp-gids-decors2.md`)
-- [ ] hoofdstuk 3-25, hooguit 7 per nacht
+- [x] hoofdstuk 3 (getekend en gecontroleerd op de pc)
+- [x] hoofdstuk 4 (getekend en gecontroleerd op de pc)
+- [x] hoofdstuk 5 (getekend en gecontroleerd op de pc)
+- [x] hoofdstuk 6 (getekend en gecontroleerd op de pc)
+- [ ] hoofdstuk 7-25
 - [ ] thumbnail en verslag
 
 ## Volgende stap
