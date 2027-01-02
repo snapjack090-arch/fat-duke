@@ -24,7 +24,11 @@ Onderwerp op verzoek van de eigenaar (1 januari 2027): een Ierse misdaadgroep in
 - [x] hoofdstuk 8 (getekend en gecontroleerd op de pc)
 - [x] hoofdstuk 9 (getekend en gecontroleerd op de pc)
 - [x] hoofdstuk 10 (getekend en gecontroleerd op de pc)
-- [ ] hoofdstuk 11-25
+- [x] hoofdstuk 11 (getekend en gecontroleerd op de pc)
+- [x] hoofdstuk 12 (getekend en gecontroleerd op de pc)
+- [x] hoofdstuk 13 (getekend en gecontroleerd op de pc)
+- [x] hoofdstuk 14 (getekend en gecontroleerd op de pc)
+- [ ] hoofdstuk 15-25
 - [ ] thumbnail en verslag
 
 ## Volgende stap
