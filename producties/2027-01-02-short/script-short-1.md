@@ -36,7 +36,23 @@ Een clown met bokshandschoenen tegenover een brandweerman met helm, neus aan neu
 | 6 | 8, 9 | D | Politieman kijkt rustig op zijn horloge. Kalender naar 1859, stempel "DISMISSED" | Harde inzoom | Stempelklap, na de zin |
 | 7 | 10 | A | Verkoolde tentpaal, clown in close-up met een pleister. Op "win" knijpt de neus een keer | Langzaam inzoomen | Eén toet, na de zin |
 
+## Gesproken tekst (nagekeken en ingesproken op 2 januari 2027)
+Gebruik deze tekst voor de ondertiteling. De jaartallen mogen als cijfers in beeld (1855, 1859).
+
+1. Toronto, eighteen fifty-five. The circus is in town.
+2. After a show, some of its clowns visit a brothel.
+3. So do some local firemen.
+4. A fight breaks out. The clowns do well.
+5. That was the mistake.
+6. The next day, an angry crowd marches on the circus.
+7. Wagons go over. The big top goes up in flames.
+8. And the police? Remarkably slow.
+9. In eighteen fifty-nine, the entire force was fired.
+10. Never start a fight with a clown. You might win.
+
 ## Aanwijzingen voor de animator
+- Scène 6: de kalender springt naar 1859. Zet nergens "4 years later": het was ruim drieënhalf jaar.
+- De lengtes van de stemregels staan in `bron/stem/kort/duren.json`. Samen 21 seconden zonder pauzes.
 - Minder geluidseffecten (wens van de eigenaar): alleen wat in de kolom Geluid staat, nooit onder de stem. Muziek zacht.
 - Bordeel alleen als gevel en silhouet, niets seksueels. Geweld niet expliciet.
 - Korte pauze vóór regel 5.

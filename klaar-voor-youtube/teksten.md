@@ -1,6 +1,6 @@
-# Teksten voor YouTube, 31 december 2026
+# Teksten voor YouTube
 
-Kopieer per video de titel, beschrijving en tags. Nummer 1 en 2 zijn staand en korter dan een minuut, dus YouTube maakt er vanzelf Shorts van. Nummer 3 is de lange video.
+Kopieer per video de titel, beschrijving en tags. Nummer 1, 2 en 4 zijn staand en korter dan een minuut, dus YouTube maakt er vanzelf Shorts van. Nummer 3 is de lange video.
 
 ---
 
@@ -96,3 +96,23 @@ Scientific American, August 28, 1869
 **Tags**
 
 railroad history, Albany and Susquehanna Railroad, Jim Fisk, Jay Gould, Erie Railway, Joseph Ramsey, Gilded Age, 1869, New York history, Binghamton, Belden Tunnel, J. P. Morgan, robber barons, animated history, forgotten history
+
+---
+
+## 4. short-schapenpaniek-1888.mp4 (34 seconden)
+
+**Titel**
+
+The Night Every Sheep Ran Away #shorts
+
+**Beschrijving**
+
+In November 1888, tens of thousands of sheep in and around Oxfordshire broke out of their pens on the same evening. By morning they were miles away, panting under hedges. Pranksters were ruled out. One suspect remains: the dark. Nobody has ever proven it.
+
+The characters are fictional and the map is simplified.
+
+#history #sheep #shorts
+
+**Tags**
+
+great sheep panic, sheep panic 1888, Oxfordshire history, weird history, strange history, unsolved mystery, Victorian England, sheep, animal behaviour, animated history, The Fat Duke

@@ -2,7 +2,7 @@
 
 Datum: 2027-01-02. Voor één Engelstalige short.
 
-**Nog niet nagekeken.** Alles hieronder komt uit samenvattingen van zoekresultaten. Geen enkele pagina kon in de cloud geopend worden (netwerkblokkade). De pc-ploeg moet elk feit controleren vóór de stemopname.
+**Nagekeken door de pc-ploeg op 2 januari 2027**, zie de uitslag onderaan. Het onderzoek zelf is gemaakt met samenvattingen van zoekresultaten.
 
 ## Waarom kijkers klikken
 Clowns vechten met brandweermannen in een bordeel, winnen, en de volgende dag gaat het circus in vlammen op.
@@ -18,8 +18,20 @@ Clowns vechten met brandweermannen in een bordeel, winnen, en de volgende dag ga
 | 6 | In 1859 ontsloeg de nieuwe politiecommissie Sherwood en het hele korps. Het oproer was één van meerdere aanleidingen | 9 | [Wikipedia over Sherwood](https://en.wikipedia.org/wiki/Samuel_Sherwood_(high_constable)), [Toronto Police History](https://torontopolicehistory.org/cph5.htm) |
 
 ## Niet gebruiken
-- Dat een clown de hoed van een brandweerman afsloeg: niet gevonden.
-- "17 aangeklaagd, 1 veroordeeld": maar één bron gezien.
+- Wie wiens hoed afsloeg: de bronnen spreken elkaar tegen (zie de uitslag).
+- "17 aangeklaagd, 1 veroordeeld": staat alleen op Wikipedia.
 - Wie de militie riep: bronnen spreken elkaar tegen.
 - Dat het oproer alleen het ontslag van het korps veroorzaakte.
 - De Orange Order als oorzaak: maar zwak onderbouwd.
+
+## Uitslag feitencontrole (pc-ploeg, 2 januari 2027)
+Gelezen: beide Wikipedia-pagina's, Heritage Toronto, Spacing, Toronto Police History en Grunge. **BlogTO ging niet open** en is dus niet gebruikt. Kranten of stukken uit 1855 zelf zijn niet gelezen. De pagina's leunen deels op elkaar, dus dat ze het eens zijn is geen dubbel bewijs.
+
+| Nr. | Uitslag |
+|---|---|
+| 1 | Klopt: oproer op vrijdag 13 juli 1855, Fair Green, circus van S. B. Howes (Wikipedia, Spacing). |
+| 2 | Klopt: clowns in een bordeel aan King Street waar brandweermannen van Hook and Ladder kwamen. "After a show" komt van Spacing. De hoek verschilt per bron (Jarvis of John), dus noem die niet. |
+| 3 | Klopt: de clowns wonnen (Wikipedia, Heritage Toronto, Spacing). Wie begon is onduidelijk: Wikipedia zegt een brandweerman, Spacing zegt dat niemand het eens is. |
+| 4 | Klopt: wagens omgegooid, grote tent neergehaald en in brand gestoken (Wikipedia, Spacing). Grunge noemt alleen brandende wagens. |
+| 5 | Klopt: Sherwood wachtte met het sturen van politie (Wikipedia, Spacing). |
+| 6 | Klopt: het hele korps ontslagen, februari 1859 (Wikipedia, Toronto Police History). Ongeveer de helft werd later weer aangenomen. Het oproer was niet de enige reden. Regel 9 zegt nu "In eighteen fifty-nine" in plaats van "Four years later". |

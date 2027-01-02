@@ -1,4 +1,4 @@
-STATUS: tekenen-klaar
+STATUS: klaargezet
 
 # Short: de schapenpaniek van Oxfordshire (1888)
 
@@ -10,7 +10,7 @@ STATUS: tekenen-klaar
 - `short-1.mp4` en `verslag.md` (ochtendploeg, 2 januari 2027, getekend door de animator)
 
 ## Volgende stap
-Pc-ploeg: `short-1.mp4` klaarzetten; titel, beschrijving en tags staan in `verslag.md`.
+Eigenaar: bekijken en beluisteren. De video staat op de pc als `klaar-voor-youtube/short-schapenpaniek-1888.mp4`, de teksten staan in `teksten.md` (pc-ploeg, 2 januari 2027).
 
 ## Keuzes
 - Minder geluidseffecten, op verzoek van de eigenaar. Zie de aanwijzingen onderaan het script.
