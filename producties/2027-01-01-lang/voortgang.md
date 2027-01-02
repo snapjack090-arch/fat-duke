@@ -15,12 +15,12 @@ Onderwerp op verzoek van de eigenaar (1 januari 2027): een Ierse misdaadgroep in
 - [x] ontwerp voor hoofdstuk 1 en 2 met `bron/ontwerp-gids.md`
 - [x] hoofdstuk 1 (49 s, gecontroleerd)
 - [x] hoofdstuk 2 (54 s, gecontroleerd)
-- [ ] ontwerp deel 2: alles voor hoofdstuk 3-25
+- [x] ontwerp deel 2: alles voor hoofdstuk 3-25 (`bron/ontwerp-gids-personages2.md` en `bron/ontwerp-gids-decors2.md`)
 - [ ] hoofdstuk 3-25, hooguit 7 per nacht
 - [ ] thumbnail en verslag
 
 ## Volgende stap
-Vanaf 2 januari, 13:00 (op verzoek van de eigenaar) tekent de pc ook overdag door: eerst ontwerp deel 2, daarna hoofdstuk 3 en verder. De lijst hierboven is steeds bijgewerkt. Nachtploeg: neem het laagste open onderdeel, maar niet als daaraan in de laatste 60 minuten nog is gecommit. Nog twee gidsen in de maak: `bron/ontwerp-gids-personages2.md` en `bron/ontwerp-gids-decors2.md`.
+Vanaf 2 januari, 13:00 (op verzoek van de eigenaar) tekent de pc ook overdag door: eerst ontwerp deel 2, daarna hoofdstuk 3 en verder. De lijst hierboven is steeds bijgewerkt. Nachtploeg: neem het laagste open onderdeel, maar niet als daaraan in de laatste 60 minuten nog is gecommit. Hoofdstuk 3 tot en met 6 zijn op 2 januari om 13:45 begonnen.
 
 ## Keuzes van de nachtploeg
 - 2 januari: stiltes zo gekozen dat de video ongeveer 19,5 minuten wordt; na elke scène minstens 1,8 s, zodat het ene effect buiten de stem valt.
