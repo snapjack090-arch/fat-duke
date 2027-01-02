@@ -1,0 +1,3214 @@
+{
+ "totaal": 1170.042,
+ "hoofdstukken": [
+  {
+   "hoofdstuk": 1,
+   "titel": "THE WRONG MAN",
+   "eersteRegel": 1,
+   "DUUR": 49.083333333333336,
+   "globaleStart": 0.0,
+   "STEM": [
+    1.4,
+    5.753,
+    8.508,
+    11.223,
+    15.285,
+    17.809,
+    21.562,
+    26.753,
+    29.229,
+    33.195,
+    37.34,
+    40.974,
+    43.553
+   ],
+   "regels": [
+    {
+     "nr": 1,
+     "scene": 1,
+     "start": 1.4,
+     "duur": 3.803,
+     "eind": 5.203,
+     "tekst": "A man in New York is putting on a wig, because he's about to commit a murder."
+    },
+    {
+     "nr": 2,
+     "scene": 1,
+     "start": 5.753,
+     "duur": 2.205,
+     "eind": 7.958,
+     "tekst": "He also has a hat and a pair of sunglasses."
+    },
+    {
+     "nr": 3,
+     "scene": 1,
+     "start": 8.508,
+     "duur": 2.165,
+     "eind": 10.673,
+     "tekst": "It's April twenty-fifth, nineteen eighty-five."
+    },
+    {
+     "nr": 4,
+     "scene": 1,
+     "start": 11.223,
+     "duur": 3.512,
+     "eind": 14.735,
+     "tekst": "There's a birthmark on his face, so he covers it with theatrical makeup."
+    },
+    {
+     "nr": 5,
+     "scene": 1,
+     "start": 15.285,
+     "duur": 1.324,
+     "eind": 16.609,
+     "tekst": "Then he pencils in a mustache."
+    },
+    {
+     "nr": 6,
+     "scene": 2,
+     "start": 17.809,
+     "duur": 3.203,
+     "eind": 21.012,
+     "tekst": "Around noon, he steps out of a car on the West Side of Manhattan."
+    },
+    {
+     "nr": 7,
+     "scene": 2,
+     "start": 21.562,
+     "duur": 1.591,
+     "eind": 23.153,
+     "tekst": "He shoots a man named Michael Holly."
+    },
+    {
+     "nr": 8,
+     "scene": 3,
+     "start": 26.753,
+     "duur": 1.926,
+     "eind": 28.679,
+     "tekst": "The next day, police arrest somebody else."
+    },
+    {
+     "nr": 9,
+     "scene": 3,
+     "start": 29.229,
+     "duur": 2.766,
+     "eind": 31.995,
+     "tekst": "Two eyewitnesses say it was him, and a jury agrees."
+    },
+    {
+     "nr": 10,
+     "scene": 3,
+     "start": 33.195,
+     "duur": 3.595,
+     "eind": 36.79,
+     "tekst": "His name is Mickey Featherstone, and he's second in command of a gang."
+    },
+    {
+     "nr": 11,
+     "scene": 3,
+     "start": 37.34,
+     "duur": 3.084,
+     "eind": 40.424,
+     "tekst": "He has done terrible things, and later he'll admit to some of them."
+    },
+    {
+     "nr": 12,
+     "scene": 3,
+     "start": 40.974,
+     "duur": 0.979,
+     "eind": 41.953,
+     "tekst": "But he didn't do this."
+    },
+    {
+     "nr": 13,
+     "scene": 3,
+     "start": 43.553,
+     "duur": 2.523,
+     "eind": 46.076,
+     "tekst": "So who let him take the blame, and what did it cost them?"
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 2,
+   "titel": "THE KITCHEN",
+   "eersteRegel": 14,
+   "DUUR": 53.791666666666664,
+   "globaleStart": 49.083,
+   "STEM": [
+    1.4,
+    4.845,
+    10.382,
+    12.063,
+    18.158,
+    25.494,
+    29.586,
+    34.045,
+    37.884,
+    41.221,
+    45.31,
+    49.305
+   ],
+   "regels": [
+    {
+     "nr": 14,
+     "scene": 4,
+     "start": 1.4,
+     "duur": 2.895,
+     "eind": 4.295,
+     "tekst": "To answer that, we need about twenty-five blocks of Manhattan."
+    },
+    {
+     "nr": 15,
+     "scene": 4,
+     "start": 4.845,
+     "duur": 4.987,
+     "eind": 9.832,
+     "tekst": "Roughly Thirty-fourth Street up to Fifty-ninth, and Eighth Avenue over to the Hudson River."
+    },
+    {
+     "nr": 16,
+     "scene": 4,
+     "start": 10.382,
+     "duur": 1.131,
+     "eind": 11.513,
+     "tekst": "It's called Hell's Kitchen."
+    },
+    {
+     "nr": 17,
+     "scene": 4,
+     "start": 12.063,
+     "duur": 4.495,
+     "eind": 16.558,
+     "tekst": "There are several stories about how it got that name, and none of them involve good food."
+    },
+    {
+     "nr": 18,
+     "scene": 4,
+     "start": 18.158,
+     "duur": 4.936,
+     "eind": 23.094,
+     "tekst": "In nineteen fifty-nine, people started calling it Clinton instead, to improve its image."
+    },
+    {
+     "nr": 19,
+     "scene": 5,
+     "start": 25.494,
+     "duur": 1.492,
+     "eind": 26.986,
+     "tekst": "It needed a bit more than a new name."
+    },
+    {
+     "nr": 20,
+     "scene": 5,
+     "start": 29.586,
+     "duur": 3.909,
+     "eind": 33.495,
+     "tekst": "For generations, this was where poor and working-class Irish families lived."
+    },
+    {
+     "nr": 21,
+     "scene": 5,
+     "start": 34.045,
+     "duur": 3.289,
+     "eind": 37.334,
+     "tekst": "Their jobs were on the piers, in the trucks and behind the theaters."
+    },
+    {
+     "nr": 22,
+     "scene": 5,
+     "start": 37.884,
+     "duur": 2.337,
+     "eind": 40.221,
+     "tekst": "And where there were jobs, there was somebody taking a cut."
+    },
+    {
+     "nr": 23,
+     "scene": 5,
+     "start": 41.221,
+     "duur": 3.539,
+     "eind": 44.76,
+     "tekst": "By the nineteen sixties, that somebody was named Mickey Spillane."
+    },
+    {
+     "nr": 24,
+     "scene": 5,
+     "start": 45.31,
+     "duur": 3.445,
+     "eind": 48.755,
+     "tekst": "He was not the crime writer, who was also named Mickey Spillane."
+    },
+    {
+     "nr": 25,
+     "scene": 5,
+     "start": 49.305,
+     "duur": 1.89,
+     "eind": 51.195,
+     "tekst": "That must have been confusing for the mailman."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 3,
+   "titel": "THE GENTLEMAN",
+   "eersteRegel": 26,
+   "DUUR": 35.583333333333336,
+   "globaleStart": 102.875,
+   "STEM": [
+    1.4,
+    4.364,
+    7.292,
+    12.524,
+    14.652,
+    18.686,
+    24.365,
+    26.092,
+    28.824,
+    32.636
+   ],
+   "regels": [
+    {
+     "nr": 26,
+     "scene": 6,
+     "start": 1.4,
+     "duur": 2.42,
+     "eind": 3.82,
+     "tekst": "Spillane's nickname was the Gentleman Gangster."
+    },
+    {
+     "nr": 27,
+     "scene": 6,
+     "start": 4.364,
+     "duur": 2.383,
+     "eind": 6.747,
+     "tekst": "He ran gambling and lent money at brutal rates."
+    },
+    {
+     "nr": 28,
+     "scene": 6,
+     "start": 7.292,
+     "duur": 4.688,
+     "eind": 11.98,
+     "tekst": "He had also married the daughter of a local political leader, so he was well connected."
+    },
+    {
+     "nr": 29,
+     "scene": 6,
+     "start": 12.524,
+     "duur": 1.583,
+     "eind": 14.107,
+     "tekst": "And he kidnapped people for ransom."
+    },
+    {
+     "nr": 30,
+     "scene": 6,
+     "start": 14.652,
+     "duur": 2.252,
+     "eind": 16.904,
+     "tekst": "So gentleman is doing some heavy lifting there."
+    },
+    {
+     "nr": 31,
+     "scene": 7,
+     "start": 18.686,
+     "duur": 5.135,
+     "eind": 23.821,
+     "tekst": "One of the people he grabbed, according to several accounts, was an accountant named John Coonan."
+    },
+    {
+     "nr": 32,
+     "scene": 7,
+     "start": 24.365,
+     "duur": 1.182,
+     "eind": 25.547,
+     "tekst": "He was beaten and sent home."
+    },
+    {
+     "nr": 33,
+     "scene": 7,
+     "start": 26.092,
+     "duur": 2.188,
+     "eind": 28.28,
+     "tekst": "John Coonan had a teenage son called Jimmy."
+    },
+    {
+     "nr": 34,
+     "scene": 7,
+     "start": 28.824,
+     "duur": 3.267,
+     "eind": 32.091,
+     "tekst": "Jimmy was short, stocky and a boxer, and he wanted revenge."
+    },
+    {
+     "nr": 35,
+     "scene": 7,
+     "start": 32.636,
+     "duur": 1.16,
+     "eind": 33.796,
+     "tekst": "What he lacked was patience."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 4,
+   "titel": "THE ROOFTOP",
+   "eersteRegel": 36,
+   "DUUR": 41.291666666666664,
+   "globaleStart": 138.458,
+   "STEM": [
+    1.4,
+    6.812,
+    9.655,
+    12.366,
+    13.715,
+    17.583,
+    19.976,
+    23.146,
+    27.673,
+    30.877,
+    34.451,
+    38.452
+   ],
+   "regels": [
+    {
+     "nr": 36,
+     "scene": 8,
+     "start": 1.4,
+     "duur": 4.868,
+     "eind": 6.268,
+     "tekst": "In nineteen sixty-six, as the story goes, he climbed onto a roof with a machine gun."
+    },
+    {
+     "nr": 37,
+     "scene": 8,
+     "start": 6.812,
+     "duur": 2.298,
+     "eind": 9.11,
+     "tekst": "Down in the street were Spillane and some of his men."
+    },
+    {
+     "nr": 38,
+     "scene": 8,
+     "start": 9.655,
+     "duur": 0.929,
+     "eind": 10.584,
+     "tekst": "Coonan opened fire."
+    },
+    {
+     "nr": 39,
+     "scene": 9,
+     "start": 12.366,
+     "duur": 0.805,
+     "eind": 13.171,
+     "tekst": "He hit nobody."
+    },
+    {
+     "nr": 40,
+     "scene": 9,
+     "start": 13.715,
+     "duur": 3.323,
+     "eind": 17.038,
+     "tekst": "It's hard to hold a street with a machine gun and a score of zero."
+    },
+    {
+     "nr": 41,
+     "scene": 9,
+     "start": 17.583,
+     "duur": 1.849,
+     "eind": 19.432,
+     "tekst": "But people started to gather around him."
+    },
+    {
+     "nr": 42,
+     "scene": 9,
+     "start": 19.976,
+     "duur": 2.625,
+     "eind": 22.601,
+     "tekst": "The federal courts later dated the gang to these years."
+    },
+    {
+     "nr": 43,
+     "scene": 9,
+     "start": 23.146,
+     "duur": 3.983,
+     "eind": 27.129,
+     "tekst": "They had several names, including Coonan's Crew and the Westside Irish Mob."
+    },
+    {
+     "nr": 44,
+     "scene": 9,
+     "start": 27.673,
+     "duur": 1.422,
+     "eind": 29.095,
+     "tekst": "The one that stuck was the Westies."
+    },
+    {
+     "nr": 45,
+     "scene": 10,
+     "start": 30.877,
+     "duur": 3.029,
+     "eind": 33.906,
+     "tekst": "Coonan spent part of the next years in prison for another killing."
+    },
+    {
+     "nr": 46,
+     "scene": 10,
+     "start": 34.451,
+     "duur": 3.457,
+     "eind": 37.908,
+     "tekst": "When he came out in the early seventies, he still wanted the neighborhood."
+    },
+    {
+     "nr": 47,
+     "scene": 10,
+     "start": 38.452,
+     "duur": 1.036,
+     "eind": 39.488,
+     "tekst": "This time he brought help."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 5,
+   "titel": "THE STOCK CLERK",
+   "eersteRegel": 48,
+   "DUUR": 53.583333333333336,
+   "globaleStart": 179.75,
+   "STEM": [
+    1.4,
+    6.09,
+    9.535,
+    12.71,
+    15.668,
+    21.899,
+    26.163,
+    29.844,
+    32.878,
+    37.342,
+    41.478,
+    43.987,
+    48.894
+   ],
+   "regels": [
+    {
+     "nr": 48,
+     "scene": 11,
+     "start": 1.4,
+     "duur": 4.146,
+     "eind": 5.546,
+     "tekst": "Mickey Featherstone was the youngest of nine children, from West Forty-third Street."
+    },
+    {
+     "nr": 49,
+     "scene": 11,
+     "start": 6.09,
+     "duur": 2.9,
+     "eind": 8.99,
+     "tekst": "At seventeen, he lied about his age to join the army."
+    },
+    {
+     "nr": 50,
+     "scene": 11,
+     "start": 9.535,
+     "duur": 1.393,
+     "eind": 10.928,
+     "tekst": "He hoped to become a Green Beret."
+    },
+    {
+     "nr": 51,
+     "scene": 12,
+     "start": 12.71,
+     "duur": 2.414,
+     "eind": 15.124,
+     "tekst": "The army sent him to Vietnam as a stock clerk."
+    },
+    {
+     "nr": 52,
+     "scene": 12,
+     "start": 15.668,
+     "duur": 5.686,
+     "eind": 21.354,
+     "tekst": "He came home in nineteen sixty-seven with a medical discharge, after reporting hallucinations."
+    },
+    {
+     "nr": 53,
+     "scene": 12,
+     "start": 21.899,
+     "duur": 2.482,
+     "eind": 24.381,
+     "tekst": "Then came years in and out of mental hospitals."
+    },
+    {
+     "nr": 54,
+     "scene": 13,
+     "start": 26.163,
+     "duur": 3.137,
+     "eind": 29.3,
+     "tekst": "In nineteen seventy-one, he shot a man dead outside a bar."
+    },
+    {
+     "nr": 55,
+     "scene": 13,
+     "start": 29.844,
+     "duur": 2.489,
+     "eind": 32.333,
+     "tekst": "He was found not guilty by reason of insanity."
+    },
+    {
+     "nr": 56,
+     "scene": 13,
+     "start": 32.878,
+     "duur": 3.92,
+     "eind": 36.798,
+     "tekst": "Plenty of people are ill and never hurt anyone, so that doesn't explain him."
+    },
+    {
+     "nr": 57,
+     "scene": 13,
+     "start": 37.342,
+     "duur": 2.354,
+     "eind": 39.696,
+     "tekst": "But from then on, his name made people nervous."
+    },
+    {
+     "nr": 58,
+     "scene": 14,
+     "start": 41.478,
+     "duur": 1.964,
+     "eind": 43.442,
+     "tekst": "In nineteen seventy-five he was released."
+    },
+    {
+     "nr": 59,
+     "scene": 14,
+     "start": 43.987,
+     "duur": 4.363,
+     "eind": 48.35,
+     "tekst": "Jimmy Coonan saw a man nobody wanted to argue with, and made him his number two."
+    },
+    {
+     "nr": 60,
+     "scene": 14,
+     "start": 48.894,
+     "duur": 2.871,
+     "eind": 51.765,
+     "tekst": "Keep an eye on that tattoo on his arm, because it comes back."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 6,
+   "titel": "MAY",
+   "eersteRegel": 61,
+   "DUUR": 47.083333333333336,
+   "globaleStart": 233.333,
+   "STEM": [
+    1.4,
+    5.689,
+    8.331,
+    12.289,
+    15.68,
+    20.531,
+    22.25,
+    25.662,
+    30.04,
+    33.077,
+    34.393,
+    39.394,
+    41.958
+   ],
+   "regels": [
+    {
+     "nr": 61,
+     "scene": 15,
+     "start": 1.4,
+     "duur": 3.745,
+     "eind": 5.145,
+     "tekst": "In May nineteen seventy-seven, two things changed in Hell's Kitchen."
+    },
+    {
+     "nr": 62,
+     "scene": 15,
+     "start": 5.689,
+     "duur": 2.097,
+     "eind": 7.786,
+     "tekst": "First, there was a moneylender named Ruby Stein."
+    },
+    {
+     "nr": 63,
+     "scene": 15,
+     "start": 8.331,
+     "duur": 3.414,
+     "eind": 11.745,
+     "tekst": "He financed loan sharks, and Coonan owed him a substantial amount."
+    },
+    {
+     "nr": 64,
+     "scene": 15,
+     "start": 12.289,
+     "duur": 2.846,
+     "eind": 15.135,
+     "tekst": "According to the court record, Coonan and his men murdered him."
+    },
+    {
+     "nr": 65,
+     "scene": 15,
+     "start": 15.68,
+     "duur": 3.069,
+     "eind": 18.749,
+     "tekst": "The details are awful, and I'm going to leave them in the record."
+    },
+    {
+     "nr": 66,
+     "scene": 16,
+     "start": 20.531,
+     "duur": 1.175,
+     "eind": 21.706,
+     "tekst": "Second, there was Spillane."
+    },
+    {
+     "nr": 67,
+     "scene": 16,
+     "start": 22.25,
+     "duur": 2.867,
+     "eind": 25.117,
+     "tekst": "He had moved his family out to Queens, because of the threats."
+    },
+    {
+     "nr": 68,
+     "scene": 16,
+     "start": 25.662,
+     "duur": 2.596,
+     "eind": 28.258,
+     "tekst": "On May thirteenth, he was shot dead outside his home."
+    },
+    {
+     "nr": 69,
+     "scene": 17,
+     "start": 30.04,
+     "duur": 2.493,
+     "eind": 32.533,
+     "tekst": "Mickey Featherstone was put on trial for that one."
+    },
+    {
+     "nr": 70,
+     "scene": 17,
+     "start": 33.077,
+     "duur": 0.771,
+     "eind": 33.848,
+     "tekst": "He was acquitted."
+    },
+    {
+     "nr": 71,
+     "scene": 17,
+     "start": 34.393,
+     "duur": 4.457,
+     "eind": 38.85,
+     "tekst": "Later accounts say the gunman was Roy DeMeo, from the Gambino crime family."
+    },
+    {
+     "nr": 72,
+     "scene": 17,
+     "start": 39.394,
+     "duur": 2.019,
+     "eind": 41.413,
+     "tekst": "They say he did it as a favor to Coonan."
+    },
+    {
+     "nr": 73,
+     "scene": 17,
+     "start": 41.958,
+     "duur": 3.333,
+     "eind": 45.291,
+     "tekst": "That isn't proven, but the next meeting makes it look less surprising."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 7,
+   "titel": "TEN PERCENT",
+   "eersteRegel": 74,
+   "DUUR": 49.333333333333336,
+   "globaleStart": 280.417,
+   "STEM": [
+    1.4,
+    6.235,
+    11.725,
+    14.545,
+    17.966,
+    22.191,
+    25.871,
+    27.391,
+    33.215,
+    34.648,
+    38.926,
+    40.924,
+    42.392,
+    46.051
+   ],
+   "regels": [
+    {
+     "nr": 74,
+     "scene": 18,
+     "start": 1.4,
+     "duur": 4.291,
+     "eind": 5.691,
+     "tekst": "In February nineteen seventy-eight, Coonan sat down with Paul Castellano."
+    },
+    {
+     "nr": 75,
+     "scene": 18,
+     "start": 6.235,
+     "duur": 4.945,
+     "eind": 11.18,
+     "tekst": "Castellano ran the Gambino family, one of the five Mafia families in New York."
+    },
+    {
+     "nr": 76,
+     "scene": 18,
+     "start": 11.725,
+     "duur": 2.276,
+     "eind": 14.001,
+     "tekst": "It was a serious meeting about a serious contract."
+    },
+    {
+     "nr": 77,
+     "scene": 18,
+     "start": 14.545,
+     "duur": 2.876,
+     "eind": 17.421,
+     "tekst": "The Gambinos would put up money for the Westies to lend out."
+    },
+    {
+     "nr": 78,
+     "scene": 18,
+     "start": 17.966,
+     "duur": 3.681,
+     "eind": 21.647,
+     "tekst": "The Westies could also use the Gambino name, which was good for business."
+    },
+    {
+     "nr": 79,
+     "scene": 18,
+     "start": 22.191,
+     "duur": 1.898,
+     "eind": 24.089,
+     "tekst": "In return, they'd hand over ten percent."
+    },
+    {
+     "nr": 80,
+     "scene": 19,
+     "start": 25.871,
+     "duur": 0.975,
+     "eind": 26.846,
+     "tekst": "And there was one more rule."
+    },
+    {
+     "nr": 81,
+     "scene": 19,
+     "start": 27.391,
+     "duur": 5.28,
+     "eind": 32.671,
+     "tekst": "According to Featherstone, if anybody was going to be killed, the Gambinos had to clear it first."
+    },
+    {
+     "nr": 82,
+     "scene": 19,
+     "start": 33.215,
+     "duur": 0.888,
+     "eind": 34.103,
+     "tekst": "So that was the deal."
+    },
+    {
+     "nr": 83,
+     "scene": 19,
+     "start": 34.648,
+     "duur": 3.734,
+     "eind": 38.382,
+     "tekst": "A name, a loan, a percentage and somebody who approves your decisions."
+    },
+    {
+     "nr": 84,
+     "scene": 19,
+     "start": 38.926,
+     "duur": 1.453,
+     "eind": 40.379,
+     "tekst": "They had invented the franchise."
+    },
+    {
+     "nr": 85,
+     "scene": 19,
+     "start": 40.924,
+     "duur": 0.924,
+     "eind": 41.848,
+     "tekst": "Coonan was delighted."
+    },
+    {
+     "nr": 86,
+     "scene": 19,
+     "start": 42.392,
+     "duur": 3.114,
+     "eind": 45.506,
+     "tekst": "Featherstone hated it, because he thought they'd sold the neighborhood."
+    },
+    {
+     "nr": 87,
+     "scene": 19,
+     "start": 46.051,
+     "duur": 1.489,
+     "eind": 47.54,
+     "tekst": "That was the first crack between them."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 8,
+   "titel": "THE WAITING LIST",
+   "eersteRegel": 88,
+   "DUUR": 48.125,
+   "globaleStart": 329.75,
+   "STEM": [
+    1.4,
+    3.056,
+    7.483,
+    12.257,
+    17.745,
+    20.932,
+    26.01,
+    27.629,
+    33.486,
+    36.738,
+    40.196,
+    42.144
+   ],
+   "regels": [
+    {
+     "nr": 88,
+     "scene": 20,
+     "start": 1.4,
+     "duur": 1.112,
+     "eind": 2.512,
+     "tekst": "The money came from loans."
+    },
+    {
+     "nr": 89,
+     "scene": 20,
+     "start": 3.056,
+     "duur": 3.882,
+     "eind": 6.938,
+     "tekst": "Coonan lent to his men, and they lent to the neighborhood, at a much higher price."
+    },
+    {
+     "nr": 90,
+     "scene": 20,
+     "start": 7.483,
+     "duur": 2.992,
+     "eind": 10.475,
+     "tekst": "A young member named Kevin Kelly started out as a collector."
+    },
+    {
+     "nr": 91,
+     "scene": 21,
+     "start": 12.257,
+     "duur": 4.944,
+     "eind": 17.201,
+     "tekst": "He and another member, Kenneth Shannon, once had a customer who was behind on his payments."
+    },
+    {
+     "nr": 92,
+     "scene": 21,
+     "start": 17.745,
+     "duur": 2.642,
+     "eind": 20.387,
+     "tekst": "They stripped him, beat him and left him tied to a tree."
+    },
+    {
+     "nr": 93,
+     "scene": 21,
+     "start": 20.932,
+     "duur": 3.296,
+     "eind": 24.228,
+     "tekst": "That's in the official court opinion, in one very calm sentence."
+    },
+    {
+     "nr": 94,
+     "scene": 22,
+     "start": 26.01,
+     "duur": 1.075,
+     "eind": 27.085,
+     "tekst": "Then there were the unions."
+    },
+    {
+     "nr": 95,
+     "scene": 22,
+     "start": 27.629,
+     "duur": 5.312,
+     "eind": 32.941,
+     "tekst": "One local of the Teamsters moved equipment for film and television, and those were good jobs."
+    },
+    {
+     "nr": 96,
+     "scene": 22,
+     "start": 33.486,
+     "duur": 2.708,
+     "eind": 36.194,
+     "tekst": "Normally it took ten to fifteen years to get a membership."
+    },
+    {
+     "nr": 97,
+     "scene": 22,
+     "start": 36.738,
+     "duur": 2.913,
+     "eind": 39.651,
+     "tekst": "One day the union president told Coonan the list was full."
+    },
+    {
+     "nr": 98,
+     "scene": 22,
+     "start": 40.196,
+     "duur": 1.404,
+     "eind": 41.6,
+     "tekst": "Coonan had an idea about that."
+    },
+    {
+     "nr": 99,
+     "scene": 22,
+     "start": 42.144,
+     "duur": 4.184,
+     "eind": 46.328,
+     "tekst": "He and his enforcer threatened to kill one member a week until there was room."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 9,
+   "titel": "THE MUSEUM",
+   "eersteRegel": 100,
+   "DUUR": 48.291666666666664,
+   "globaleStart": 377.875,
+   "STEM": [
+    1.4,
+    3.239,
+    7.752,
+    12.267,
+    16.443,
+    20.888,
+    25.328,
+    29.365,
+    31.934,
+    36.65,
+    38.215,
+    42.006
+   ],
+   "regels": [
+    {
+     "nr": 100,
+     "scene": 23,
+     "start": 1.4,
+     "duur": 1.295,
+     "eind": 2.695,
+     "tekst": "They even got into a museum."
+    },
+    {
+     "nr": 101,
+     "scene": 23,
+     "start": 3.239,
+     "duur": 3.968,
+     "eind": 7.207,
+     "tekst": "In August nineteen eighty-two, the Intrepid opened at Pier Eighty-six."
+    },
+    {
+     "nr": 102,
+     "scene": 23,
+     "start": 7.752,
+     "duur": 3.971,
+     "eind": 11.723,
+     "tekst": "It's an aircraft carrier from the Second World War, and you can visit it today."
+    },
+    {
+     "nr": 103,
+     "scene": 23,
+     "start": 12.267,
+     "duur": 3.631,
+     "eind": 15.898,
+     "tekst": "You'd think it would be difficult to rob almost nine hundred feet of warship."
+    },
+    {
+     "nr": 104,
+     "scene": 23,
+     "start": 16.443,
+     "duur": 2.663,
+     "eind": 19.106,
+     "tekst": "You don't need to, if you know the people at the ticket desk."
+    },
+    {
+     "nr": 105,
+     "scene": 24,
+     "start": 20.888,
+     "duur": 3.896,
+     "eind": 24.784,
+     "tekst": "According to the Mob Museum, used tickets were saved and then sold again."
+    },
+    {
+     "nr": 106,
+     "scene": 24,
+     "start": 25.328,
+     "duur": 3.492,
+     "eind": 28.82,
+     "tekst": "It says the person running that was Mickey's wife, Sissy Featherstone."
+    },
+    {
+     "nr": 107,
+     "scene": 24,
+     "start": 29.365,
+     "duur": 0.787,
+     "eind": 30.152,
+     "tekst": "Remember Sissy."
+    },
+    {
+     "nr": 108,
+     "scene": 25,
+     "start": 31.934,
+     "duur": 4.172,
+     "eind": 36.106,
+     "tekst": "One man had a job there that paid two hundred and twenty-seven dollars a week."
+    },
+    {
+     "nr": 109,
+     "scene": 25,
+     "start": 36.65,
+     "duur": 1.02,
+     "eind": 37.67,
+     "tekst": "He didn't have to come in."
+    },
+    {
+     "nr": 110,
+     "scene": 25,
+     "start": 38.215,
+     "duur": 3.247,
+     "eind": 41.462,
+     "tekst": "It was a thank-you present, for lying under oath in a murder case."
+    },
+    {
+     "nr": 111,
+     "scene": 25,
+     "start": 42.006,
+     "duur": 4.469,
+     "eind": 46.475,
+     "tekst": "The museum's director put the losses at a hundred thousand dollars a year, or more."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 10,
+   "titel": "THE TATTOO",
+   "eersteRegel": 112,
+   "DUUR": 48.958333333333336,
+   "globaleStart": 426.167,
+   "STEM": [
+    1.4,
+    5.707,
+    9.087,
+    13.097,
+    14.61,
+    17.49,
+    19.352,
+    25.063,
+    27.65,
+    29.525,
+    32.437,
+    34.892,
+    37.807,
+    40.514,
+    43.778
+   ],
+   "regels": [
+    {
+     "nr": 112,
+     "scene": 26,
+     "start": 1.4,
+     "duur": 3.763,
+     "eind": 5.163,
+     "tekst": "Speaking of murder cases, there was another one in nineteen seventy-nine."
+    },
+    {
+     "nr": 113,
+     "scene": 26,
+     "start": 5.707,
+     "duur": 2.835,
+     "eind": 8.542,
+     "tekst": "Coonan and Featherstone were accused of killing a bartender."
+    },
+    {
+     "nr": 114,
+     "scene": 26,
+     "start": 9.087,
+     "duur": 3.466,
+     "eind": 12.553,
+     "tekst": "One witness took his own life, and another refused to testify."
+    },
+    {
+     "nr": 115,
+     "scene": 26,
+     "start": 13.097,
+     "duur": 0.968,
+     "eind": 14.065,
+     "tekst": "Both men were acquitted."
+    },
+    {
+     "nr": 116,
+     "scene": 26,
+     "start": 14.61,
+     "duur": 2.336,
+     "eind": 16.946,
+     "tekst": "Coonan did get four years, on weapons charges."
+    },
+    {
+     "nr": 117,
+     "scene": 26,
+     "start": 17.49,
+     "duur": 1.317,
+     "eind": 18.807,
+     "tekst": "So count it up for Featherstone."
+    },
+    {
+     "nr": 118,
+     "scene": 26,
+     "start": 19.352,
+     "duur": 3.929,
+     "eind": 23.281,
+     "tekst": "Three killings, three times in front of a court, and not one murder conviction."
+    },
+    {
+     "nr": 119,
+     "scene": 27,
+     "start": 25.063,
+     "duur": 2.043,
+     "eind": 27.106,
+     "tekst": "What finally got him was a massage parlor."
+    },
+    {
+     "nr": 120,
+     "scene": 27,
+     "start": 27.65,
+     "duur": 1.33,
+     "eind": 28.98,
+     "tekst": "He paid with counterfeit money."
+    },
+    {
+     "nr": 121,
+     "scene": 27,
+     "start": 29.525,
+     "duur": 2.368,
+     "eind": 31.893,
+     "tekst": "And the woman who worked there remembered him quite well."
+    },
+    {
+     "nr": 122,
+     "scene": 27,
+     "start": 32.437,
+     "duur": 1.91,
+     "eind": 34.347,
+     "tekst": "He had his own name tattooed on his forearm."
+    },
+    {
+     "nr": 123,
+     "scene": 27,
+     "start": 34.892,
+     "duur": 2.371,
+     "eind": 37.263,
+     "tekst": "The money was fake, but he'd left a real signature."
+    },
+    {
+     "nr": 124,
+     "scene": 27,
+     "start": 37.807,
+     "duur": 0.925,
+     "eind": 38.732,
+     "tekst": "He got six years."
+    },
+    {
+     "nr": 125,
+     "scene": 28,
+     "start": 40.514,
+     "duur": 2.719,
+     "eind": 43.233,
+     "tekst": "It's the easiest identification in this whole story."
+    },
+    {
+     "nr": 126,
+     "scene": 28,
+     "start": 43.778,
+     "duur": 3.363,
+     "eind": 47.141,
+     "tekst": "Remember how simple that was, because the next one goes very wrong."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 11,
+   "titel": "THE ARGUMENT",
+   "eersteRegel": 127,
+   "DUUR": 47.25,
+   "globaleStart": 475.125,
+   "STEM": [
+    1.4,
+    3.71,
+    9.276,
+    12.686,
+    16.712,
+    20.225,
+    23.98,
+    25.494,
+    28.347,
+    30.611,
+    33.337,
+    36.625,
+    40.324,
+    43.528
+   ],
+   "regels": [
+    {
+     "nr": 127,
+     "scene": 29,
+     "start": 1.4,
+     "duur": 1.766,
+     "eind": 3.166,
+     "tekst": "Now we have to go back to Michael Holly."
+    },
+    {
+     "nr": 128,
+     "scene": 29,
+     "start": 3.71,
+     "duur": 5.021,
+     "eind": 8.731,
+     "tekst": "On March twenty-fifth, nineteen seventy-seven, he was arguing with a man outside a bar."
+    },
+    {
+     "nr": 129,
+     "scene": 29,
+     "start": 9.276,
+     "duur": 2.866,
+     "eind": 12.142,
+     "tekst": "The man was John Bokun, a friend of several Westies."
+    },
+    {
+     "nr": 130,
+     "scene": 29,
+     "start": 12.686,
+     "duur": 2.244,
+     "eind": 14.93,
+     "tekst": "Bokun pulled a gun and shot Holly in the chest."
+    },
+    {
+     "nr": 131,
+     "scene": 30,
+     "start": 16.712,
+     "duur": 2.968,
+     "eind": 19.68,
+     "tekst": "An off-duty police officer happened to be standing nearby."
+    },
+    {
+     "nr": 132,
+     "scene": 30,
+     "start": 20.225,
+     "duur": 3.211,
+     "eind": 23.436,
+     "tekst": "He stepped in, Bokun fired at him, and the officer fired back."
+    },
+    {
+     "nr": 133,
+     "scene": 30,
+     "start": 23.98,
+     "duur": 0.969,
+     "eind": 24.949,
+     "tekst": "John Bokun died."
+    },
+    {
+     "nr": 134,
+     "scene": 30,
+     "start": 25.494,
+     "duur": 1.071,
+     "eind": 26.565,
+     "tekst": "Michael Holly survived."
+    },
+    {
+     "nr": 135,
+     "scene": 31,
+     "start": 28.347,
+     "duur": 1.72,
+     "eind": 30.067,
+     "tekst": "So let's be clear about what happened there."
+    },
+    {
+     "nr": 136,
+     "scene": 31,
+     "start": 30.611,
+     "duur": 2.181,
+     "eind": 32.792,
+     "tekst": "Holly argued with someone, got shot, and lived."
+    },
+    {
+     "nr": 137,
+     "scene": 31,
+     "start": 33.337,
+     "duur": 2.744,
+     "eind": 36.081,
+     "tekst": "And from that day on, the Westies held him responsible."
+    },
+    {
+     "nr": 138,
+     "scene": 31,
+     "start": 36.625,
+     "duur": 3.154,
+     "eind": 39.779,
+     "tekst": "They planned to kill him several times, and each time it fell through."
+    },
+    {
+     "nr": 139,
+     "scene": 31,
+     "start": 40.324,
+     "duur": 2.66,
+     "eind": 42.984,
+     "tekst": "For eight years, he was on a list for the crime of getting shot."
+    },
+    {
+     "nr": 140,
+     "scene": 31,
+     "start": 43.528,
+     "duur": 1.908,
+     "eind": 45.436,
+     "tekst": "And John Bokun had a brother, called Billy."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 12,
+   "titel": "THE MESSAGE",
+   "eersteRegel": 141,
+   "DUUR": 49.791666666666664,
+   "globaleStart": 522.375,
+   "STEM": [
+    1.4,
+    5.881,
+    8.157,
+    12.838,
+    17.65,
+    20.447,
+    24.463,
+    25.973,
+    29.969,
+    32.95,
+    35.878,
+    39.958,
+    41.606,
+    46.128
+   ],
+   "regels": [
+    {
+     "nr": 141,
+     "scene": 32,
+     "start": 1.4,
+     "duur": 3.937,
+     "eind": 5.337,
+     "tekst": "In the early eighties, Coonan was still running things, just from inside a prison."
+    },
+    {
+     "nr": 142,
+     "scene": 32,
+     "start": 5.881,
+     "duur": 1.731,
+     "eind": 7.612,
+     "tekst": "His wife Edna carried the messages."
+    },
+    {
+     "nr": 143,
+     "scene": 32,
+     "start": 8.157,
+     "duur": 4.137,
+     "eind": 12.294,
+     "tekst": "In November nineteen eighty-three, she brought one to Featherstone, who was out again."
+    },
+    {
+     "nr": 144,
+     "scene": 32,
+     "start": 12.838,
+     "duur": 4.267,
+     "eind": 17.105,
+     "tekst": "A union official on the piers, Vincent Leone, had been skimming the gang's money."
+    },
+    {
+     "nr": 145,
+     "scene": 32,
+     "start": 17.65,
+     "duur": 1.015,
+     "eind": 18.665,
+     "tekst": "Coonan wanted him dead."
+    },
+    {
+     "nr": 146,
+     "scene": 33,
+     "start": 20.447,
+     "duur": 3.472,
+     "eind": 23.919,
+     "tekst": "The reward would be control of the piers, and everything that came with it."
+    },
+    {
+     "nr": 147,
+     "scene": 33,
+     "start": 24.463,
+     "duur": 0.965,
+     "eind": 25.428,
+     "tekst": "Featherstone said no."
+    },
+    {
+     "nr": 148,
+     "scene": 33,
+     "start": 25.973,
+     "duur": 2.214,
+     "eind": 28.187,
+     "tekst": "It may be the most important word in this story."
+    },
+    {
+     "nr": 149,
+     "scene": 34,
+     "start": 29.969,
+     "duur": 2.437,
+     "eind": 32.406,
+     "tekst": "A few days later, he mentioned it to Kevin Kelly."
+    },
+    {
+     "nr": 150,
+     "scene": 34,
+     "start": 32.95,
+     "duur": 2.383,
+     "eind": 35.333,
+     "tekst": "Kelly went to see Coonan himself, and he said yes."
+    },
+    {
+     "nr": 151,
+     "scene": 34,
+     "start": 35.878,
+     "duur": 3.536,
+     "eind": 39.414,
+     "tekst": "In February nineteen eighty-four, Leone was shot in his own car."
+    },
+    {
+     "nr": 152,
+     "scene": 34,
+     "start": 39.958,
+     "duur": 1.103,
+     "eind": 41.061,
+     "tekst": "Now Kelly had the piers."
+    },
+    {
+     "nr": 153,
+     "scene": 34,
+     "start": 41.606,
+     "duur": 3.978,
+     "eind": 45.584,
+     "tekst": "Featherstone was still number two, but he was a number two who refused orders."
+    },
+    {
+     "nr": 154,
+     "scene": 34,
+     "start": 46.128,
+     "duur": 1.863,
+     "eind": 47.991,
+     "tekst": "Near the end of that year, Coonan came home."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 13,
+   "titel": "MIDDAY",
+   "eersteRegel": 155,
+   "DUUR": 41.666666666666664,
+   "globaleStart": 572.167,
+   "STEM": [
+    1.4,
+    5.785,
+    8.732,
+    11.481,
+    15.118,
+    16.971,
+    21.253,
+    25.107,
+    28.011,
+    31.701,
+    34.465,
+    36.702,
+    38.991
+   ],
+   "regels": [
+    {
+     "nr": 155,
+     "scene": 35,
+     "start": 1.4,
+     "duur": 3.841,
+     "eind": 5.241,
+     "tekst": "In nineteen eighty-five, Coonan decided it was time for Michael Holly."
+    },
+    {
+     "nr": 156,
+     "scene": 35,
+     "start": 5.785,
+     "duur": 2.402,
+     "eind": 8.187,
+     "tekst": "According to the courts, three men worked out the plan."
+    },
+    {
+     "nr": 157,
+     "scene": 35,
+     "start": 8.732,
+     "duur": 2.205,
+     "eind": 10.937,
+     "tekst": "Kevin Kelly, Kenneth Shannon and Billy Bokun."
+    },
+    {
+     "nr": 158,
+     "scene": 35,
+     "start": 11.481,
+     "duur": 1.855,
+     "eind": 13.336,
+     "tekst": "Mickey Featherstone was not one of them."
+    },
+    {
+     "nr": 159,
+     "scene": 36,
+     "start": 15.118,
+     "duur": 1.308,
+     "eind": 16.426,
+     "tekst": "That brings us back to the mirror."
+    },
+    {
+     "nr": 160,
+     "scene": 36,
+     "start": 16.971,
+     "duur": 2.5,
+     "eind": 19.471,
+     "tekst": "The man with the wig was Billy, the dead man's brother."
+    },
+    {
+     "nr": 161,
+     "scene": 37,
+     "start": 21.253,
+     "duur": 3.31,
+     "eind": 24.563,
+     "tekst": "Shannon drove him to the corner of Thirty-fifth Street and Tenth Avenue."
+    },
+    {
+     "nr": 162,
+     "scene": 37,
+     "start": 25.107,
+     "duur": 2.359,
+     "eind": 27.466,
+     "tekst": "It was the middle of the day, and the street was crowded."
+    },
+    {
+     "nr": 163,
+     "scene": 37,
+     "start": 28.011,
+     "duur": 3.146,
+     "eind": 31.157,
+     "tekst": "Bokun got out and shot Michael Holly five times in the back."
+    },
+    {
+     "nr": 164,
+     "scene": 37,
+     "start": 31.701,
+     "duur": 0.982,
+     "eind": 32.683,
+     "tekst": "Then the car pulled away."
+    },
+    {
+     "nr": 165,
+     "scene": 38,
+     "start": 34.465,
+     "duur": 1.692,
+     "eind": 36.157,
+     "tekst": "Holly had survived being shot once."
+    },
+    {
+     "nr": 166,
+     "scene": 38,
+     "start": 36.702,
+     "duur": 1.745,
+     "eind": 38.447,
+     "tekst": "He'd walked around with that for eight years."
+    },
+    {
+     "nr": 167,
+     "scene": 38,
+     "start": 38.991,
+     "duur": 0.866,
+     "eind": 39.857,
+     "tekst": "This time, he died."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 14,
+   "titel": "TWO WITNESSES",
+   "eersteRegel": 168,
+   "DUUR": 34.333333333333336,
+   "globaleStart": 613.833,
+   "STEM": [
+    1.4,
+    3.455,
+    5.848,
+    8.676,
+    11.713,
+    13.149,
+    15.78,
+    18.603,
+    21.136,
+    22.659,
+    24.056,
+    28.599,
+    31.468
+   ],
+   "regels": [
+    {
+     "nr": 168,
+     "scene": 39,
+     "start": 1.4,
+     "duur": 1.511,
+     "eind": 2.911,
+     "tekst": "The police had two eyewitnesses."
+    },
+    {
+     "nr": 169,
+     "scene": 39,
+     "start": 3.455,
+     "duur": 1.848,
+     "eind": 5.303,
+     "tekst": "Think about what they could actually have seen."
+    },
+    {
+     "nr": 170,
+     "scene": 39,
+     "start": 5.848,
+     "duur": 2.284,
+     "eind": 8.132,
+     "tekst": "A hat, some hair, dark glasses and a mustache."
+    },
+    {
+     "nr": 171,
+     "scene": 39,
+     "start": 8.676,
+     "duur": 1.255,
+     "eind": 9.931,
+     "tekst": "It was a good look at a costume."
+    },
+    {
+     "nr": 172,
+     "scene": 40,
+     "start": 11.713,
+     "duur": 0.891,
+     "eind": 12.604,
+     "tekst": "Then there was the car."
+    },
+    {
+     "nr": 173,
+     "scene": 40,
+     "start": 13.149,
+     "duur": 2.087,
+     "eind": 15.236,
+     "tekst": "It was reportedly traced to a trucking company."
+    },
+    {
+     "nr": 174,
+     "scene": 40,
+     "start": 15.78,
+     "duur": 1.041,
+     "eind": 16.821,
+     "tekst": "And guess who worked there."
+    },
+    {
+     "nr": 175,
+     "scene": 41,
+     "start": 18.603,
+     "duur": 1.988,
+     "eind": 20.591,
+     "tekst": "Featherstone was arrested the very next day."
+    },
+    {
+     "nr": 176,
+     "scene": 41,
+     "start": 21.136,
+     "duur": 0.979,
+     "eind": 22.115,
+     "tekst": "He said he was innocent."
+    },
+    {
+     "nr": 177,
+     "scene": 41,
+     "start": 22.659,
+     "duur": 0.852,
+     "eind": 23.511,
+     "tekst": "Of course he did."
+    },
+    {
+     "nr": 178,
+     "scene": 41,
+     "start": 24.056,
+     "duur": 3.999,
+     "eind": 28.055,
+     "tekst": "He was a known gangster who'd avoided a murder conviction three times before."
+    },
+    {
+     "nr": 179,
+     "scene": 41,
+     "start": 28.599,
+     "duur": 2.324,
+     "eind": 30.923,
+     "tekst": "If you'd been on that case, you'd have arrested him too."
+    },
+    {
+     "nr": 180,
+     "scene": 41,
+     "start": 31.468,
+     "duur": 1.047,
+     "eind": 32.515,
+     "tekst": "I probably would have."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 15,
+   "titel": "THE FAVOR",
+   "eersteRegel": 181,
+   "DUUR": 48.833333333333336,
+   "globaleStart": 648.167,
+   "STEM": [
+    1.4,
+    5.655,
+    9.42,
+    14.583,
+    17.465,
+    20.465,
+    22.824,
+    24.531,
+    29.234,
+    34.951,
+    37.676,
+    40.964,
+    42.413
+   ],
+   "regels": [
+    {
+     "nr": 181,
+     "scene": 42,
+     "start": 1.4,
+     "duur": 3.711,
+     "eind": 5.111,
+     "tekst": "While he waited, something odd happened, and we only know it from one man."
+    },
+    {
+     "nr": 182,
+     "scene": 42,
+     "start": 5.655,
+     "duur": 3.22,
+     "eind": 8.875,
+     "tekst": "His name was Patrick Hogan, and he told it later under oath."
+    },
+    {
+     "nr": 183,
+     "scene": 42,
+     "start": 9.42,
+     "duur": 4.619,
+     "eind": 14.039,
+     "tekst": "He said Featherstone was afraid of being convicted, and asked him to carry a message."
+    },
+    {
+     "nr": 184,
+     "scene": 42,
+     "start": 14.583,
+     "duur": 1.1,
+     "eind": 15.683,
+     "tekst": "It was for Billy Bokun."
+    },
+    {
+     "nr": 185,
+     "scene": 43,
+     "start": 17.465,
+     "duur": 2.455,
+     "eind": 19.92,
+     "tekst": "If Mickey lost, he wanted Billy to do him a favor."
+    },
+    {
+     "nr": 186,
+     "scene": 43,
+     "start": 20.465,
+     "duur": 1.815,
+     "eind": 22.28,
+     "tekst": "Billy should stand up, and say that he did it."
+    },
+    {
+     "nr": 187,
+     "scene": 43,
+     "start": 22.824,
+     "duur": 1.162,
+     "eind": 23.986,
+     "tekst": "That wasn't an accusation."
+    },
+    {
+     "nr": 188,
+     "scene": 43,
+     "start": 24.531,
+     "duur": 4.159,
+     "eind": 28.69,
+     "tekst": "As Hogan told it, this was one friend asking another to tell a helpful lie."
+    },
+    {
+     "nr": 189,
+     "scene": 43,
+     "start": 29.234,
+     "duur": 3.935,
+     "eind": 33.169,
+     "tekst": "Once Mickey was free, he'd find out what really happened, and get Billy out too."
+    },
+    {
+     "nr": 190,
+     "scene": 44,
+     "start": 34.951,
+     "duur": 2.18,
+     "eind": 37.131,
+     "tekst": "So picture being Billy Bokun for a moment."
+    },
+    {
+     "nr": 191,
+     "scene": 44,
+     "start": 37.676,
+     "duur": 2.744,
+     "eind": 40.42,
+     "tekst": "A man is asking you to pretend that you committed a murder."
+    },
+    {
+     "nr": 192,
+     "scene": 44,
+     "start": 40.964,
+     "duur": 0.904,
+     "eind": 41.868,
+     "tekst": "And you did commit it."
+    },
+    {
+     "nr": 193,
+     "scene": 44,
+     "start": 42.413,
+     "duur": 4.631,
+     "eind": 47.044,
+     "tekst": "Hogan also said that Featherstone had told him, every time, that he was innocent."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 16,
+   "titel": "GUILTY",
+   "eersteRegel": 194,
+   "DUUR": 47.416666666666664,
+   "globaleStart": 697.0,
+   "STEM": [
+    1.4,
+    4.452,
+    10.514,
+    12.569,
+    16.392,
+    20.282,
+    24.652,
+    26.949,
+    28.518,
+    30.571,
+    33.616,
+    36.888,
+    38.706,
+    41.089,
+    43.424
+   ],
+   "regels": [
+    {
+     "nr": 194,
+     "scene": 45,
+     "start": 1.4,
+     "duur": 2.508,
+     "eind": 3.908,
+     "tekst": "The trial came in the spring of nineteen eighty-six."
+    },
+    {
+     "nr": 195,
+     "scene": 45,
+     "start": 4.452,
+     "duur": 5.517,
+     "eind": 9.969,
+     "tekst": "Three times, Mickey Featherstone had stood before a court over a killing and avoided a murder conviction."
+    },
+    {
+     "nr": 196,
+     "scene": 45,
+     "start": 10.514,
+     "duur": 1.511,
+     "eind": 12.025,
+     "tekst": "This time, the jury said guilty."
+    },
+    {
+     "nr": 197,
+     "scene": 45,
+     "start": 12.569,
+     "duur": 2.041,
+     "eind": 14.61,
+     "tekst": "He was sentenced to twenty-five years to life."
+    },
+    {
+     "nr": 198,
+     "scene": 46,
+     "start": 16.392,
+     "duur": 3.345,
+     "eind": 19.737,
+     "tekst": "There's a dark sort of justice in that, if you don't look too closely."
+    },
+    {
+     "nr": 199,
+     "scene": 46,
+     "start": 20.282,
+     "duur": 3.826,
+     "eind": 24.108,
+     "tekst": "But it meant the wrong man was in prison, and the right one was having lunch."
+    },
+    {
+     "nr": 200,
+     "scene": 46,
+     "start": 24.652,
+     "duur": 1.752,
+     "eind": 26.404,
+     "tekst": "In his cell, Featherstone started thinking."
+    },
+    {
+     "nr": 201,
+     "scene": 46,
+     "start": 26.949,
+     "duur": 1.025,
+     "eind": 27.974,
+     "tekst": "A wig and a mustache."
+    },
+    {
+     "nr": 202,
+     "scene": 46,
+     "start": 28.518,
+     "duur": 1.508,
+     "eind": 30.026,
+     "tekst": "A car that led back to his job."
+    },
+    {
+     "nr": 203,
+     "scene": 46,
+     "start": 30.571,
+     "duur": 1.263,
+     "eind": 31.834,
+     "tekst": "And nobody had come forward."
+    },
+    {
+     "nr": 204,
+     "scene": 47,
+     "start": 33.616,
+     "duur": 2.728,
+     "eind": 36.344,
+     "tekst": "He came to one conclusion, and he never let go of it."
+    },
+    {
+     "nr": 205,
+     "scene": 47,
+     "start": 36.888,
+     "duur": 1.273,
+     "eind": 38.161,
+     "tekst": "His own gang had set him up."
+    },
+    {
+     "nr": 206,
+     "scene": 47,
+     "start": 38.706,
+     "duur": 1.839,
+     "eind": 40.545,
+     "tekst": "In this world, you don't talk to the police."
+    },
+    {
+     "nr": 207,
+     "scene": 47,
+     "start": 41.089,
+     "duur": 1.79,
+     "eind": 42.879,
+     "tekst": "That's the one rule everybody knows."
+    },
+    {
+     "nr": 208,
+     "scene": 47,
+     "start": 43.424,
+     "duur": 2.194,
+     "eind": 45.618,
+     "tekst": "Mickey Featherstone talked to the prosecutors."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 17,
+   "titel": "SISSY",
+   "eersteRegel": 209,
+   "DUUR": 44.791666666666664,
+   "globaleStart": 744.417,
+   "STEM": [
+    1.4,
+    3.431,
+    5.141,
+    10.418,
+    12.59,
+    15.183,
+    20.348,
+    22.485,
+    28.067,
+    29.341,
+    31.052,
+    33.472,
+    36.728,
+    38.295,
+    40.93
+   ],
+   "regels": [
+    {
+     "nr": 209,
+     "scene": 48,
+     "start": 1.4,
+     "duur": 1.487,
+     "eind": 2.887,
+     "tekst": "The prosecutors had a problem."
+    },
+    {
+     "nr": 210,
+     "scene": 48,
+     "start": 3.431,
+     "duur": 1.165,
+     "eind": 4.596,
+     "tekst": "They had just won this case."
+    },
+    {
+     "nr": 211,
+     "scene": 48,
+     "start": 5.141,
+     "duur": 4.733,
+     "eind": 9.874,
+     "tekst": "Now the man they'd convicted was telling them they'd got it wrong, and every prisoner says that."
+    },
+    {
+     "nr": 212,
+     "scene": 48,
+     "start": 10.418,
+     "duur": 1.627,
+     "eind": 12.045,
+     "tekst": "He needed proof, and he was locked up."
+    },
+    {
+     "nr": 213,
+     "scene": 48,
+     "start": 12.59,
+     "duur": 0.811,
+     "eind": 13.401,
+     "tekst": "His wife wasn't."
+    },
+    {
+     "nr": 214,
+     "scene": 49,
+     "start": 15.183,
+     "duur": 4.621,
+     "eind": 19.804,
+     "tekst": "On May eighteenth, nineteen eighty-six, Sissy Featherstone talked with Billy Bokun."
+    },
+    {
+     "nr": 215,
+     "scene": 49,
+     "start": 20.348,
+     "duur": 1.592,
+     "eind": 21.94,
+     "tekst": "He didn't know she was recording him."
+    },
+    {
+     "nr": 216,
+     "scene": 49,
+     "start": 22.485,
+     "duur": 3.8,
+     "eind": 26.285,
+     "tekst": "It takes some nerve to sit across from a killer and ask how his day was."
+    },
+    {
+     "nr": 217,
+     "scene": 50,
+     "start": 28.067,
+     "duur": 0.73,
+     "eind": 28.797,
+     "tekst": "And he told her."
+    },
+    {
+     "nr": 218,
+     "scene": 50,
+     "start": 29.341,
+     "duur": 1.166,
+     "eind": 30.507,
+     "tekst": "He described the disguise."
+    },
+    {
+     "nr": 219,
+     "scene": 50,
+     "start": 31.052,
+     "duur": 1.876,
+     "eind": 32.928,
+     "tekst": "He described shooting Holly five times."
+    },
+    {
+     "nr": 220,
+     "scene": 50,
+     "start": 33.472,
+     "duur": 2.711,
+     "eind": 36.183,
+     "tekst": "He said more than that, and it was cruel, so I'll leave it there."
+    },
+    {
+     "nr": 221,
+     "scene": 50,
+     "start": 36.728,
+     "duur": 1.023,
+     "eind": 37.751,
+     "tekst": "The tape kept turning."
+    },
+    {
+     "nr": 222,
+     "scene": 50,
+     "start": 38.295,
+     "duur": 2.09,
+     "eind": 40.385,
+     "tekst": "It had been almost thirteen months since the murder."
+    },
+    {
+     "nr": 223,
+     "scene": 50,
+     "start": 40.93,
+     "duur": 2.081,
+     "eind": 43.011,
+     "tekst": "Now there was an account of it from the man in the wig."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 18,
+   "titel": "ELEVEN DAYS EARLIER",
+   "eersteRegel": 224,
+   "DUUR": 43.208333333333336,
+   "globaleStart": 789.208,
+   "STEM": [
+    1.4,
+    2.922,
+    7.946,
+    11.901,
+    15.942,
+    21.184,
+    22.58,
+    25.59,
+    30.927,
+    35.396,
+    38.485
+   ],
+   "regels": [
+    {
+     "nr": 224,
+     "scene": 51,
+     "start": 1.4,
+     "duur": 0.978,
+     "eind": 2.378,
+     "tekst": "The gang had no idea."
+    },
+    {
+     "nr": 225,
+     "scene": 51,
+     "start": 2.922,
+     "duur": 4.479,
+     "eind": 7.401,
+     "tekst": "Eleven days before that tape was made, they were still doing favors for the Gambinos."
+    },
+    {
+     "nr": 226,
+     "scene": 51,
+     "start": 7.946,
+     "duur": 3.411,
+     "eind": 11.357,
+     "tekst": "This one involved a carpenters' union official, John O'Connor."
+    },
+    {
+     "nr": 227,
+     "scene": 51,
+     "start": 11.901,
+     "duur": 2.259,
+     "eind": 14.16,
+     "tekst": "The Gambinos wanted him hurt, but not killed."
+    },
+    {
+     "nr": 228,
+     "scene": 52,
+     "start": 15.942,
+     "duur": 4.697,
+     "eind": 20.639,
+     "tekst": "Early on May seventh, Kelly followed him into his office building and shot him in the back."
+    },
+    {
+     "nr": 229,
+     "scene": 52,
+     "start": 21.184,
+     "duur": 0.852,
+     "eind": 22.036,
+     "tekst": "O'Connor survived."
+    },
+    {
+     "nr": 230,
+     "scene": 52,
+     "start": 22.58,
+     "duur": 2.465,
+     "eind": 25.045,
+     "tekst": "The head of the Gambinos by now was John Gotti."
+    },
+    {
+     "nr": 231,
+     "scene": 52,
+     "start": 25.59,
+     "duur": 3.555,
+     "eind": 29.145,
+     "tekst": "Years later, he stood trial for ordering it, and a jury acquitted him."
+    },
+    {
+     "nr": 232,
+     "scene": 53,
+     "start": 30.927,
+     "duur": 3.925,
+     "eind": 34.852,
+     "tekst": "So by the end of that month, the Westies were busy, feared and well connected."
+    },
+    {
+     "nr": 233,
+     "scene": 53,
+     "start": 35.396,
+     "duur": 2.544,
+     "eind": 37.94,
+     "tekst": "They had the piers, the unions and a friend in the Mafia."
+    },
+    {
+     "nr": 234,
+     "scene": 53,
+     "start": 38.485,
+     "duur": 2.914,
+     "eind": 41.399,
+     "tekst": "And their secrets were lying in a drawer, with a label on them."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 19,
+   "titel": "THE RETRACTION",
+   "eersteRegel": 235,
+   "DUUR": 46.875,
+   "globaleStart": 832.417,
+   "STEM": [
+    1.4,
+    5.615,
+    8.355,
+    13.603,
+    16.629,
+    19.713,
+    24.226,
+    29.071,
+    31.956,
+    35.931,
+    38.547,
+    41.349,
+    43.603
+   ],
+   "regels": [
+    {
+     "nr": 235,
+     "scene": 54,
+     "start": 1.4,
+     "duur": 3.671,
+     "eind": 5.071,
+     "tekst": "In September nineteen eighty-six, a prosecutor went back to a judge."
+    },
+    {
+     "nr": 236,
+     "scene": 54,
+     "start": 5.615,
+     "duur": 2.195,
+     "eind": 7.81,
+     "tekst": "It was the prosecutor who had won the conviction."
+    },
+    {
+     "nr": 237,
+     "scene": 54,
+     "start": 8.355,
+     "duur": 3.466,
+     "eind": 11.821,
+     "tekst": "He told the judge that Mickey Featherstone was innocent of this murder."
+    },
+    {
+     "nr": 238,
+     "scene": 55,
+     "start": 13.603,
+     "duur": 2.482,
+     "eind": 16.085,
+     "tekst": "That can't have been an easy sentence to say out loud."
+    },
+    {
+     "nr": 239,
+     "scene": 55,
+     "start": 16.629,
+     "duur": 2.539,
+     "eind": 19.168,
+     "tekst": "The judge, Alvin Schlesinger, threw out the verdict."
+    },
+    {
+     "nr": 240,
+     "scene": 55,
+     "start": 19.713,
+     "duur": 3.969,
+     "eind": 23.682,
+     "tekst": "A federal court later said the investigation had proved it conclusively."
+    },
+    {
+     "nr": 241,
+     "scene": 55,
+     "start": 24.226,
+     "duur": 3.063,
+     "eind": 27.289,
+     "tekst": "Featherstone had nothing to do with the killing of Michael Holly."
+    },
+    {
+     "nr": 242,
+     "scene": 56,
+     "start": 29.071,
+     "duur": 2.34,
+     "eind": 31.411,
+     "tekst": "But innocent of this is a long way from innocent."
+    },
+    {
+     "nr": 243,
+     "scene": 56,
+     "start": 31.956,
+     "duur": 3.431,
+     "eind": 35.387,
+     "tekst": "As part of his deal, he admitted to a role in four other murders."
+    },
+    {
+     "nr": 244,
+     "scene": 56,
+     "start": 35.931,
+     "duur": 2.071,
+     "eind": 38.002,
+     "tekst": "He also told them how everything worked."
+    },
+    {
+     "nr": 245,
+     "scene": 56,
+     "start": 38.547,
+     "duur": 2.258,
+     "eind": 40.805,
+     "tekst": "The loans, the piers, the unions, the ten percent."
+    },
+    {
+     "nr": 246,
+     "scene": 56,
+     "start": 41.349,
+     "duur": 1.709,
+     "eind": 43.058,
+     "tekst": "He'd been number two for about a decade."
+    },
+    {
+     "nr": 247,
+     "scene": 56,
+     "start": 43.603,
+     "duur": 1.493,
+     "eind": 45.096,
+     "tekst": "There was very little he hadn't seen."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 20,
+   "titel": "SEVENTY WITNESSES",
+   "eersteRegel": 248,
+   "DUUR": 61.25,
+   "globaleStart": 879.292,
+   "STEM": [
+    1.4,
+    5.486,
+    9.595,
+    14.129,
+    17.047,
+    21.203,
+    26.425,
+    28.319,
+    33.747,
+    37.269,
+    41.517,
+    44.009,
+    48.702,
+    52.638,
+    57.193
+   ],
+   "regels": [
+    {
+     "nr": 248,
+     "scene": 57,
+     "start": 1.4,
+     "duur": 3.542,
+     "eind": 4.942,
+     "tekst": "There's a federal law from nineteen seventy, usually called Rico."
+    },
+    {
+     "nr": 249,
+     "scene": 57,
+     "start": 5.486,
+     "duur": 3.564,
+     "eind": 9.05,
+     "tekst": "Before that, prosecutors mostly had to chase one crime at a time."
+    },
+    {
+     "nr": 250,
+     "scene": 57,
+     "start": 9.595,
+     "duur": 3.99,
+     "eind": 13.585,
+     "tekst": "Under Rico, they can charge people for running a criminal organization."
+    },
+    {
+     "nr": 251,
+     "scene": 57,
+     "start": 14.129,
+     "duur": 2.373,
+     "eind": 16.502,
+     "tekst": "They need to show at least two crimes that were part of it."
+    },
+    {
+     "nr": 252,
+     "scene": 57,
+     "start": 17.047,
+     "duur": 2.374,
+     "eind": 19.421,
+     "tekst": "With the Westies, the indictment listed thirty-two."
+    },
+    {
+     "nr": 253,
+     "scene": 58,
+     "start": 21.203,
+     "duur": 4.678,
+     "eind": 25.881,
+     "tekst": "Ten people were charged, and in October nineteen eighty-seven, eight of them went on trial."
+    },
+    {
+     "nr": 254,
+     "scene": 58,
+     "start": 26.425,
+     "duur": 1.349,
+     "eind": 27.774,
+     "tekst": "Kelly and Shannon had disappeared."
+    },
+    {
+     "nr": 255,
+     "scene": 58,
+     "start": 28.319,
+     "duur": 4.884,
+     "eind": 33.203,
+     "tekst": "The government called more than seventy witnesses and showed over three hundred and fifty exhibits."
+    },
+    {
+     "nr": 256,
+     "scene": 58,
+     "start": 33.747,
+     "duur": 1.74,
+     "eind": 35.487,
+     "tekst": "But everyone was waiting for one man."
+    },
+    {
+     "nr": 257,
+     "scene": 59,
+     "start": 37.269,
+     "duur": 3.703,
+     "eind": 40.972,
+     "tekst": "Mickey Featherstone took the stand, across the room from Jimmy Coonan."
+    },
+    {
+     "nr": 258,
+     "scene": 59,
+     "start": 41.517,
+     "duur": 1.948,
+     "eind": 43.465,
+     "tekst": "The defense questioned him for five days."
+    },
+    {
+     "nr": 259,
+     "scene": 59,
+     "start": 44.009,
+     "duur": 4.148,
+     "eind": 48.157,
+     "tekst": "They went through his crimes, his drinking, his lies and his years in hospital."
+    },
+    {
+     "nr": 260,
+     "scene": 59,
+     "start": 48.702,
+     "duur": 3.392,
+     "eind": 52.094,
+     "tekst": "They wanted an expert to say that a man like him couldn't tell the truth."
+    },
+    {
+     "nr": 261,
+     "scene": 59,
+     "start": 52.638,
+     "duur": 4.01,
+     "eind": 56.648,
+     "tekst": "The judge asked an independent doctor, who examined him and disagreed."
+    },
+    {
+     "nr": 262,
+     "scene": 59,
+     "start": 57.193,
+     "duur": 2.254,
+     "eind": 59.447,
+     "tekst": "She called his testimony lucid and appropriate."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 21,
+   "titel": "THE OTHER SIDE",
+   "eersteRegel": 263,
+   "DUUR": 39.5,
+   "globaleStart": 940.542,
+   "STEM": [
+    1.4,
+    4.021,
+    6.818,
+    9.276,
+    14.057,
+    17.742,
+    21.73,
+    24.844,
+    28.481,
+    33.431,
+    36.187
+   ],
+   "regels": [
+    {
+     "nr": 263,
+     "scene": 60,
+     "start": 1.4,
+     "duur": 2.077,
+     "eind": 3.477,
+     "tekst": "Billy Bokun still had that tape to deal with."
+    },
+    {
+     "nr": 264,
+     "scene": 60,
+     "start": 4.021,
+     "duur": 2.252,
+     "eind": 6.273,
+     "tekst": "His own voice was on it, describing the murder."
+    },
+    {
+     "nr": 265,
+     "scene": 60,
+     "start": 6.818,
+     "duur": 1.914,
+     "eind": 8.732,
+     "tekst": "And this is where that strange favor came back."
+    },
+    {
+     "nr": 266,
+     "scene": 60,
+     "start": 9.276,
+     "duur": 4.236,
+     "eind": 13.512,
+     "tekst": "Yes, he had confessed, his side argued, but only because Mickey had asked him to."
+    },
+    {
+     "nr": 267,
+     "scene": 60,
+     "start": 14.057,
+     "duur": 1.903,
+     "eind": 15.96,
+     "tekst": "It was a kind lie, to give Sissy some hope."
+    },
+    {
+     "nr": 268,
+     "scene": 61,
+     "start": 17.742,
+     "duur": 3.444,
+     "eind": 21.186,
+     "tekst": "It's a clever defense, and the favor itself may even have been real."
+    },
+    {
+     "nr": 269,
+     "scene": 61,
+     "start": 21.73,
+     "duur": 2.569,
+     "eind": 24.299,
+     "tekst": "The jury heard the favor, and they also heard the tape."
+    },
+    {
+     "nr": 270,
+     "scene": 61,
+     "start": 24.844,
+     "duur": 3.093,
+     "eind": 27.937,
+     "tekst": "On February twenty-fourth, nineteen eighty-eight, they came back."
+    },
+    {
+     "nr": 271,
+     "scene": 61,
+     "start": 28.481,
+     "duur": 3.168,
+     "eind": 31.649,
+     "tekst": "They found it proven that Billy Bokun had murdered Michael Holly."
+    },
+    {
+     "nr": 272,
+     "scene": 62,
+     "start": 33.431,
+     "duur": 2.211,
+     "eind": 35.642,
+     "tekst": "All but one of the eight defendants were convicted."
+    },
+    {
+     "nr": 273,
+     "scene": 62,
+     "start": 36.187,
+     "duur": 1.499,
+     "eind": 37.686,
+     "tekst": "The shadow finally matched the man."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 22,
+   "titel": "THE BILL",
+   "eersteRegel": 274,
+   "DUUR": 40.875,
+   "globaleStart": 980.042,
+   "STEM": [
+    1.4,
+    4.709,
+    9.325,
+    12.231,
+    13.97,
+    17.901,
+    20.763,
+    24.61,
+    27.973,
+    30.518,
+    33.892,
+    35.302
+   ],
+   "regels": [
+    {
+     "nr": 274,
+     "scene": 63,
+     "start": 1.4,
+     "duur": 2.765,
+     "eind": 4.165,
+     "tekst": "In May, Judge Whitman Knapp handed out the sentences."
+    },
+    {
+     "nr": 275,
+     "scene": 63,
+     "start": 4.709,
+     "duur": 4.071,
+     "eind": 8.78,
+     "tekst": "Jimmy Coonan got seventy-five years, and a fine of one million dollars."
+    },
+    {
+     "nr": 276,
+     "scene": 63,
+     "start": 9.325,
+     "duur": 2.362,
+     "eind": 11.687,
+     "tekst": "His enforcer, James McElroy, got sixty."
+    },
+    {
+     "nr": 277,
+     "scene": 63,
+     "start": 12.231,
+     "duur": 1.194,
+     "eind": 13.425,
+     "tekst": "Billy Bokun got fifty."
+    },
+    {
+     "nr": 278,
+     "scene": 63,
+     "start": 13.97,
+     "duur": 2.149,
+     "eind": 16.119,
+     "tekst": "Edna, who'd carried the messages, got fifteen."
+    },
+    {
+     "nr": 279,
+     "scene": 64,
+     "start": 17.901,
+     "duur": 2.318,
+     "eind": 20.219,
+     "tekst": "That August, Kelly and Shannon turned themselves in."
+    },
+    {
+     "nr": 280,
+     "scene": 64,
+     "start": 20.763,
+     "duur": 3.302,
+     "eind": 24.065,
+     "tekst": "Shannon pleaded guilty to conspiracy, and Kelly chose a trial."
+    },
+    {
+     "nr": 281,
+     "scene": 64,
+     "start": 24.61,
+     "duur": 2.819,
+     "eind": 27.429,
+     "tekst": "He got fifty years too, and it was later cut to forty."
+    },
+    {
+     "nr": 282,
+     "scene": 64,
+     "start": 27.973,
+     "duur": 2,
+     "eind": 29.973,
+     "tekst": "The judge had a word for all this adjusting."
+    },
+    {
+     "nr": 283,
+     "scene": 64,
+     "start": 30.518,
+     "duur": 1.592,
+     "eind": 32.11,
+     "tekst": "He called it his table of values."
+    },
+    {
+     "nr": 284,
+     "scene": 65,
+     "start": 33.892,
+     "duur": 0.866,
+     "eind": 34.758,
+     "tekst": "It's an odd table."
+    },
+    {
+     "nr": 285,
+     "scene": 65,
+     "start": 35.302,
+     "duur": 3.783,
+     "eind": 39.085,
+     "tekst": "And it all started with one man going to prison for a murder he didn't commit."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 23,
+   "titel": "ONE MURDER",
+   "eersteRegel": 286,
+   "DUUR": 53.375,
+   "globaleStart": 1020.917,
+   "STEM": [
+    1.4,
+    5.053,
+    8.758,
+    12.887,
+    16.627,
+    20.464,
+    25.017,
+    28.756,
+    33.12,
+    37.064,
+    39.145,
+    41.522,
+    44.185,
+    47.596
+   ],
+   "regels": [
+    {
+     "nr": 286,
+     "scene": 66,
+     "start": 1.4,
+     "duur": 3.109,
+     "eind": 4.509,
+     "tekst": "And the murder of Michael Holly still wasn't finished with the courts."
+    },
+    {
+     "nr": 287,
+     "scene": 66,
+     "start": 5.053,
+     "duur": 3.16,
+     "eind": 8.213,
+     "tekst": "New York State had its own case, separate from the federal one."
+    },
+    {
+     "nr": 288,
+     "scene": 66,
+     "start": 8.758,
+     "duur": 2.347,
+     "eind": 11.105,
+     "tekst": "First it had convicted Featherstone, who didn't do it."
+    },
+    {
+     "nr": 289,
+     "scene": 67,
+     "start": 12.887,
+     "duur": 3.196,
+     "eind": 16.083,
+     "tekst": "Then it tried Kevin Kelly for the same murder, and he was acquitted."
+    },
+    {
+     "nr": 290,
+     "scene": 67,
+     "start": 16.627,
+     "duur": 3.292,
+     "eind": 19.919,
+     "tekst": "But the federal prosecutors used that murder against him anyway."
+    },
+    {
+     "nr": 291,
+     "scene": 67,
+     "start": 20.464,
+     "duur": 4.009,
+     "eind": 24.473,
+     "tekst": "He told the appeals court that this was unfair, and the court said it was legal."
+    },
+    {
+     "nr": 292,
+     "scene": 67,
+     "start": 25.017,
+     "duur": 1.957,
+     "eind": 26.974,
+     "tekst": "Two different governments can each have a turn."
+    },
+    {
+     "nr": 293,
+     "scene": 68,
+     "start": 28.756,
+     "duur": 3.819,
+     "eind": 32.575,
+     "tekst": "Next, the state wanted to try Billy Bokun, and there a state judge stopped it."
+    },
+    {
+     "nr": 294,
+     "scene": 68,
+     "start": 33.12,
+     "duur": 3.4,
+     "eind": 36.52,
+     "tekst": "He had already been convicted of exactly that, in the federal case."
+    },
+    {
+     "nr": 295,
+     "scene": 68,
+     "start": 37.064,
+     "duur": 1.536,
+     "eind": 38.6,
+     "tekst": "So look at the score in state court."
+    },
+    {
+     "nr": 296,
+     "scene": 68,
+     "start": 39.145,
+     "duur": 1.833,
+     "eind": 40.978,
+     "tekst": "The man who didn't do it was found guilty."
+    },
+    {
+     "nr": 297,
+     "scene": 68,
+     "start": 41.522,
+     "duur": 2.118,
+     "eind": 43.64,
+     "tekst": "The man who helped plan it was found not guilty."
+    },
+    {
+     "nr": 298,
+     "scene": 68,
+     "start": 44.185,
+     "duur": 2.867,
+     "eind": 47.052,
+     "tekst": "And the case against the man who pulled the trigger was thrown out."
+    },
+    {
+     "nr": 299,
+     "scene": 68,
+     "start": 47.596,
+     "duur": 3.989,
+     "eind": 51.585,
+     "tekst": "Only the driver, Kenneth Shannon, was convicted there for what he'd really done."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 24,
+   "titel": "WHO SET HIM UP",
+   "eersteRegel": 300,
+   "DUUR": 49.208333333333336,
+   "globaleStart": 1074.292,
+   "STEM": [
+    1.4,
+    3.66,
+    6.042,
+    8.311,
+    11.684,
+    15.82,
+    18.02,
+    19.534,
+    23.412,
+    26.607,
+    31.906,
+    33.652,
+    37.321,
+    40.249,
+    43.653
+   ],
+   "regels": [
+    {
+     "nr": 300,
+     "scene": 69,
+     "start": 1.4,
+     "duur": 1.716,
+     "eind": 3.116,
+     "tekst": "That leaves the question from the beginning."
+    },
+    {
+     "nr": 301,
+     "scene": 69,
+     "start": 3.66,
+     "duur": 1.837,
+     "eind": 5.497,
+     "tekst": "Who let Mickey Featherstone take the blame?"
+    },
+    {
+     "nr": 302,
+     "scene": 69,
+     "start": 6.042,
+     "duur": 1.725,
+     "eind": 7.767,
+     "tekst": "The short answer is everyone who knew."
+    },
+    {
+     "nr": 303,
+     "scene": 69,
+     "start": 8.311,
+     "duur": 2.828,
+     "eind": 11.139,
+     "tekst": "Billy Bokun knew, and so did Shannon, who drove him there."
+    },
+    {
+     "nr": 304,
+     "scene": 69,
+     "start": 11.684,
+     "duur": 2.354,
+     "eind": 14.038,
+     "tekst": "Kelly and Coonan knew too, according to the courts."
+    },
+    {
+     "nr": 305,
+     "scene": 70,
+     "start": 15.82,
+     "duur": 1.656,
+     "eind": 17.476,
+     "tekst": "Whether they planned it that way is harder."
+    },
+    {
+     "nr": 306,
+     "scene": 70,
+     "start": 18.02,
+     "duur": 0.969,
+     "eind": 18.989,
+     "tekst": "Featherstone was sure of it."
+    },
+    {
+     "nr": 307,
+     "scene": 70,
+     "start": 19.534,
+     "duur": 3.334,
+     "eind": 22.868,
+     "tekst": "Some accounts say the wig was chosen to make Bokun look like him."
+    },
+    {
+     "nr": 308,
+     "scene": 70,
+     "start": 23.412,
+     "duur": 2.65,
+     "eind": 26.062,
+     "tekst": "The court opinions I read only call it a disguise."
+    },
+    {
+     "nr": 309,
+     "scene": 70,
+     "start": 26.607,
+     "duur": 3.517,
+     "eind": 30.124,
+     "tekst": "I found no record of anybody being convicted of framing him."
+    },
+    {
+     "nr": 310,
+     "scene": 71,
+     "start": 31.906,
+     "duur": 1.202,
+     "eind": 33.108,
+     "tekst": "But they didn't have to plan it."
+    },
+    {
+     "nr": 311,
+     "scene": 71,
+     "start": 33.652,
+     "duur": 3.124,
+     "eind": 36.776,
+     "tekst": "All they had to do was stay quiet, and they were very good at that."
+    },
+    {
+     "nr": 312,
+     "scene": 71,
+     "start": 37.321,
+     "duur": 2.384,
+     "eind": 39.705,
+     "tekst": "And what it cost them is right there in the court record."
+    },
+    {
+     "nr": 313,
+     "scene": 71,
+     "start": 40.249,
+     "duur": 2.859,
+     "eind": 43.108,
+     "tekst": "The gang held together through prison, feuds and murders."
+    },
+    {
+     "nr": 314,
+     "scene": 71,
+     "start": 43.653,
+     "duur": 3.748,
+     "eind": 47.401,
+     "tekst": "The court says it lasted until people learned that Featherstone was talking."
+    }
+   ]
+  },
+  {
+   "hoofdstuk": 25,
+   "titel": "THE LIST",
+   "eersteRegel": 315,
+   "DUUR": 46.541666666666664,
+   "globaleStart": 1123.5,
+   "STEM": [
+    1.4,
+    3.329,
+    8.618,
+    13.241,
+    16.082,
+    21.569,
+    25.082,
+    27.813,
+    31.456,
+    35.842,
+    39.215,
+    43.55
+   ],
+   "regels": [
+    {
+     "nr": 315,
+     "scene": 72,
+     "start": 1.4,
+     "duur": 1.385,
+     "eind": 2.785,
+     "tekst": "Jimmy Coonan is still in prison."
+    },
+    {
+     "nr": 316,
+     "scene": 72,
+     "start": 3.329,
+     "duur": 4.744,
+     "eind": 8.073,
+     "tekst": "In twenty twenty-five, an appeals court turned down his latest attempt to get out early."
+    },
+    {
+     "nr": 317,
+     "scene": 72,
+     "start": 8.618,
+     "duur": 2.841,
+     "eind": 11.459,
+     "tekst": "His projected release date is in June, twenty thirty."
+    },
+    {
+     "nr": 318,
+     "scene": 73,
+     "start": 13.241,
+     "duur": 2.297,
+     "eind": 15.538,
+     "tekst": "Mickey Featherstone got five years of probation."
+    },
+    {
+     "nr": 319,
+     "scene": 73,
+     "start": 16.082,
+     "duur": 4.942,
+     "eind": 21.024,
+     "tekst": "He and Sissy went into witness protection, where nobody is supposed to recognize you."
+    },
+    {
+     "nr": 320,
+     "scene": 73,
+     "start": 21.569,
+     "duur": 1.731,
+     "eind": 23.3,
+     "tekst": "I do wonder what he did about the tattoo."
+    },
+    {
+     "nr": 321,
+     "scene": 74,
+     "start": 25.082,
+     "duur": 2.187,
+     "eind": 27.269,
+     "tekst": "And then there's the man this was supposed to be about."
+    },
+    {
+     "nr": 322,
+     "scene": 74,
+     "start": 27.813,
+     "duur": 3.098,
+     "eind": 30.911,
+     "tekst": "The Westies waited eight years to get even with Michael Holly."
+    },
+    {
+     "nr": 323,
+     "scene": 74,
+     "start": 31.456,
+     "duur": 3.842,
+     "eind": 35.298,
+     "tekst": "As far as the court record shows, he'd had one argument, and he'd survived it."
+    },
+    {
+     "nr": 324,
+     "scene": 74,
+     "start": 35.842,
+     "duur": 2.828,
+     "eind": 38.67,
+     "tekst": "They killed him for that, and let a friend go to prison for it."
+    },
+    {
+     "nr": 325,
+     "scene": 74,
+     "start": 39.215,
+     "duur": 3.791,
+     "eind": 43.006,
+     "tekst": "Of all the crimes in their file, Mickey Featherstone was innocent of that one."
+    },
+    {
+     "nr": 326,
+     "scene": 74,
+     "start": 43.55,
+     "duur": 1.187,
+     "eind": 44.737,
+     "tekst": "And it's the one that finished them."
+    }
+   ]
+  }
+ ]
+}
