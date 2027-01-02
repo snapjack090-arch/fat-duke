@@ -58,5 +58,14 @@ const BLAD = [
   () => { const s = 0.86, B = g(P.bokunGroot({ pruik: true, pruikR: -5, duister: 1 }), { y: 300, s }) + g(P.losseArm({ lijn: 0.6, van: 150, hand: 'greep' }), { x: -235, y: -130, s: 2 }) + g(P.losseArm({ lijn: 0.6, van: 35, hand: 'greep' }), { x: 235, y: -150, s: 2 }); const d = D.decorK({ spiegel: B }); return T.camera(d.achter + d.tafel, { z: 1.45, cx: 960, cy: 260, naarY: 470 }) + D.VIGNET; },
   () => { const B = g(P.bokunGroot({ wijnvlek: 0.5 }), { y: 300, s: 0.86 }) + g(P.losseArm({ lijn: 0.6, van: 55, hand: 'greep', vast: V.spons() }), { x: 170, y: 120, s: 1.9 }); const d = D.decorK({ spiegel: B }); return T.camera(d.achter + d.tafel, { z: 2.1, cx: 1090, cy: 470, naarX: 960, naarY: 500 }) + D.VIGNET; },
   () => { const B = g(P.bokunGroot({ wijnvlek: 0, snorK: 0.72 }), { y: 300, s: 0.86 }) + g(V.potlood({ kleur: 'bruin' }), { x: 36, y: 176, s: 1.5, r: 62 }) + g(P.losseArm({ lijn: 0.6, van: 40, hand: 'schrijf' }), { x: 210, y: 186, s: 1.9 }); const d = D.decorK({ spiegel: B }); return T.camera(d.achter + d.tafel, { z: 2.3, cx: 985, cy: 540, naarX: 960, naarY: 480 }) + D.VIGNET; },
+  // 30 de postbode en twee brievenbussen (regel 23-25)
+  () => { const d = D.decorC({ t: 2, bord: false }); return T.camera(d.achter + d.voor, { z: 1.5, cx: 860, cy: 640, naarX: 960, naarY: 560 }) + g(V.brievenbussen({ post: [1, 0], klep: [0, 1] }), { x: 1260, y: 900, s: 1.15 }) + g(P.postbode({ draai: 0.5, l: [-60, -520], r: [150, -560], handL: 'greep', handR: 'greep', vastR: V.brief(), kop: { look: 0.9, liftR: 1 } }), { x: 800, y: 1010, s: 0.8 }) + D.VIGNET; },
+  // 31 man plakt het bord, dichtbij van achteren; 32 bord valt
+  () => { const d = D.decorC({ t: 2, bord: V.clinton({ krul: 0 }) }); return T.camera(d.achter + d.bord + g(V.ladder({ h: 330 }), { x: 1352, y: 884, s: 0.8 }) + g(P.plakker({ rug: true, l: [-190, -680], r: [190, -680], handL: 'plat', handR: 'plat' }), { x: 1352, y: 790, s: 0.38 }), { z: 2, cx: 1330, cy: 520, naarX: 960, naarY: 520 }) + D.VIGNET; },
+  () => { const d = D.decorC({ t: 2 }); return T.camera(d.achter + d.bord + g(V.clinton({ krul: 0.5 }), { x: 1400, y: 720, s: 0.84, r: 24 }) + d.voor, { z: 1.6, cx: 1352, cy: 600, naarX: 1060, naarY: 540 }) + D.VIGNET; },
+  // 33-35 de uitvouwbeweging: uitrol, halverwege het inzoomen, huizen half omhoog
+  () => D.decorE({ zicht: D.ZICHT.eiland, uitrol: 0.85 }).achter + D.VIGNET,
+  () => D.decorE({ zicht: D.zichtMix(D.ZICHT.eiland, D.ZICHT.wijk, 0.5), grens: [1, 0.4, 0, 0] }).achter + D.VIGNET,
+  () => D.decorE({ grens: [1, 1, 1, 1], huizen: 0.5, vul: 0.6 }).achter + D.VIGNET,
 ];
 export const frame = (t) => kader(BLAD[Math.floor(t)](t), D.DEFS_WEST, FORMAAT);
