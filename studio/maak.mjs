@@ -9,7 +9,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 const [, , src, snd, out, jobs = Math.max(1, Math.floor(os.cpus().length / 2))] = process.argv;
 const FPS = 24, ffmpeg = process.env.FFMPEG ?? 'ffmpeg';
 const render = path.join(path.dirname(fileURLToPath(import.meta.url)), 'render.mjs');
-const run = (cmd, args) => new Promise((ok, fout) => spawn(cmd, args, { stdio: 'inherit' }).on('error', fout).on('close', (c) => (c ? fout(new Error(`${path.basename(cmd)} stopte met code ${c}`)) : ok())));
+const run = (cmd, args) => new Promise((ok, fout) => spawn(cmd, args, { stdio: 'inherit' }).on('error', fout).on('close', (c, sig) => (c === 0 ? ok() : fout(new Error(`${path.basename(cmd)} stopte met ${sig ?? `code ${c}`}`)))));
 
 const { DUUR } = await import(pathToFileURL(path.resolve(src)));
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'fatduke-'));

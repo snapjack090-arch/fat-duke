@@ -13,11 +13,14 @@ Onderwerp op verzoek van de eigenaar (1 januari 2027): een Ierse misdaadgroep in
 ## Ontwerp en hoofdstukken (nachtploeg)
 - [x] `bron/tijdplan.json` (ongeveer 19,5 minuten; `python3 bron/tijdplan.py`)
 - [x] ontwerp voor hoofdstuk 1 en 2 met `bron/ontwerp-gids.md`
-- [ ] hoofdstuk 1
-- [ ] hoofdstuk 2
+- [x] hoofdstuk 1 (49 s, gecontroleerd)
+- [x] hoofdstuk 2 (54 s, gecontroleerd)
+- [ ] ontwerp deel 2: alles voor hoofdstuk 3-25
+- [ ] hoofdstuk 3-25, hooguit 7 per nacht
+- [ ] thumbnail en verslag
 
 ## Volgende stap
-Nachtploeg: ontwerp deel 1 afmaken (zie lijst hierboven).
+Nachtploeg: ontwerp deel 2 (stap 2 in `producties/werkwijze.md`). Zie `bron/ontwerp-gids.md`.
 
 ## Keuzes van de nachtploeg
 - 2 januari: stiltes zo gekozen dat de video ongeveer 19,5 minuten wordt; na elke scène minstens 1,8 s, zodat het ene effect buiten de stem valt.
@@ -30,3 +33,13 @@ Pas `bron/verhaal.txt` of `bron/kop.md` aan en draai `node producties/2027-01-01
 2. **Geen geweld in beeld en geen grappen over slachtoffers.** Dit zijn echte moorden.
 3. Niets overnemen uit de tv-serie The Westies (2026) en geen gelijkenis zoeken met echte foto's.
 4. De video moet minstens 15 minuten duren.
+
+- 2 januari: de kaart in hoofdstuk 2 ligt op zijn kant (uptown rechts, Hudson boven). De omtrek van Manhattan is uit het hoofd getekend en dus bij benadering.
+- 2 januari: kleine eigen beeldgrappen die niet in de tabel staan (huurkazerne onder een stolp, twee brievenbussen M. SPILLANE). Scène 5 heeft meer shots dan het ene stille totaalbeeld uit het script.
+- 2 januari: `studio/maak.mjs` meldde "klaar" als een renderproces crashte en er beelden ontbraken. Hersteld. De oorzaak van de crash was een uitsnede die helemaal buiten beeld viel.
+
+## Zwakke punten hoofdstuk 1 en 2
+- Alleen gemeten, niet met het oor beluisterd (effecten, muziek en stem).
+- H1: het uitstappen uit de auto is stijf en kort; rond 25-26 s alleen dak en lucht.
+- H2: de arm van de plakker strijkt niet overtuigend over het bord; de arm met het potlood is lang; veel leeg donker beeld rond het eerste paneel (ongeveer 34 s).
+- De personages voor latere hoofdstukken zijn eerste versies en moeten in ontwerp deel 2 verfijnd worden.
