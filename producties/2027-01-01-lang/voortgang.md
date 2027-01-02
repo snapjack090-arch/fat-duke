@@ -12,7 +12,7 @@ Onderwerp op verzoek van de eigenaar (1 januari 2027): een Ierse misdaadgroep in
 
 ## Ontwerp en hoofdstukken (nachtploeg)
 - [x] `bron/tijdplan.json` (ongeveer 19,5 minuten; `python3 bron/tijdplan.py`)
-- [ ] ontwerp voor hoofdstuk 1 en 2 met `bron/ontwerp-gids.md`
+- [x] ontwerp voor hoofdstuk 1 en 2 met `bron/ontwerp-gids.md`
 - [ ] hoofdstuk 1
 - [ ] hoofdstuk 2
 
