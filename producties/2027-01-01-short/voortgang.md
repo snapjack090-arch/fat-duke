@@ -1,4 +1,4 @@
-STATUS: stem-klaar
+STATUS: tekenen-klaar
 
 # Short: de schapenpaniek van Oxfordshire (1888)
 
@@ -7,8 +7,10 @@ STATUS: stem-klaar
 
 - Feitencontrole en stem (pc-ploeg, 1 januari 2027): uitslag in `onderzoek.md`, 12 regels in `bron/stem/kort/`, samen 25,7 seconden zonder pauzes. Gemeten op lengte, tempo, volume en afkappen, niet met het oor beluisterd.
 
+- `short-1.mp4` en `verslag.md` (ochtendploeg, 2 januari 2027, getekend door de animator)
+
 ## Volgende stap
-Ochtendploeg: de short tekenen op de lengtes in `bron/stem/kort/duren.json`. Lees ook de aanwijzingen onderaan het script.
+Pc-ploeg: `short-1.mp4` klaarzetten; titel, beschrijving en tags staan in `verslag.md`.
 
 ## Keuzes
 - Minder geluidseffecten, op verzoek van de eigenaar. Zie de aanwijzingen onderaan het script.
@@ -16,3 +18,4 @@ Ochtendploeg: de short tekenen op de lengtes in `bron/stem/kort/duren.json`. Lee
 - Eén short, geen hoofdvideo: de drie shorts en vier afgevallen onderwerpen uit de agentbestanden gelden hier niet.
 - Het jaartal van de latere paniek staat niet in de tekst. Het gebeurde twee keer opnieuw: in 1889 en in 1893.
 - De donkerte is gebracht als verdenking van een natuurkenner, niet als bewezen oorzaak.
+- "CLEARED" valt vlak na de zin in plaats van op "couldn't", zodat de klap de stem niet raakt.
