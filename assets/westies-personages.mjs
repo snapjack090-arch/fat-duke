@@ -3,7 +3,7 @@
 // Basis voor iedereen: figuur({ bouw, dracht, kleuren, kop-opties, ...houding }). De vaste personages zijn instellingen daarvan.
 import { p, f, o, line, ell, g, lerp, clamp, prog, text, silhouet, INK } from './teken.mjs';
 import { mens, arm, hand, ledemaat, ogen, brauwen, mondje, GREEP, STAP, aanTafel } from './spoor-figuur.mjs';
-import { KW, zonnebril, uitsnede } from './westies-voorwerpen.mjs';
+import { KW, zonnebril, snij, veelhoek } from './westies-voorwerpen.mjs';
 export { aanTafel, silhouet, STAP };
 
 export const HUID = { licht: ['#efc3a2', '#b27a5e'], roze: ['#eeb298', '#a8604f'], midden: ['#d9a077', '#8f583d'], donker: ['#8f5f45', '#52301f'], olijf: ['#cfa070', '#805435'] };
@@ -52,6 +52,9 @@ const HOOFDDEKSEL = {
 };
 const HOEDKLEUR = { vilt: [KW.hoed, KW.hoedS, '#1d1526'], pet: ['#6f6a5c', '#3c3930'], klep: ['#35618a', '#1c3552'], gleuf: ['#6b6878', '#3a3848', '#221d2b'], helm: ['#f0b32e', '#9c6614'], post: ['#3f5f8a', '#203452', '#182640'] };
 
+// Opengesperde ogen (wide boven 0,5): ronder wit, kleine pupil
+const groot = (x, y, { look = 0, lookY = 0.4, wide = 1 }, s) => [-1, 1].map((z) => { const h = 14 + 8 * wide, c = z * x; return p([[c - 20, y - h * 0.35], [c - 11, y - h], [c + 11, y - h], [c + 20, y - h * 0.35], [c + 15, y + h * 0.62], [c - 15, y + h * 0.62]], z < 0 ? '#fbf5e6' : '#ddd2be', 4.5) + ell(c + look * 8, y - h * 0.2 + (lookY - 0.4) * 10, 6, 6.5, INK) + line([[c - 12, y + h * 0.62 + 7], [c + 12, y + h * 0.62 + 7]], 3, s); }).join('');
+
 // ---------- Hoofd ----------
 // vorm: w (halve breedte), kin (halve kinbreedte), rond (extra zachte hoek in de kaak), lang (kaak langer)
 // kapsel, haar, hoed, hoedkleur, bril, zonnebril 0..1 (schuift van boven op zijn plek), pruik (true: kapsel wordt de pruik), pruikR (graden scheef)
@@ -76,17 +79,15 @@ export function hoofd({ draai = 0, mond = 0, open = 0, huid = 'licht', haar = 'b
   const schaduw = [...(naam === 'kaal' ? [[16 + q, -227], [22, -227], [w - 7, -208], [w, -176]] : [[22 + q, -186], [w, -186]]), [w + 3, -100], ...(rond ? [[w - 1 + q * 0.2, -44 + j], [w - 18 + q * 0.3, -12 + j], [kin * 0.7 + q * 0.5, 8 + j]] : [[w - 5 + q * 0.2, -38 + j], [kin + q * 0.5, 5 + j]]), [8 + q, 5 + j], [34 + q, -40], [34 + q, -104]];
   const wv = wijnvlek > 0.01 ? f([[-w + 3, -84], [-w + 15, -92], [-28, -84], [-22, -66], [-30, -48], [-44, -40], [-w + 7, -50]], '#b0405a', wijnvlek) + f([[-w + 12, -40], [-w + 20, -42], [-w + 18, -32]], '#b0405a', wijnvlek) : '';
   const bl = haar.endsWith('blond'), BR = brauwen(29, -133, 20, hoed ? 9 : 11, bl ? HAAR[haar][1] : HAAR[haar][0], e, bl ? '#6e5322' : HAAR[haar][1]);
-  const gez = g((bedekt ? '' : ogen(28, -108, oog[0], oog[1], { ...e, ...(wallen ? { lid: Math.max(e.lid ?? 0, 0.34) } : {}) }, { huid: s, schuin: 1, sw: 6.5 })) + (wallen && !bedekt ? [-1, 1].map((z) => line([[z * 28 - 13, -90], [z * 28, -86], [z * 28 + 12, -90]], 3.5, s)).join('') : '') + (naam === 'veer' ? '' : BR) +
+  const gez = g((bedekt ? '' : (e.wide ?? 0) > 0.5 && !(e.blink > 0.5) ? groot(28, -106, e, s) : ogen(28, -108, oog[0], oog[1], { ...e, ...(wallen ? { lid: Math.max(e.lid ?? 0, 0.34) } : {}) }, { huid: s, schuin: 1, sw: 6.5 })) + (wallen && !bedekt ? [-1, 1].map((z) => line([[z * 28 - 13, -90], [z * 28, -86], [z * 28 + 12, -90]], 3.5, s)).join('') : '') + (naam === 'veer' ? '' : BR) +
     (sproeten ? [[-36, -80], [-26, -72], [-44, -70], [36, -80], [46, -72]].map(([x, y]) => ell(x, y, 3, 3, s)).join('') : '') + (stoppels ? f([[-44, -30 + j], [-28, -44], [32, -44], [46, -30 + j], [30, 2 + j], [-30, 2 + j]], s, 0.45) : '') +
     f([[2, -106], [13, -98], [22 * neus + 2, -64], [0, -55]], s) + line([[3, -96], [-11 * neus, -64], [-4, -55], [10, -55], [22 * neus + 2, -64]], 5) +
     (lippen && open < 0.15 ? p([[-19, -21 + j * 0.4 - mond * 3], [-5, -28 + j * 0.4], [1, -25 + j * 0.4], [7, -28 + j * 0.4], [21, -21 + j * 0.4 - mond * 3], [8, -13 + j * 0.4], [-6, -13 + j * 0.4]], '#b8434e', 4) : mondje(1, -19 + j * 0.3, 20, { mond, open })) + (S[snor] ? S[snor]() : '') + line([[-9, -3 + j], [11, -3 + j]], 3.5, s) +
     (lijnen ? [-1, 1].map((z) => line([[z * 26, -60], [z * 34, -34]], 3.5, s)).join('') : '') +
     (bril ? [-1, 1].map((z) => (bril === 'half' ? line([[z * 29 - 20, -96], [z * 29 - 15, -80], [z * 29 + 15, -80], [z * 29 + 20, -96]], 4.5, '#d9b25a') + line([[z * 29 - 20, -96], [z * 29 + 20, -96]], 4.5, '#d9b25a') : `<polygon points="${[[-23, -17], [23, -17], [25, 6], [14, 18], [-14, 18], [-25, 6]].map(([x, y]) => `${z * 29 + x},${-106 + y}`).join(' ')}" fill="#dff1f2" fill-opacity="0.16" stroke="#3c2a22" stroke-width="5" stroke-linejoin="round"/>`)).join('') + line([[-6, -104], [6, -104]], 4.5, bril === 'half' ? '#d9b25a' : '#3c2a22') : ''), { x: q });
   const ZB = zb > 0 ? g(zonnebril(), { x: q * 1.1, y: lerp(-230, -106, zb), s: 0.72, op: zb < 0.15 ? zb / 0.15 : 1 }) + (bedekt && Math.abs(q) < 99 ? [-1, 1].map((z) => line([[z * 64 + q * 1.1, -122], [z * (w + 3) - q * 0.3, -116]], 6)).join('') : '') : '';
-  return g(achter, { r: pruik ? pruikR : 0 }) + oor(-1) + oor(1) + f(face, v) + uitknip(face, wv) + f(schaduw, s) + (hoed ? f([[-w, -186], [w, -186], [w + 2, -128], [-w - 2, -124]], s, 0.85) : '') + o(face, 6) + (zb ? gez + ZB : gez) + g(voor, { r: pruik ? pruikR : 0 }) + (naam === 'veer' ? g(BR, { x: q }) : '') + HD;
+  return g(achter, { r: pruik ? pruikR : 0 }) + oor(-1) + oor(1) + f(face, v) + wv + f(schaduw, s) + (hoed ? f([[-w, -186], [w, -186], [w + 2, -128], [-w - 2, -124]], s, 0.85) : '') + o(face, 6) + (zb ? gez + ZB : gez) + g(voor, { r: pruik ? pruikR : 0 }) + (naam === 'veer' ? g(BR, { x: q }) : '') + HD;
 }
-let nr = 0;
-const uitknip = (pt, svg) => { if (!svg) return ''; const id = `wh${++nr}`; return `<clipPath id="${id}"><polygon points="${pt.map((q) => q.join(',')).join(' ')}"/></clipPath><g clip-path="url(#${id})">${svg}</g>`; };
 
 // ---------- Kleding ----------
 const BOUW = {
@@ -132,7 +133,7 @@ export function figuur({ bouw = 'gewoon', dracht = 'overhemd', jas = 'groen', on
     const q = d * 15, t = [[-36, -T], [36, -T], [w - 12, -T + 24], [w, -T + 72], [m, -T * 0.32], [m + 4, 12], [-m - 4, 12], [-m, -T * 0.32], [-w, -T + 72], [-w + 12, -T + 24]];
     const nek = p([[-28, -T - 36], [28, -T - 36], [34, -T + 6], [q * 0.5, -T + 30], [-34, -T + 6]], hv[1], 5), basis = f(t, K[0]) + f([[28 + q, -T], [36, -T], [w - 12, -T + 24], [w, -T + 72], [m, -T * 0.32], [m + 4, 12], [32 + q, 12]], K[1]);
     if (rug) return nek + basis + line([[q, -T + 20], [q, 6]], 4, K[1]) + (lang ? '' : line([[-m, -18], [m, -18]], 4)) + rand(t, lang) + (dracht === 'spijker' ? line([[-w + 12, -T + 80], [w - 12, -T + 80]], 4, K[2]) : '') + p([[-44, -T - 12], [44, -T - 12], [52, -T + 12], [-52, -T + 12]], K[0], 5);
-    return basis + (dracht === 'coltrui' ? '' : nek) + uitknip([[-w - 20, -T - 60], [w + 20, -T - 60], [w + 20, 40], [-w - 20, 40]], (jurk ? jurkLijf : DRACHT[dracht])(T, w, m, q, K, K2, x)) + rand(t, lang);
+    return basis + (dracht === 'coltrui' ? '' : nek) + (jurk ? jurkLijf : DRACHT[dracht])(T, w, m, q, K, K2, x) + rand(t, lang);
   };
   const L = B.H * { pak: 0.3, regenjas: 0.62, toga: 0.86 }[dracht], split = dracht === 'pak' ? 0.34 : 0.12;
   const pand = lang ? (d, zw, y) => { const z = zw * 16, v = [[-m, y - 4], [m, y - 4], [m + 22 + z, y + L], [14 + z, y + L + 4], [4, y + L * split], [-4, y + L * split], [-14 + z, y + L + 4], [-m - 22 + z, y + L]]; return f(v, K[0]) + f([[30, y - 4], [m, y - 4], [m + 22 + z, y + L], [14 + z, y + L + 4], [4, y + L * split]], K[1]) + o(v) + f([[-m + 1, y - 10], [30, y - 10], [30, y + 4], [-m + 1, y + 4]], K[0]) + f([[30, y - 10], [m - 1, y - 10], [m - 1, y + 4], [30, y + 4]], K[1]); } : undefined;
@@ -220,11 +221,12 @@ const BUURT = [
 export const buurt = (i = 0, P = {}) => figuur({ ...BUURT[((i % 6) + 6) % 6], ...P });
 
 // ---------- Losse arm van buiten beeld: kort en gebogen ----------
+// lijn: dikte van de contour; gebruik 0.6 als de arm op s 1.8 of groter staat
 // wie: bokun | featherstone | getuige0 | getuige1 | plakker | kaart (roodgestreepte mouw die het potlood houdt) | pak. De greep komt op (0,0); van: hoek waar de arm vandaan komt (0 rechts, 90 onder, 180 links, 270 boven)
 const MOUW = { bokun: ['wijn', 'roze', 32], featherstone: ['spijker', 'licht', 28], getuige0: ['mosterd', 'midden', 34], getuige1: ['paars', 'donker', 24], plakker: ['camel', 'roze', 27], kaart: ['petrol', 'midden', 30], pak: ['marine', 'licht', 31], shannon: ['bruin', 'midden', 38], coonan: ['grijs', 'roze', 40] };
-export function losseArm({ wie = 'bokun', van = 60, hand: soort = 'greep', vast = '', knik = 1, hr = 0, duim = 1 } = {}) {
-  const [c, h, aw] = MOUW[wie], K = kl(c), S = { l1: 620, l2: 122, aw: aw * 1.15, pw: aw * 0.66, hs: aw / 29, mouw: [K[0], K[1]], huid: HUID[h], manchet: ['pak', 'plakker'].includes(wie) ? ['#f2ecdd', '#aba593'] : [K[1], K[1]], ml: 15 }, a = (van * Math.PI) / 180, l2 = S.l2 + GREEP * S.hs, e = a - knik * 0.5, b = a + knik * 0.18, ex = Math.cos(e) * l2, ey = Math.sin(e) * l2, sx = ex + Math.cos(b) * S.l1, sy = ey + Math.sin(b) * S.l1;
-  return arm(S, Math.cos(a) >= 0 ? 1 : -1, [sx, sy], [0, 0], { hand: soort, vast, hr, duim, buig: (ex - sx) * (0 - sy) - (ey - sy) * (0 - sx) > 0 ? -1 : 1 });
+export function losseArm({ lijn = 1, wie = 'bokun', van = 60, hand: soort = 'greep', vast = '', knik = 1, hr = 0, duim = 1 } = {}) {
+  const [c, h, aw] = MOUW[wie], K = kl(c), S = { l1: 1100, l2: 122, aw: aw * 1.15, pw: aw * 0.66, hs: aw / 29, mouw: [K[0], K[1]], huid: HUID[h], manchet: ['pak', 'plakker'].includes(wie) ? ['#f2ecdd', '#aba593'] : [K[1], K[1]], ml: 15 }, a = (van * Math.PI) / 180, l2 = S.l2 + GREEP * S.hs, e = a - knik * 0.5, b = a + knik * 0.18, ex = Math.cos(e) * l2, ey = Math.sin(e) * l2, sx = ex + Math.cos(b) * S.l1, sy = ey + Math.sin(b) * S.l1;
+  return dun(arm(S, Math.cos(a) >= 0 ? 1 : -1, [sx, sy], [0, 0], { hand: soort, vast, hr, duim, buig: (ex - sx) * (0 - sy) - (ey - sy) * (0 - sx) > 0 ? -1 : 1 }), lijn);
 }
 
 // Maakt lijnen dunner van iets dat groot getekend wordt (zodat ze bij de rest van het beeld passen)
@@ -239,23 +241,22 @@ export function bokunGroot({ spiegel = true, wijnvlek = 1, pruik = false, pruikR
   const [v, s] = HUID.roze, K = STOF.wijn, [h, hs, hl] = HAAR.bruin, [c, cs, cl] = HAAR.pruik, kin = [[204, -150], [158, -48], [92, 16], [-92, 16], [-158, -48], [-204, -150]], face = [[-202, -600], [202, -600], [216, -330], ...kin, [-216, -330]];
   const oor = (z) => p([[z * 206, -390], [z * 262, -412], [z * 274, -350], [z * 250, -262], [z * 206, -246]], z < 0 ? v : s, 8) + line([[z * 226, -374], [z * 250, -378], [z * 240, -310]], 6, z < 0 ? s : '#7a4035');
   const vlek = [[-206, -318], [-168, -334], [-112, -306], [-92, -248], [-118, -196], [-160, -166], [-198, -196]], oh = 46 * (1 - blink), lx = look * 20;
-  const oog = (z) => { const x = z * 92, t = -374 + 20 * blink; return blink > 0.6 ? line([[x - 54, -346], [x, -336], [x + 54, -346]], 9) : uitsnede([[x - 54, t + 6], [x - 30, t - 6], [x + 34, t - 6], [x + 56, t + 8], [x + 40, t + oh], [x - 36, t + oh]], rectSvg(x - 60, t - 10, 120, 70, z < 0 ? '#f6efdf' : '#cdbfae') + ell(x + lx, t + 18 + lookY * 12, 23, 24, '#6b4a2c') + ell(x + lx, t + 18 + lookY * 12, 11, 12, INK) + ell(x + lx - 9, t + 9 + lookY * 12, 5, 5, '#fff8e6')) + line([[x - 58, t + 10], [x - 32, t - 6], [x + 36, t - 6], [x + 60, t + 10]], 11) + line([[x - 34, t + oh + 1], [x + 38, t + oh + 1]], 5, z < 0 ? s : '#7a4035') + line([[x - 42, t - 24], [x + 40, t - 24]], 5, z < 0 ? s : '#7a4035'); };
+  const oog = (z) => { const x = z * 92, t = -374 + 20 * blink; return blink > 0.6 ? line([[x - 54, -346], [x, -336], [x + 54, -346]], 9) : f([[x - 54, t + 6], [x - 30, t - 6], [x + 34, t - 6], [x + 56, t + 8], [x + 40, t + oh], [x - 36, t + oh]], z < 0 ? '#f6efdf' : '#cdbfae') + [[23, '#6b4a2c'], [11, INK]].map(([r, c]) => f(snij(snij(veelhoek(x + lx, t + 18 + lookY * 12, r, 18), t - 2), t + oh - 1, -1), c)).join('') + ell(x + lx - 9, t + 9 + lookY * 12, 5, 5, '#fff8e6') + line([[x - 58, t + 10], [x - 32, t - 6], [x + 36, t - 6], [x + 60, t + 10]], 11) + line([[x - 34, t + oh + 1], [x + 38, t + oh + 1]], 5, z < 0 ? s : '#7a4035') + line([[x - 42, t - 24], [x + 40, t - 24]], 5, z < 0 ? s : '#7a4035'); };
   const wenk = (z) => { const x = z * 94, i = -428 + brow * 20, u = -440 - brow * 12; return p([[x - z * 58, i - 12], [x + z * 10, u - 18], [x + z * 64, u + 8], [x + z * 8, u + 10], [x - z * 56, i + 12]], z < 0 ? h : hs, 5); };
   let u = p([[-104, -60], [104, -60], [128, 120], [0, 200], [-128, 120]], s, 8) + f([[-100, 20], [100, 20], [118, 70], [0, 92], [-118, 70]], '#7a4035');
   u += p([[-470, 330], [-430, 190], [-170, 96], [0, 300], [170, 96], [430, 190], [470, 330]], K[0], 9) + f([[120, 200], [170, 100], [428, 194], [464, 330], [110, 330]], K[1]) + p([[-96, 150], [0, 196], [96, 150], [60, 330], [-60, 330]], '#eadfc4', 7) + p([[-176, 70], [-120, 50], [-8, 250], [-70, 306], [-214, 150]], K[2], 9) + p([[176, 70], [120, 50], [8, 250], [70, 306], [214, 150]], K[0], 9);
   if (pruik) u += g(p([[-250, -520], [250, -520], [318, -300], [300, 40], [236, 0], [200, 74], [140, -40], [-140, -40], [-200, 74], [-236, 0], [-300, 40], [-318, -300]], cs, 9), { r: pruikR, y: -pruikY });
   u += oor(-1) + oor(1) + f(face, v) + f([[104, -600], [202, -600], [216, -330], [204, -150], [158, -48], [92, 16], [34, 16], [116, -120], [104, -350]], s);
-  if (wijnvlek > 0.01) { const y = lerp(-334, -166, wijnvlek); u += uitsnede(vlek, rectSvg(-216, -340, 130, y + 340, '#b0405a') + f([[-216, y - 1], [-80, y - 1], [-96, y + 12], [-130, y + 5], [-160, y + 15], [-216, y + 6]], '#b0405a')); }
-  if (wijnvlek < 0.99) { const y = lerp(-334, -166, wijnvlek); u += uitsnede(vlek.map(([x, q]) => [x * 1.06 + 8, q * 1.02 + 4]), f([[-230, y + 10], [-80, y + 6], [-80, -150], [-230, -150]], '#f6c8ae', 0.75)); }
-  u += oog(-1) + oog(1) + wenk(-1) + wenk(1) + f([[8, -350], [36, -330], [72, -214], [4, -178]], s) + line([[10, -312], [-30, -212], [-10, -180], [34, -180], [74, -208]], 9) + line([[-52, -160], [-62, -120]], 6, s) + line([[66, -160], [78, -120]], 6, '#7a4035');
+  if (wijnvlek > 0.01) { const y = lerp(-334, -166, wijnvlek); u += f(snij(vlek, y, -1), '#b0405a'); }
+  if (wijnvlek < 0.99) { const y = lerp(-334, -166, wijnvlek); const d = snij(vlek.map(([x, q]) => [x * 1.02 + 5, q * 1.02 + 4]), y); if (d.length > 2) u += f(d, '#f6c8ae', 0.75); }
+  u += oog(-1) + oog(1) + (hoed && bril > 0.9 ? '' : wenk(-1) + wenk(1)) + f([[8, -350], [36, -330], [72, -214], [4, -178]], s) + line([[10, -312], [-30, -212], [-10, -180], [34, -180], [74, -208]], 9) + line([[-52, -160], [-62, -120]], 6, s) + line([[66, -160], [78, -120]], 6, '#7a4035');
   u += f([[-52, -72 - mond * 8], [-14, -88], [4, -80], [22, -88], [62, -72 - mond * 8], [30, -48], [-22, -48]], '#c4705f') + line([[-64, -72 - mond * 14], [-30, -70 + mond * 3], [36, -70 + mond * 3], [74, -72 - mond * 14]], 9) + line([[-26, -34], [34, -34]], 6, s) + line([[-20, -2], [26, -2]], 6, s);
   if (snorK > 0.01) { const deel = (a, b, k) => Array.from({ length: 6 }, (_, i) => { const q = (i / 5) * k; return [lerp(a[0], b[0], q), lerp(a[1], b[1], q) - Math.sin(q * Math.PI * 0.8) * 13]; }); u += line(deel([-84, -112], [-6, -140], clamp(snorK * 2)), 14, '#2b1a16') + (snorK > 0.5 ? line(deel([92, -112], [22, -140], clamp(snorK * 2 - 1)), 14, '#2b1a16') : ''); }
   u += line(face, 9) + line([face[face.length - 1], face[0]], 9);
+  if (duister > 0.01) { const y = lerp(-600, -250, duister); u += f([[-200, -600], [200, -600], [214, Math.min(y, -330)], [lerp(214, 209, duister), y], [-lerp(214, 209, duister), y + 18], [-214, Math.min(y, -330)]], '#1a1024', 0.93); }
   if (pruik) u += g(p([[-300, 36], [-326, -210], [-300, -430], [-214, -612], [-70, -716], [104, -716], [232, -606], [306, -430], [328, -206], [300, 36], [252, -30], [212, 40], [196, -190], [202, -380], [132, -470], [60, -430], [0, -496], [-90, -412], [-156, -456], [-204, -360], [-198, -180], [-214, 40], [-252, -30]], c, 10) + f([[96, -708], [102, -710], [226, -602], [298, -428], [318, -206], [296, 10], [254, -44], [216, 10], [204, -190], [210, -388], [146, -480], [72, -446], [130, -600]], cs) + [[[-64, -704], [-150, -560], [-130, -470]], [[-240, -560], [-290, -340], [-276, -90]], [[30, -706], [70, -570], [50, -470]], [[-236, -400], [-246, -200]], [[-270, -240], [-262, -60]]].map((l) => line(l, 7, cs)).join('') + f([[-196, -600], [-84, -690], [-106, -612], [-236, -488]], cl), { r: pruikR, y: -pruikY });
   else u += p([[-214, -380], [-232, -540], [-196, -660], [-60, -712], [130, -700], [216, -620], [234, -520], [214, -380], [196, -500], [150, -570], [-40, -590], [-170, -560], [-196, -500]], h, 10) + f([[90, -698], [128, -694], [210, -616], [226, -518], [213, -420], [200, -506], [156, -578], [60, -584]], hs) + f([[-180, -640], [-60, -696], [-40, -654], [-196, -580]], hl);
-  if (duister > 0.01) u += uitsnede([[-340, -760], [340, -760], [340, lerp(-620, -238, duister)], [-340, lerp(-620, -270, duister)]], f(face, '#1a1024', 0.82) + [-1, 1].map((z) => f([[z * 206, -412], [z * 274, -412], [z * 274, -240], [z * 206, -240]], '#1a1024', 0.82)).join(''));
   if (bril > 0.01) u += g(dun(zonnebril(), 0.55), { y: lerp(-760, -350, bril), s: 2.3, op: clamp(bril * 6) }) + (bril > 0.98 ? [-1, 1].map((z) => line([[z * 206, -400], [z * 240, -384]], 12)).join('') : '');
   if (hoed) u += g(p([[-236, -520], [-214, -760], [-120, -826], [0, -780], [120, -826], [214, -760], [236, -520]], KW.hoed, 10) + f([[60, -796], [120, -820], [207, -754], [226, -526], [96, -526]], KW.hoedS) + p([[-240, -610], [240, -610], [246, -520], [-246, -520]], '#1d1526', 8) + p([[-400, -516], [-240, -548], [240, -548], [400, -516], [300, -462], [-300, -462]], KW.hoed, 10) + f([[90, -540], [240, -540], [376, -514], [294, -470], [110, -470]], KW.hoedS) + line([[-176, -740], [-190, -650]], 9, '#6f6482'), { y: -hoedY, r: hoedR }) + (hoedY < 20 ? f([[-202, -462], [202, -462], [208, -420], [-208, -405]], '#1a1024', 0.45) : '');
   return g(u, { sx: spiegel ? -1 : 1, r: kr });
 }
-const rectSvg = (x, y, b, h, c) => `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${b}" height="${Math.max(0, h).toFixed(1)}" fill="${c}"/>`;

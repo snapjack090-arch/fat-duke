@@ -65,7 +65,7 @@ export function brandtrap(x, y, n, hv, { licht = 'dag', b = 250 } = {}) {
 }
 // Huurkazerne of pakhuis. x = linkerkant, b = breedte, y = straatniveau, verd = verdiepingen boven de begane grond, hv = hoogte per verdieping, bg = hoogte begane grond
 // k: kleurnummer 0..3, aan: kans op verlichte ramen, tank: watertank op het dak, trap: brandtrap(pen) op deze plek(ken) (0..1), airco (jaren tachtig)
-export function gevel({ x = 0, b = 560, y = 800, verd = 4, hv = 210, bg = 250, licht = 'dag', k = 0, zaad = 1, aan, ramen, trap = [], tank = false, airco = false, plat = false, binnen = {} } = {}) {
+export function gevel({ x = 0, b = 560, y = 800, verd = 4, hv = 210, bg = 250, licht = 'dag', k = 0, zaad = 1, aan, ramen, trap = [], trapVan = 0, tank = false, airco = false, plat = false, binnen = {} } = {}) {
   const G = GEVEL[licht], [c, cs] = G.steen[k % 4], top = y - bg - verd * hv - 40, kans = aan ?? { dag: 0, grijs: 0.06, avond: 0.45, nacht: 0.3 }[licht], n = ramen ?? Math.max(2, Math.round(b / 150));
   let s = '';
   if (tank) s += g([-54, 54, -18, 18].map((q) => line([[q, 0], [q * 0.9, -76]], 8, G.staal)).join('') + line([[-54, -10], [50, -66]], 5, G.staal) + line([[54, -10], [-50, -66]], 5, G.staal) + p(q4(-68, -196, 136, 122), licht === 'nacht' ? '#3a3550' : '#8a5a3c', 6) + f([[18, -193], [65, -193], [65, -77], [28, -77]], licht === 'nacht' ? '#201c36' : '#57342a') + [-160, -112].map((q) => line([[-66, q], [66, q]], 4, INK)).join('') + p([[-80, -194], [0, -250], [80, -194]], licht === 'nacht' ? '#2a2744' : '#6d4634', 6), { x: x + b * 0.68, y: top });
@@ -76,7 +76,7 @@ export function gevel({ x = 0, b = 560, y = 800, verd = 4, hv = 210, bg = 250, l
     if (r) s += f(q4(x + 4, Y + 46, b - 8, 9), G.lijstS, 0.55);
     for (let i = 0; i < n; i++) { const z = zaad * 97 + r * 13 + i * 7, bi = binnen[`${r},${i}`]; s += g(raam({ licht, aan: bi?.aan ?? rnd(z) < kans, gordijn: rnd(z + 3) > 0.45, airco: airco && rnd(z + 5) > 0.72, open: bi?.open ?? (rnd(z + 9) > 0.86 ? 0.7 : 0), binnen: bi?.svg }), { x: x + (b * (i + 0.5)) / n, y: Y }); }
   }
-  for (const t of trap) s += brandtrap(x + b * t, y - bg - 16, verd, hv, { licht });
+  for (const t of trap) s += brandtrap(x + b * t, y - bg - 16 - trapVan * hv, verd - trapVan, hv, { licht });
   // kroonlijst
   if (plat) s += p(q4(x - 6, top - 10, b + 12, 30), G.lijst, 6);
   else s += p([[x - 22, top - 34], [x + b + 22, top - 34], [x + b + 6, top + 22], [x - 6, top + 22]], G.lijst, 7) + f([[x + b * 0.74, top - 31], [x + b + 17, top - 31], [x + b + 4, top + 18], [x + b * 0.7, top + 18]], G.lijstS) + Array.from({ length: Math.round(b / 62) }, (_, i) => p([[x + 18 + i * 62, top + 20], [x + 38 + i * 62, top + 20], [x + 34 + i * 62, top + 46], [x + 22 + i * 62, top + 46]], G.lijstS, 4)).join('');
@@ -96,8 +96,8 @@ const brandkraan = (c = KW.rood, s = KW.roodS) => p(q4(-26, -12, 52, 12), c, 5) 
 const vuilnisbak = () => p([[-36, -84], [36, -84], [30, 0], [-30, 0]], '#8d97aa', 6) + f([[10, -81], [33, -81], [27, -3], [12, -3]], '#4a5268') + [-20, -4, 12].map((x) => line([[x, -76], [x * 0.9, -8]], 4, '#4a5268')).join('') + p([[-44, -84], [-20, -104], [20, -104], [44, -84]], '#a8b1c0', 6);
 
 // ==================== A. De hoek van 35th Street en 10th Avenue ====================
-export const KLOK_A = { x: 610, y: 318 }; // klok boven de winkel
-export const LIJST_A = -610; // y van de dakrand waar duiven op zitten (x -150..1120)
+export const KLOK_A = { x: 610, y: 262 }; // klok boven de winkel
+export const LIJST_A = -684; // y van de dakrand waar duiven op zitten (x -150..1120)
 export const PAAL_A = { x: 1196, y: 842 }; // paal met de straatnaamborden
 const LUCHT_A = { middag: 'wMiddag', grijs: 'wGrijs', avond: 'wAvond' };
 // licht: 'middag' (1985) | 'grijs' (1977, blauwgrijs) | 'avond'. klok: [uur, minuut, seconde]. Bruikbaar van y -1500 (lucht) tot 1200.
@@ -113,14 +113,14 @@ export function decorA({ licht = 'middag', klok: kl = [12, 0], stoom = 0, t = 0,
   const vp = [1362, 742], wand = (x0, yT, x1, yT1, c) => p([[x0, yT], [x1, yT1], [x1, lerp(800, vp[1], 0.82)], [x0, 800]], c, 5);
   s += wand(1150, -20, 1318, 560, ver2) + wand(1580, 60, 1406, 580, D ? '#3c6670' : '#465470') + [0.12, 0.34, 0.54, 0.72].map((k) => [0.16, 0.36, 0.56, 0.74].map((r) => { const X = lerp(1150, 1318, k), X2 = lerp(1150, 1318, k + 0.1), yT = lerp(-20, 560, k), yT2 = lerp(-20, 560, k + 0.1); return f([[X, lerp(yT, 800, r)], [X2, lerp(yT2, 795, r)], [X2, lerp(yT2, 795, r + 0.09)], [X, lerp(yT, 800, r + 0.09)]], D ? '#2f5660' : '#36425c') + f([[lerp(1580, 1406, k), lerp(lerp(60, 580, k), 800, r)], [lerp(1580, 1406, k + 0.1), lerp(lerp(60, 580, k + 0.1), 795, r)], [lerp(1580, 1406, k + 0.1), lerp(lerp(60, 580, k + 0.1), 795, r + 0.09)], [lerp(1580, 1406, k), lerp(lerp(60, 580, k), 800, r + 0.09)]], D ? '#264852' : '#2c3750'); }).join('')).join('');
   s += f([[1150, 800], [1318, 750], [1406, 750], [1580, 800], [1660, 860], [1070, 860]], D ? '#8b8a86' : '#5b6274') + line([[1362, 760], [1364, 850]], 6, '#e6d8b0');
-  s += gevel({ x: 1580, b: 760, y: 800, verd: 3, hv: 235, bg: 290, licht: L, k: 3, zaad: 8, plat: true, airco: true }) + gevel({ x: -230, b: 1380, y: 800, verd: 5, hv: 210, bg: 320, licht: L, k: 0, zaad: 3, ramen: 9, trap: [0.3, 0.77], tank: true, airco: true });
+  s += gevel({ x: 1580, b: 760, y: 800, verd: 3, hv: 235, bg: 370, licht: L, k: 3, zaad: 8, plat: true, airco: true }) + gevel({ x: -230, b: 1380, y: 800, verd: 5, hv: 210, bg: 390, licht: L, k: 0, zaad: 3, ramen: 9, trap: [0.3, 0.77], tank: true, airco: true });
   // winkel op de hoek
   const G = GEVEL[L], W = D ? '#31506a' : '#232f48';
-  s += p(q4(-234, 462, 1388, 340), D ? '#3a5a54' : '#333c50', 7) + f([[900, 466], [1150, 466], [1150, 798], [840, 798]], D ? '#213a3a' : '#20283a') + [[-200, 300], [140, 300], [700, 260]].map(([x, b]) => p(q4(x, 560, b, 190), W, 6) + f([[x + 20, 564], [x + 90, 564], [x + 30, 746], [x + 4, 746], [x + 4, 620]], G.glans) + f([[x + 120, 564], [x + 150, 564], [x + 90, 746], [x + 60, 746]], G.glans, 0.7)).join('') + p(q4(500, 556, 150, 244), D ? '#6d3a2c' : '#3a3044', 6) + p(q4(520, 576, 110, 130), W, 5) + f([[526, 580], [560, 580], [530, 700], [524, 700]], G.glans) + ell(632, 724, 7, 7, KW.goud, 3);
-  s += p([[120, 468], [460, 468], [486, 560], [94, 560]], KW.rood, 6) + Array.from({ length: 5 }, (_, i) => f([[154 + i * 68, 471], [188 + i * 68, 471], [190 + (i - 1.4) * 78, 557], [151 + (i - 1.4) * 78, 557]].map(([x, y], j) => [clamp(j < 2 ? x : 132 + i * 78 + (j === 2 ? 39 : 0), 97, 483), y]), '#f0e2c0')).join('') + p(q4(520, 480, 420, 62), '#1b1422', 6) + text(winkel, 730, 529, 46, { fill: '#ffd24a', sw: 0, ls: 8 });
+  s += p(q4(-234, 392, 1388, 410), D ? '#3a5a54' : '#333c50', 7) + f([[900, 396], [1150, 396], [1150, 798], [840, 798]], D ? '#213a3a' : '#20283a') + [[-200, 300], [140, 300], [700, 260]].map(([x, b]) => p(q4(x, 510, b, 240), W, 6) + f([[x + 20, 514], [x + 100, 514], [x + 30, 746], [x + 4, 746], [x + 4, 590]], G.glans) + f([[x + 130, 514], [x + 160, 514], [x + 90, 746], [x + 60, 746]], G.glans, 0.7)).join('') + p(q4(496, 492, 158, 308), D ? '#6d3a2c' : '#3a3044', 6) + p(q4(518, 514, 114, 168), W, 5) + f([[524, 518], [562, 518], [530, 676], [524, 676]], G.glans) + ell(634, 716, 7, 7, KW.goud, 3);
+  s += p([[120, 408], [460, 408], [486, 510], [94, 510]], KW.rood, 6) + Array.from({ length: 5 }, (_, i) => f([[154 + i * 68, 411], [188 + i * 68, 411], [190 + (i - 1.4) * 78, 507], [151 + (i - 1.4) * 78, 507]].map(([x, y], j) => [clamp(j < 2 ? x : 132 + i * 78 + (j === 2 ? 39 : 0), 97, 483), y]), '#f0e2c0')).join('') + p(q4(520, 412, 420, 64), '#1b1422', 6) + text(winkel, 730, 461, 46, { fill: '#ffd24a', sw: 0, ls: 8 });
   s += line([[KLOK_A.x, KLOK_A.y - 94], [KLOK_A.x, KLOK_A.y - 64]], 12) + g(klok({ uur: kl[0], minuut: kl[1], sec: kl[2] }), { x: KLOK_A.x, y: KLOK_A.y });
   // pakhuis rechts: rolluik en laadplatform
-  s += p(q4(1660, 540, 300, 262), D ? '#8d97aa' : '#5b6478', 6) + Array.from({ length: 9 }, (_, i) => line([[1664, 566 + i * 27], [1956, 566 + i * 27]], 4, D ? '#5f6a80' : '#3e465a')).join('') + p(q4(1630, 498, 360, 44), '#1b1422', 6) + text('STORAGE', 1810, 535, 36, { fill: '#f4ead2', sw: 0, ls: 8 });
+  s += p(q4(1660, 500, 300, 302), D ? '#8d97aa' : '#5b6478', 6) + Array.from({ length: 10 }, (_, i) => line([[1664, 528 + i * 27], [1956, 528 + i * 27]], 4, D ? '#5f6a80' : '#3e465a')).join('') + p(q4(1630, 452, 360, 48), '#1b1422', 6) + text('STORAGE', 1810, 491, 36, { fill: '#f4ead2', sw: 0, ls: 8 });
   // overkant: stoep, rijweg
   const weg = D ? '#5c5b68' : '#3c4258', stoep = D ? '#c9b894' : '#7f8798', stS = D ? '#96866a' : '#59617a';
   s += p([[-300, 800], [1110, 800], [1046, 842], [1046, 862], [-300, 862]], stoep, 6) + f([[-300, 846], [1046, 846], [1046, 859], [-300, 859]], stS) + p([[1612, 800], [2300, 800], [2300, 862], [1690, 862], [1690, 842]], stoep, 6) + f([[1690, 846], [2300, 846], [2300, 859], [1690, 859]], stS) + [-60, 200, 460, 720, 960].map((x) => line([[x, 804], [x - 20, 842]], 4, stS)).join('');
@@ -135,23 +135,23 @@ export const duivenrij = ({ n = 6, x0 = 100, x1 = 1000, y = 0, t = 0, s = 0.7, e
 
 // ==================== C. De straat met huurkazernes ====================
 export const BORD_C = { x: 1352, y: 442, s: 0.84 }; // midden van het bord HELL'S KITCHEN
-export const BORDES_C = { x: 420, y: 836 }; // bordes met zitplekken (zie TREDE)
-export const WAS_C = { x: 872, y: 380 }; // raam waar de wasvrouw uit hangt (midden op de dorpel)
+export const BORDES_C = { x: 405, y: 846, s: 1.28 }; // bordes met zitplekken (zie TREDE)
+export const WAS_C = { x: 952, y: 256 }; // raam waar de wasvrouw uit hangt (midden op de dorpel)
 // licht: 'dag' | 'avond' | 'nacht'. tijd: '1959' | '1985'. was: waslijnen; bord: svg bovenop het buurtbord (sticker, in bordmaten rond 0,0) of false = geen bord
 // Stoep y 800-905, stoeprand 930. Mensen op y 880, s 0.55. Bruikbaar van y -500. lagen: achter, bord, voor
 export function decorC({ licht = 'dag', tijd = '1959', t = 0, was = true, bord = '', raamvrouw = '', bordR = 0 } = {}) {
   const ach = { dag: ['wDag', '#8fae9c', '#6e9490'], avond: ['wAvond', '#5c2a50', '#43204a'], nacht: ['wNacht', '#1b2a4e', '#131f3e'], grijs: ['wGrijs', '#7e8ea4', '#617088'] }[licht], a80 = tijd === '1985', dag = licht === 'dag' || licht === 'grijs', ac = licht;
   let s = rect(-500, -900, 2920, 1900, `url(#${ach[0]})`) + stralen(1000, 260, dag ? '#fff0c0' : licht === 'avond' ? '#ffcf8a' : '#9cb8e6', licht === 'nacht' ? 0.05 : 0.12, 20, 3) + skyline(800, ach[1], { h: 620, zaad: 7, b: 130 }) + skyline(800, ach[2], { h: 420, zaad: 12, b: 100, raam: licht === 'nacht' ? '#ffc65e' : '' });
-  s += gevel({ x: 1640, b: 520, verd: 4, hv: 186, bg: 230, licht: ac, k: 1, zaad: 21, trap: [0.5], ramen: 3, airco: a80 });
+  s += gevel({ x: 1640, b: 520, verd: 4, hv: 190, bg: 320, licht: ac, k: 1, zaad: 21, trap: [0.5], ramen: 3, airco: a80 });
   // steeg met schutting tussen de huizen
   s += p([[1040, 800], [1040, 560], [1640, 560], [1640, 800]], licht === 'nacht' ? '#2c2440' : licht === 'avond' ? '#5c3040' : '#8a5c40', 6) + Array.from({ length: 14 }, (_, i) => line([[1082 + i * 42, 562], [1082 + i * 42, 798]], 4, licht === 'nacht' ? '#1a1530' : licht === 'avond' ? '#3c1e34' : '#5c3a2e')).join('');
-  if (was) s += waslijn([1040, -150], [1640, -96], { t, zaad: 2, nacht: licht === 'nacht', s: 0.8 }) + waslijn([1040, 66], [1640, 42], { t: t + 1, zaad: 5, nacht: licht === 'nacht', s: 0.8, zak: 46 });
-  s += gevel({ x: 640, b: 400, verd: 4, hv: 186, bg: 230, licht: ac, k: 2, zaad: 14, ramen: 2, airco: a80, binnen: { '0,1': { open: 1, aan: false } } });
-  s += gevel({ x: 150, b: 490, verd: 4, hv: 186, bg: 230, licht: ac, k: 0, zaad: 5, ramen: 3, trap: [0.5], airco: a80, tank: true }) + gevel({ x: -330, b: 480, verd: 3, hv: 186, bg: 230, licht: ac, k: 3, zaad: 9, ramen: 3, airco: a80 });
+  if (was) s += waslijn([1040, -150], [1640, -96], { t, zaad: 2, nacht: licht === 'nacht', s: 0.8 });
+  s += gevel({ x: 690, b: 350, verd: 4, hv: 190, bg: 320, licht: ac, k: 2, zaad: 14, ramen: 2, airco: a80, binnen: { '1,1': { open: 1, aan: false, svg: raamvrouw } } });
+  s += gevel({ x: 120, b: 570, verd: 4, hv: 190, bg: 320, licht: ac, k: 0, zaad: 5, ramen: 3, trap: [0.5], trapVan: 1, airco: a80, tank: true }) + gevel({ x: -360, b: 480, verd: 3, hv: 190, bg: 320, licht: ac, k: 3, zaad: 9, ramen: 3, airco: a80 });
+  if (was) s += waslijn([992, 226], [1644, 196], { t: t + 1, zaad: 5, nacht: licht === 'nacht', s: 0.8, zak: 40 });
   // begane grond: kelderramen en deuren
   const G = GEVEL[ac];
-  s += g(bordes({ licht: ac === 'grijs' ? 'dag' : ac }), BORDES_C) + [[730, 0], [940, 1]].map(([x]) => g(raam({ licht: ac, aan: !dag, gordijn: 1, h: 120, b: 96 }), { x, y: 744 })).join('') + [[-180, 0], [20, 1]].map(([x]) => g(raam({ licht: ac, aan: licht === 'avond', gordijn: 1, h: 120, b: 96 }), { x, y: 744 })).join('') + [[1730], [1900], [2060]].map(([x]) => g(raam({ licht: ac, gordijn: 1, h: 120, b: 96 }), { x, y: 744 })).join('');
-  if (raamvrouw) s += uitsnede([[700, 0], [1060, 0], [1060, 392], [700, 392]], raamvrouw);
+  s += g(bordes({ licht: ac === 'grijs' ? 'dag' : ac }), BORDES_C) + [[778, 0], [952, 1]].map(([x]) => g(raam({ licht: ac, aan: !dag, gordijn: 1, h: 120, b: 96 }), { x, y: 744 })).join('') + [[-200, 0], [10, 1]].map(([x]) => g(raam({ licht: ac, aan: licht === 'avond', gordijn: 1, h: 120, b: 96 }), { x, y: 744 })).join('') + [[1730], [1900], [2060]].map(([x]) => g(raam({ licht: ac, gordijn: 1, h: 120, b: 96 }), { x, y: 744 })).join('');
   const st = { dag: ['#cdbb94', '#9a8868', '#6a6570'], grijs: ['#8b93a2', '#626b80', '#474e62'], avond: ['#8a5458', '#5c3444', '#3e2a40'], nacht: ['#434a6c', '#2a3050', '#1c2038'] }[licht];
   s += f([[-300, 800], [2300, 800], [2300, 930], [-300, 930]], st[0]) + line([[-300, 800], [2300, 800]], 6) + [-160, 120, 400, 680, 960, 1240, 1520, 1800, 2080].map((x) => line([[960 + (x - 960) * 0.94, 804], [x + (x - 960) * 0.06, 904]], 4, st[1])).join('') + p([[-300, 904], [2300, 904], [2300, 934], [-300, 934]], st[1], 6) + rect(-300, 937, 2600, 400, st[2]) + f([[-300, 1040], [2300, 1020], [2300, 1034], [-300, 1054]], INK, 0.14);
   s += g(bordes({ licht: ac === 'grijs' ? 'dag' : ac }), BORDES_C);
@@ -162,9 +162,9 @@ export function decorC({ licht = 'dag', tijd = '1959', t = 0, was = true, bord =
 }
 
 // ==================== D. De rechtszaal ====================
-export const DEUR_D = { x: 1560, y: 860, b: 220, h: 430 }; // midden onder van de deur NOT GUILTY
-// De deur los, oorsprong midden onder. open 0..1, teller: getal erboven (undefined = geen), slot: hangslot, licht: 'zaal' | 'donker'; erachter: svg in de deuropening
-export function deurNG({ open = 0, teller = 0, tellerVorig, rol = 1, slot = false, donker = false, erachter = '' } = {}) {
+export const DEUR_D = { x: 1497, y: 860, b: 220, h: 430 }; // midden onder van de deur NOT GUILTY
+// De deur los, oorsprong midden onder. open 0..1, teller: getal erboven (null = geen teller), slot: hangslot, licht: 'zaal' | 'donker'; erachter: svg in de deuropening
+export function deurNG({ open = 0, teller = null, tellerVorig, rol = 1, slot = false, donker = false, erachter = '' } = {}) {
   const c = donker ? ['#3b2530', '#22151f'] : ['#8a4f32', '#55301f'], l = donker ? ['#544050', '#33253a'] : ['#c08a4c', '#7c5230'], w = 110, h = 430, k = clamp(open);
   let s = p([[-w - 34, 0], [-w - 34, -h - 30], [-w - 12, -h - 52], [w + 12, -h - 52], [w + 34, -h - 30], [w + 34, 0]], l[0], 7) + f([[w * 0.7, -h - 49], [w + 11, -h - 49], [w + 30, -h - 28], [w + 30, -3], [w, -3], [w, -h]], l[1]);
   s += f(q4(-w, -h, w * 2, h), '#ffe6a0') + f([[-w, -h], [w, -h], [w * 0.2, 0], [-w, 0]], '#fff6d4') + (erachter ? uitsnede(q4(-w, -h, w * 2, h), erachter) : '');
@@ -174,7 +174,7 @@ export function deurNG({ open = 0, teller = 0, tellerVorig, rol = 1, slot = fals
   s += f([pt(0.72, 0.01), pt(0.98, 0.01), pt(0.98, 0.99), pt(0.6, 0.99)], c[1]) + pan(0.14, 0.07, 0.86, 0.4, donker ? '#4a3a52' : '#dfe9df', 5) + (k < 0.6 ? f([pt(0.2, 0.09), pt(0.42, 0.09), pt(0.26, 0.38), pt(0.17, 0.38)], '#ffffff', donker ? 0.08 : 0.6) : '') + pan(0.14, 0.5, 0.86, 0.92, c[1], 5) + ell(...pt(0.9, 0.53), 11 * (1 - k * 0.5), 11, KW.goud, 4) + o([[-w, -h], [X, -h - dy * 0.5], [X, dy], [-w, 0]], 7);
   if (slot) s += g(`<path d="M-17 -8 v-20 a17 17 0 0 1 34 0 v20" fill="none" stroke="${INK}" stroke-width="15"/><path d="M-17 -8 v-20 a17 17 0 0 1 34 0 v20" fill="none" stroke="#a8b1c0" stroke-width="7"/>` + p(q4(-29, -8, 58, 50), KW.goud, 6) + f(q4(8, -5, 18, 44), KW.goudS) + ell(0, 12, 6, 6, INK) + line([[0, 14], [0, 28]], 5), { x: w * 0.78, y: -h * 0.47 });
   s += p([[-142, -h - 112], [142, -h - 112], [142, -h - 50], [-142, -h - 50]], '#173f34', 7) + f([[60, -h - 109], [139, -h - 109], [139, -h - 53], [36, -h - 53]], '#0d2a26') + text('NOT GUILTY', 0, -h - 62, 46, { fill: donker ? '#5f8a72' : '#9df0b4', sw: 0, ls: 3 });
-  if (teller !== undefined) { // klepjesteller: rol 0..1 klapt van tellerVorig naar teller
+  if (teller !== null) { // klepjesteller: rol 0..1 klapt van tellerVorig naar teller
     const cijfer = (n) => text(String(n), 0, 27, 78, { fill: '#ffd24a', sw: 0 }), T = -h - 176, oud = tellerVorig !== undefined && rol < 1;
     s += g(p([[-56, -60], [56, -60], [56, 58], [-56, 58]], '#1b1422', 7) + blok(-42, -47, 84, 92, '#2c2438', 4) + (oud ? uitsnede(q4(-42, -47, 84, 92), g(cijfer(tellerVorig), { y: 100 * rol }) + g(cijfer(teller), { y: -100 * (1 - rol) })) : cijfer(teller)) + line([[-42, -1], [42, -1]], 4) + [-1, 1].map((z) => ell(z * 49, -1, 5, 5, KW.goud, 2)).join(''), { y: T });
   }
@@ -183,7 +183,7 @@ export function deurNG({ open = 0, teller = 0, tellerVorig, rol = 1, slot = fals
 // licht: 'zaal' (alles zichtbaar) | 'donker' (voor de lamp aangaat) | 'spot' (één hanglamp). lampR: stand van de lamp in graden; lamp op LAMP_D
 // schaduw: svg van een figuur, op de muur, al in muurplaats gezet: gebruik schaduwOp(). teller, tellerVorig, rol, deur (0..1), slot, erachter: zie deurNG
 // lagen: achter (muur, deur, schaduw), balie (rechterstafel), stoel (getuigenstoel), hek (balustrade vooraan), kegel (licht over de personages, alleen bij spot)
-export const LAMP_D = { x: 760, y: -150, L: 380 };
+export const LAMP_D = { x: 760, y: -180, L: 290 };
 export const GETUIGE_D = { x: 1180, y: 900 };
 export function decorD({ licht = 'zaal', lampR = 0, schaduw = '', teller, tellerVorig, rol, deur = 0, slot = false, erachter = '' } = {}) {
   const Z = licht === 'zaal', h = Z ? ['#8a4a34', '#5c2e26', '#b4713f', '#3b1d1c'] : ['#2a1c2c', '#1a111f', '#3d2a3a', '#0e0a15'];
@@ -197,6 +197,7 @@ export function decorD({ licht = 'zaal', lampR = 0, schaduw = '', teller, teller
   if (licht === 'spot') { // lichtvlek op de muur
     const mx = lx - Math.sin(a) * 330 + 190, my = 520; s += g(p(veelhoek(0, 0, 640, 26, 0.5, 470), '#8a5638', 0.01) + p(veelhoek(0, 0, 540, 26, 0.5, 395), '#c08450', 0.01), { x: mx, y: my }) + uitsnede(veelhoek(mx, my, 640, 26, 0.5, 470), Array.from({ length: 9 }, (_, i) => f(q4(118 + (i - 1) * 300, 40, 58, 820), '#6d3f30', 0.55) + f(q4(-90 + (i - 1) * 300, 540, 176, 10), '#6d3f30', 0.6) + f(q4(-90 + (i - 1) * 300, 160, 176, 10), '#6d3f30', 0.6)).join(''));
   }
+  if (licht === 'spot') s += f([[lx - 90 * Math.cos(a), ly], [lx + 90 * Math.cos(a), ly], [lx - Math.sin(a) * 640 + 420, 862], [lx - Math.sin(a) * 640 - 380, 862]], '#ffe9a8', 0.16);
   s += schaduw + g(D, { x: DEUR_D.x, y: DEUR_D.y });
   // vloer
   s += rect(-400, 860, 2720, 600, Z ? '#6b4632' : '#171020') + line([[-400, 860], [2320, 860]], 7) + Array.from({ length: 20 }, (_, i) => { const x = -900 + i * 190; return line([[960 + (x - 960) * 0.7, 864], [x, 1300]], 4, Z ? '#4a2e26' : '#0e0a15'); }).join('') + (licht === 'spot' ? p(veelhoek(lx - Math.sin(a) * 300 + 20, 985, 560, 24, 0.5, 92), '#8a5a3e', 0.01) + p(veelhoek(lx - Math.sin(a) * 300 + 20, 985, 430, 24, 0.5, 66), '#b57d4e', 0.01) : '');
@@ -204,7 +205,7 @@ export function decorD({ licht = 'zaal', lampR = 0, schaduw = '', teller, teller
   const balie = B(330, 560, 660, 330) + Array.from({ length: 4 }, (_, i) => p(q4(366 + i * 150, 626, 120, 226), h[1], 5) + line([[380 + i * 150, 840], [380 + i * 150, 640], [474 + i * 150, 640]], 4, h[2])).join('') + p([[300, 528], [1020, 528], [1004, 574], [316, 574]], h[2], 7) + f([[820, 531], [1014, 531], [1001, 570], [790, 570]], h[0]);
   const stoel = g(p([[-130, -250], [130, -250], [130, 0], [-130, 0]], h[0], 7) + f([[70, -247], [127, -247], [127, -3], [50, -3]], h[1]) + p(q4(-96, -214, 192, 170), h[1], 5) + p(q4(-148, -276, 296, 34), h[2], 6) + (Z ? line([[92, -276], [92, -330], [74, -356]], 7, '#3a3a4c') + p(veelhoek(70, -362, 13, 8), '#4a5268', 5) : ''), GETUIGE_D);
   const hek = p(q4(-300, 916, 2520, 30), h[2], 6) + Array.from({ length: 30 }, (_, i) => p([[-250 + i * 84, 946], [-226 + i * 84, 946], [-230 + i * 84, 1000], [-222 + i * 84, 1060], [-254 + i * 84, 1060], [-246 + i * 84, 1000]], h[0], 5)).join('') + p(q4(-300, 1060, 2520, 200), h[1], 6);
-  const kegel = licht === 'spot' ? f([[lx - 90 * Math.cos(a), ly], [lx + 90 * Math.cos(a), ly], [lx - Math.sin(a) * 640 + 470, 1010], [lx - Math.sin(a) * 640 - 430, 1010]], '#ffe9a8', 0.13) + gloed(lx, ly + 20, 230, 'wit', 0.6) : '';
+  const kegel = licht === 'spot' ? gloed(lx, ly + 20, 230, 'wit', 0.6) : '';
   const lamp = Z ? '' : g(hanglamp({ L: LAMP_D.L, aan: licht === 'spot' ? 1 : 0 }), { x: LAMP_D.x, y: LAMP_D.y, r: lampR });
   return { achter: s, balie, stoel, hek, kegel, lamp, licht: [lx, ly] };
 }
@@ -213,7 +214,7 @@ export const schaduwOp = (fig, { x = 1200, y = 1000, s = 1.2, kleur = '#1d1020',
 
 // ==================== K. De kaptafel ====================
 export const SPIEGEL_K = { x: 960, y: 356, b: 800, h: 640 }; // midden en maat van het glas
-export const PLEK_K = { pruik: [356, 800], hoed: [1562, 812], bril: [1392, 872], schmink: [620, 838], kwast: [505, 800], potlood: [1180, 880], kalender: [1620, 250] };
+export const PLEK_K = { pruik: [356, 800], hoed: [1562, 812], bril: [1392, 858], schmink: [800, 856], kwast: [640, 806], potlood: [960, 900], kalender: [1620, 250] };
 const LAMPJES = [...[0, 1, 2, 3, 4].map((i) => [492, 66 + i * 145]), ...[0, 1, 2, 3, 4].map((i) => [1428, 66 + i * 145])];
 // spiegel: svg van wat je in het glas ziet, oorsprong (0,0) = midden van het glas. Voor Bokun: g(P.bokunGroot({...}), { y: 250, s: 0.86 })
 // lampen: 0..1, of functie (i) => 0..1 per lampje (0..9). dingen: welke voorwerpen er op tafel staan. lagen: achter (muur, spiegel, lampjes), tafel, dingen (los per naam in d.ding)
@@ -232,7 +233,7 @@ export function decorK({ spiegel = '', lampen = 1, dingen = ['pruik', 'hoed', 'b
   const tafel = p([[-300, 760], [2220, 760], [2300, 1300], [-380, 1300]], '#9a5638', 9) + f([[-300, 764], [2216, 764], [2226, 800], [-306, 800]], '#c47c4c') + [[300, 860, 420], [1100, 840, 300], [1500, 950, 380], [200, 1010, 300], [800, 960, 360]].map(([X, Y, B]) => line([[X, Y], [X + B, Y + 3]], 5, '#6d3526')).join('') + f([[1480, 764], [2216, 764], [2290, 1300], [1700, 1300]], '#6d3526', 0.6) + gloed(960, 780, 620, 'warm', 0.5 * gem);
   const sch = (X, Y, B) => f(veelhoek(X + 14, Y, B, 16, 0, B * 0.16), INK, 0.35), ding = {
     pruik: sch(356, 800, 84) + g(pruikstandaard({ pruik: !kaal }), { x: 356, y: 800, s: 1.15 }), hoed: sch(1562, 812, 170) + g(vilthoed(), { x: 1562, y: 812, s: 1.12 }), bril: sch(1392, 880, 96) + g(zonnebril({ poten: true }), { x: 1392, y: 858, s: 0.95 }),
-    schmink: sch(620, 838, 74) + g(schmink(), { x: 620, y: 838, s: 1.15 }), kwast: sch(505, 800, 50) + g(kwast(), { x: 505, y: 800 }), potlood: g(g(potlood({ kleur: 'bruin' }), { r: 52 }), { x: 1180, y: 880 }),
+    schmink: sch(800, 856, 74) + g(schmink(), { x: 800, y: 856, s: 1.15 }), kwast: sch(640, 806, 50) + g(kwast(), { x: 640, y: 806 }), potlood: g(g(potlood({ kleur: 'bruin' }), { r: 52 }), { x: 960, y: 900 }),
   };
   return { achter: s, tafel, ding, dingen: dingen.map((n) => ding[n]).join('') };
 }
@@ -243,13 +244,15 @@ export function decorK({ spiegel = '', lampen = 1, dingen = ['pruik', 'hoed', 'b
 const graad = (la, lo) => { const n = (la - 40.752) * 111050, e = (lo + 73.9935) * 84390, c = Math.cos((29 * Math.PI) / 180), s = Math.sin((29 * Math.PI) / 180); return [n * c + e * s, n * s - e * c]; };
 const WEST = [[40.7005, -74.015], [40.706, -74.019], [40.7185, -74.0165], [40.7262, -74.0115], [40.733, -74.011], [40.74, -74.01], [40.748, -74.009], [40.7565, -74.0055], [40.7625, -74.0015], [40.7722, -73.9945], [40.78, -73.9885], [40.7965, -73.976], [40.8185, -73.961], [40.831, -73.9535], [40.8445, -73.946], [40.851, -73.9475], [40.869, -73.9335], [40.8785, -73.9265]].map((q) => graad(...q));
 const OOST = [[40.8735, -73.911], [40.861, -73.9195], [40.8425, -73.9305], [40.832, -73.9345], [40.8195, -73.9335], [40.8065, -73.933], [40.802, -73.929], [40.795, -73.93], [40.7885, -73.9375], [40.7835, -73.943], [40.7765, -73.9425], [40.7705, -73.948], [40.758, -73.958], [40.7485, -73.968], [40.7435, -73.971], [40.7365, -73.9745], [40.728, -73.9715], [40.719, -73.9735], [40.71, -73.978], [40.7095, -73.99], [40.707, -73.9985], [40.705, -74.002], [40.701, -74.011]].map((q) => graad(...q));
+const NJ = [[40.66, -74.07], [40.7, -74.036], [40.735, -74.0275], [40.76, -74.021], [40.8, -73.99], [40.85, -73.958], [40.9, -73.93], [40.95, -73.9]].map((q) => graad(...q));
+const BQ = [[40.66, -74.02], [40.677, -74.018], [40.6985, -74.0005], [40.7035, -73.9955], [40.7052, -73.976], [40.715, -73.9685], [40.73, -73.9615], [40.745, -73.958], [40.757, -73.949], [40.775, -73.936], [40.781, -73.921], [40.8, -73.917], [40.809, -73.927], [40.82, -73.929], [40.833, -73.9285], [40.843, -73.926], [40.862, -73.914], [40.8755, -73.905], [40.8815, -73.9235], [40.92, -73.909], [40.95, -73.895]].map((q) => graad(...q));
 export const STRAAT = (n) => (n - 34) * 81.6; // u van een straatnummer
 export const LAAN = { 8: 0, 9: 274, 10: 548, 11: 822, 12: 1085 }; // v van een avenue
 const kust = (u) => { for (let i = 1; i < WEST.length; i++) if (u <= WEST[i][0]) return lerp(WEST[i - 1][1], WEST[i][1], (u - WEST[i - 1][0]) / (WEST[i][0] - WEST[i - 1][0])); return WEST.at(-1)[1]; };
 export const U59 = STRAAT(59);
 const GR = [[[0, -120], [0, kust(0)]], [[U59, -120], [U59, kust(U59)]], [[0, 0], [U59, 0]], Array.from({ length: 9 }, (_, i) => [(U59 * i) / 8, kust((U59 * i) / 8)])].map((l, i) => (i < 2 ? [[l[0][0], 0], l[1]] : l)); // 34th, 59th, Eighth Avenue, Hudson
 // Standaard uitsneden [u, v, schaal in beeldpunten per meter]
-export const ZICHT = { eiland: [3300, -350, 0.083], wijk: [1020, 520, 0.62], straat: [1020, 548, 1.5] };
+export const ZICHT = { eiland: [4600, -350, 0.0775], wijk: [1020, 690, 0.55], straat: [1020, 548, 1.5] };
 export const zichtMix = (a, b, k) => [lerp(a[0], b[0], k), lerp(a[1], b[1], k), a[2] * (b[2] / a[2]) ** k];
 // zicht: [u, v, schaal]; uitrol 0..1 (van links naar rechts, alleen zinvol bij 'eiland'); grens: [34th, 59th, Eighth, Hudson] elk 0..1
 // huizen 0..1: klappen om de beurt omhoog; namen: 0..1 straatnamen; naam: svg midden op de wijk (zie kaartnaam), vul 0..1: rode gloed over de wijk
@@ -259,12 +262,12 @@ export function decorE({ zicht = ZICHT.wijk, uitrol = 1, grens = [0, 0, 0, 0], h
   const land = '#ecd9a6', landS = '#c9ad74', water = '#4f8f9e', waterL = '#79b0b4', papier = '#e6d2a0';
   const langs = (i, k) => { const l = GR[i], L = l.slice(1).map((q, j) => Math.hypot(q[0] - l[j][0], q[1] - l[j][1])), tot = L.reduce((a, b) => a + b, 0); let d = clamp(k) * tot; const uit = [l[0]]; for (let j = 0; j < L.length; j++) { if (d <= L[j]) { const r = d / L[j]; uit.push([lerp(l[j][0], l[j + 1][0], r), lerp(l[j][1], l[j + 1][1], r)]); break; } uit.push(l[j + 1]); d -= L[j]; } return uit; };
   // rand van het papier in kaartmeters
-  const [x0, y0] = xy(-8200, 4700), [x1, y1] = xy(14800, -5300), xr = lerp(x0 + 60, x1, uitrol);
+  const [x0, y0] = xy(-7400, 4700), [x1, y1] = xy(16600, -5400), xr = lerp(x0 + 60, x1, uitrol);
   let K = rect(x0, y0, x1 - x0, y1 - y0, water);
   for (let i = 0; i < 26; i++) { const [a, b] = xy(-7800 + rnd(i * 3) * 22000, (i % 2 ? 1500 + rnd(i * 5) * 2600 : -2600 - rnd(i * 5) * 2200)); if (S < 0.3) K += line([[a, b], [a + 22, b - 7], [a + 44, b], [a + 66, b - 7]], 4, waterL); }
-  if (dicht > 0) for (let i = 0; i < 16; i++) { const [a, b] = xy(-500 + i * 210 + rnd(i) * 90, 1290 + rnd(i * 7) * 420); K += g(line([[0, 0], [26, -9], [52, 0], [78, -9]], 5, waterL), { x: a, y: b, op: dicht }); }
+  if (dicht > 0) for (let i = 0; i < 16; i++) { const [a, b] = xy(-500 + i * 210 + rnd(i) * 90, i % 2 ? 1530 + rnd(i * 7) * 200 : 1330); if (i % 2 || i < 3 || i > 9) K += g(line([[0, 0], [26, -9], [52, 0], [78, -9]], 5, waterL), { x: a, y: b, op: dicht }); }
   // New Jersey en de overkant
-  K += p(vlak([[-8200, 4700], [-8200, 3300], [-3800, 2900], [0, 2560], [5200, 2480], [14800, 2950], [14800, 4700]]), landS, 5) + p(vlak([[-8200, -5300], [-8200, -3800], [-5200, -2900], [-1500, -3000], [1600, -2960], [5200, -2850], [8200, -2100], [14800, -1100], [14800, -5300]]), landS, 5);
+  K += p(vlak([[-9000, 5400], ...NJ, [18500, 5400]]), landS, 5) + p(vlak([[-9000, -7000], ...BQ, [18500, -7000]]), landS, 5);
   const eiland = [...WEST, ...OOST]; K += f(vlak(eiland).map(([a, b]) => [a + 7, b + 9]), INK, 0.3) + p(vlak(eiland), land, 6);
   // raster van straten en avenues, geknipt op het eiland
   let R = f(vlak([[U59, 0], [U59, -880], [STRAAT(110), -880], [STRAAT(110), 0]]), '#8fae6a');
@@ -277,20 +280,20 @@ export function decorE({ zicht = ZICHT.wijk, uitrol = 1, grens = [0, 0, 0, 0], h
   K += f(vlak([[3300, 4700], [3420, 4700], [3420, -5300], [3300, -5300]]), INK, 0.06) + f(vlak([[-2500, 4700], [-2400, 4700], [-2400, -5300], [-2500, -5300]]), INK, 0.06) + f(vlak([[9000, 4700], [9100, 4700], [9100, -5300], [9000, -5300]]), INK, 0.06);
   // namen
   const T = (s, u, v, m, c, ex = {}) => { const [a, b] = xy(u, v); return text(s, a, b, m, { fill: c, sw: 0, ls: m * 0.16, ...ex }); };
-  if (ver > 0) K += `<g opacity="${ver.toFixed(2)}">${T('MANHATTAN', 6700, 420, 62, '#6d4a2c', { ls: 20 }) + T('HUDSON RIVER', 7600, 1830, 42, '#e4efdf', { ls: 14 }) + T('EAST RIVER', -900, -2990 + 430, 30, '#e4efdf', { ls: 6 }) + T('NEW JERSEY', 1500, 3500, 50, '#7a5c34', { ls: 16 }) + T('CENTRAL PARK', 4080, -560, 23, '#3f5f34', { ls: 2 })}</g>`;
-  if (dicht > 0 && namen > 0) K += `<g opacity="${(dicht * namen).toFixed(2)}">${T('HUDSON RIVER', 1020, 1420, 62, '#dff0e4', { ls: 22 })}</g>`;
+  if (ver > 0) K += `<g opacity="${ver.toFixed(2)}">${T('MANHATTAN', 3900, -1720, 58, '#6d4a2c', { ls: 16 }) + T('HUDSON RIVER', 1500, 1620, 40, '#e4efdf', { ls: 14 }) + T('NEW JERSEY', 4600, 3500, 50, '#7a5c34', { ls: 16 }) + T('CENTRAL PARK', 4100, -560, 22, '#3f5f34', { ls: 2 }) + T('BROOKLYN', -3300, -4600, 44, '#7a5c34', { ls: 12 }) + T('QUEENS', 4300, -4200, 44, '#7a5c34', { ls: 12 }) + T('THE BRONX', 13200, -2900, 44, '#7a5c34', { ls: 8 })}</g>`;
+  if (dicht > 0 && namen > 0) K += `<g opacity="${(dicht * namen).toFixed(2)}">${T('HUDSON RIVER', 1020, 1430, 62, '#dff0e4', { ls: 22 })}</g>`;
   const rood = (i) => (grens[i] > 0 ? line(vlak(langs(i, grens[i])), 15, KW.roodS) + line(vlak(langs(i, grens[i])).map(([a, b]) => [a - 1.5, b - 2]), 9, '#f0424c') : ''); K += [0, 1, 2, 3].map(rood).join('');
-  if (namen > 0) { const bord = (s, u, v, i, dx, dy, r = 0) => { const [a, b] = xy(u, v), k = easeOut(clamp(grens[i] * 2.5)) * namen; return k > 0 && dicht > 0.4 ? g(g(straatbord(s), { s: 0.92 * k }), { x: a + dx, y: b + dy, r }) : ''; }; K += bord('34TH ST', 0, 548, 0, -112, 0) + bord('59TH ST', U59, 548, 1, 112, 0) + bord('8TH AVE', 1020, 0, 2, 0, 52); }
+  if (namen > 0) { const bord = (s, u, v, i, dx, dy, r = 0) => { const [a, b] = xy(u, v), k = easeOut(clamp(grens[i] * 2.5)) * namen; return k > 0 && dicht > 0.4 ? g(g(straatbord(s), { s: 0.92 * k }), { x: a + dx, y: b + dy, r }) : ''; }; K += bord('34TH ST', 0, 548, 0, -112, 0) + bord('59TH ST', U59, 548, 1, 112, 0) + bord('8TH AVE', 1020, 0, 2, 0, 4); }
   // uitklaphuizen: van de Hudson naar Eighth Avenue, dus van achter naar voren
-  if (huizen > 0 && dicht > 0) { let H = ''; for (const [r, v] of [[3, 850], [2, 590], [1, 320], [0, 50]]) for (let i = 0; i < 10; i++) { const k0 = clamp(huizen * 2.2 - 0.035 * i - (3 - r) * 0.22 - rnd(r * 11 + i) * 0.12), k = k0 <= 0 ? 0 : Math.min(1.12, backOut(clamp(k0 * 1.6))), [a, b] = xy(118 + i * 200 + (r % 2) * 20 + rnd(i + r * 5) * 26, v); if (k > 0.01) H += uitklaphuis({ k, i: i + r * 10, s: S / 0.62 * 0.9, lamp: lampjes?.(i, r) ?? 0, x: a, y: b }); } K += H; }
+  if (huizen > 0 && dicht > 0) { let H = ''; for (const [r, v] of [[3, 850], [2, 590], [1, 320], [0, 50]]) for (let i = 0; i < 10; i++) { const k0 = clamp(huizen * 2.2 - 0.035 * i - (3 - r) * 0.22 - rnd(r * 11 + i) * 0.12), k = k0 <= 0 ? 0 : Math.min(1.12, backOut(clamp(k0 * 1.6))), [a, b] = xy(118 + i * 200 + (r % 2) * 20 + rnd(i + r * 5) * 26, v); if (k > 0.01) H += uitklaphuis({ k, i: i + r * 10, s: S / 0.55 * 0.82, lamp: lampjes?.(i, r) ?? 0, x: a, y: b }); } K += H; }
   // alles knippen op het uitgerolde deel, met de rol ernaast
   let s = rect(-400, -400, 2720, 1700, 'url(#wTafel)') + Array.from({ length: 9 }, (_, i) => line([[-300, -60 + i * 150], [2300, -60 + i * 150]], 6, '#1a1018')).join('');
-  if (uitrol > 0) { const bov = y0 - 0, bin = uitrol < 1 ? xr : x1; s += f([[x0 + 22, bov + 26], [bin + 20, bov + 26], [bin + 20, y1 + 26], [x0 + 22, y1 + 26]], '#07060c', 0.5) + uitsnede([[x0, bov], [bin, bov], [bin, y1], [x0, y1]], K) + `<rect x="${x0.toFixed(1)}" y="${bov.toFixed(1)}" width="${(bin - x0).toFixed(1)}" height="${(y1 - bov).toFixed(1)}" fill="none" stroke="${INK}" stroke-width="8"/>` + `<rect x="${(x0 + 16).toFixed(1)}" y="${(bov + 16).toFixed(1)}" width="${(Math.max(1, bin - x0 - 32)).toFixed(1)}" height="${(y1 - bov - 32).toFixed(1)}" fill="none" stroke="${papier}" stroke-width="9"/>`;
+  if (uitrol > 0) { const bov = y0 - 0, bin = uitrol < 1 ? xr : x1; s += f([[x0 + 22, bov + 26], [bin + 20, bov + 26], [bin + 20, y1 + 26], [x0 + 22, y1 + 26]], '#07060c', 0.5) + (x0 < -40 && bin > 1960 && bov < -40 && y1 > 1120 ? K : ((X0, Y0, X1, Y1) => uitsnede([[X0, Y0], [X1, Y0], [X1, Y1], [X0, Y1]], K))(Math.max(-150, x0), Math.max(-150, bov), Math.min(2070, bin), Math.min(1230, y1))) + `<rect x="${x0.toFixed(1)}" y="${bov.toFixed(1)}" width="${(bin - x0).toFixed(1)}" height="${(y1 - bov).toFixed(1)}" fill="none" stroke="${INK}" stroke-width="8"/>` + `<rect x="${(x0 + 16).toFixed(1)}" y="${(bov + 16).toFixed(1)}" width="${(Math.max(1, bin - x0 - 32)).toFixed(1)}" height="${(y1 - bov - 32).toFixed(1)}" fill="none" stroke="${papier}" stroke-width="9"/>`;
     if (uitrol < 1) { const R2 = lerp(74, 26, uitrol); s += p([[xr - R2 * 0.3, bov - 8], [xr + R2 * 1.7, bov - 8], [xr + R2 * 1.7, y1 + 8], [xr - R2 * 0.3, y1 + 8]], '#dcc491', 8) + f([[xr + R2 * 0.7, bov - 4], [xr + R2 * 1.6, bov - 4], [xr + R2 * 1.6, y1 + 4], [xr + R2 * 0.7, y1 + 4]], '#a5874e') + line([[xr + R2 * 0.1, bov], [xr + R2 * 0.1, y1]], 6, '#f8ecc6') + [bov - 8, y1 + 8].map((y) => p(veelhoek(xr + R2 * 0.7, y, R2, 14, 0, R2 * 0.34), '#c3a868', 7) + ell(xr + R2 * 0.7, y, R2 * 0.5, R2 * 0.16, '#6d5530', 4)).join(''); } }
   return { achter: s, xy, punt: (i, k) => xy(...langs(i, k).at(-1)) };
 }
 // Kompas: N wijst naar rechtsboven, want de kaart ligt op zijn kant. Oorsprong midden
-export const kompas = () => p(veelhoek(0, 0, 62, 16, 0.5), '#ecd9a6', 6) + g(p([[0, -50], [13, 0], [-13, 0]], KW.rood, 4) + p([[0, 50], [13, 0], [-13, 0]], '#4a3a30', 4) + text('N', 0, -66, 40, { sw: 9 }), { r: 61 }) + ell(0, 0, 7, 7, KW.goud, 4);
+export const kompas = () => p(veelhoek(0, 0, 62, 16, 0.5), '#ecd9a6', 6) + g(p([[0, -50], [13, 0], [-13, 0]], KW.rood, 4) + p([[0, 50], [13, 0], [-13, 0]], '#4a3a30', 4) , { r: 61 }) + text('N', 88, -36, 52, { sw: 11 }) + ell(0, 0, 7, 7, KW.goud, 4);
 // Papieren huurkazerne die uit de kaart omhoog klapt. k 0..1(,1). 110 breed, 150 hoog bij s 1. lamp: 0 uit, 1 geel, 2 rood
 export function uitklaphuis({ k = 1, i = 0, s = 1, x = 0, y = 0, lamp = 0 } = {}) {
   const [c, cs] = [['#b0553f', '#7a3230'], ['#c98a52', '#8a5436'], ['#8f4a58', '#5e2a3c'], ['#5f8a86', '#35595a'], ['#d0a860', '#93703a']][i % 5], h = 108 + rnd(i * 3) * 52, b = 46 + rnd(i * 7) * 12, v = Math.round(h / 40), geel = '#ffdc7a';
